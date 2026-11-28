@@ -224,6 +224,17 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 * [4] [Reddit](/source/redditcom/) «Adios, Mr Tortoise» — <https://www.reddit.com/r/transplant/comments/1vh75fh/>
 * [5] [Reddit](/source/redditcom/) «Question about having pets» — <https://www.reddit.com/r/transplant/comments/1nakbt7/>
 
+### [Aranesp](#aranesp)
+
+«Darbepoetin alfa 〚Aranesp〛 injection causes the bone marrow to produce red blood cells. If the body does not produce enough red blood cells, severe anemia can occur. This often occurs in people with chronic kidney failure whose kidneys are not working properly. Darbepoetin may be used for patients on kidney dialysis or for those not on dialysis. Anemia can also occur in people who are receiving chemotherapy to treat cancer. Darbepoetin alfa is used to treat severe anemia in these patients.» — [1]
+
+#### Drug Names
+
+* _Generic:_ Darbepoetin Alfa
+* _Brand:_ Aranesp
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/darbepoetin-alfa-injection-route/description/drg-20068072>
 
 ### [Ascites](#ascites)
 «Ascites is the accumulation of water in the abdomen, commonly due to leakage from the liver’s portal vein. Ascites adds significant body weight as the water accumulates, making movement more difficult. It also pushes on internal organs, and this compression can affect ability to breath, eat, and other body activities.» — [3]

@@ -154,6 +154,12 @@
   topic-slug: animals-after-transplant
   path: /topics/#animals-after-transplant
   description: "«Question about having pets» "
+- url: https://www.mayoclinic.org/drugs-supplements/darbepoetin-alfa-injection-route/description/drg-20068072
+  source: mayoclinicorg
+  topic-name: Aranesp
+  topic-slug: aranesp
+  path: /topics/#aranesp
+  description: ""
 - url: https://en.wikipedia.org/wiki/Ascites
   source: wikipediaorg
   topic-name: Ascites

@@ -187,9 +187,16 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                     topic_entry[keyword]=text_after.strip()
 
                     if keyword == "topic-page":
-                       print("   * Found Subsection Info:", subsection3, keyword, text_after,  file=sys.stderr)
+                       print("   * Found Subsection Info:", subsection3, keyword, text_after.strip(),  file=sys.stderr)
                     else:
                         subsection3_text += line
+
+                    text_after_split = [item.strip() for item in text_after.split(",")]
+                    if keyword == "brand":
+                        print("   * Found Brand Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
+                    if keyword == "generic":
+                        print("   * Found Generic Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
+
 
                 # print("   * Found Subsection Entry:", subsection3, topic_entry,  file=sys.stderr)
                 # else:
