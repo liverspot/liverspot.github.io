@@ -50,7 +50,7 @@ table tr:nth-child(1) /*Z*/
 </style>
 
 
-The following entries are drugs that are used to treat conditions associated with pre-transplant and post-transplant organ failure. Note that the entries may be under a brand name for pronounceability convenience.  The first alternate name in the table is always the generic version.   
+The following entries are drugs that are used to treat conditions associated with pre-transplant and post-transplant organ diseases. Note that the entries may be under a brand name for pronounceability convenience.  The first alternate name in the table is always the generic version.   
 
 There is a broader collection of information available at [Topics](/topics).
 
