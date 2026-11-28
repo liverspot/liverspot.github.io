@@ -64,6 +64,7 @@ pattern3 = r"\*\s+\_([^\_]+)\_\s*"
 # Sources found for documentation
 found_sources = {}
 found_topics = {}
+found_drugs = {}
 
 def make_anchor_name(name: str) -> str:
     # 1. Convert to lowercase and strip leading/trailing whitespace
@@ -194,8 +195,10 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                     text_after_split = [item.strip() for item in text_after.split(",")]
                     if keyword == "brand":
                         print("   * Found Brand Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
+                        found_drugs[subsection3]=True
                     if keyword == "generic":
                         print("   * Found Generic Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
+                        found_drugs[subsection3]=True
 
 
                 # print("   * Found Subsection Entry:", subsection3, topic_entry,  file=sys.stderr)
@@ -272,6 +275,9 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
             else:
                 print(line, end="")
 
+# Finish up last entry
+
+found_topics[subsection3]['text']=subsection3_text
 
 # Informational output to look for new entries to add to '_sources'
 print(f"Processed citations from {len(found_sources.keys())} sources out of {len(sources.keys())} registered sources\n",  file=sys.stderr)
@@ -333,6 +339,48 @@ with open(outfile_table, "w", encoding="utf-8") as outfile_table_file, \
                 with open(outfile_entry, "w", encoding="utf-8") as outfile_entry_file:
                     print(subsection3_text,  file=outfile_entry_file)
 
+
+outfile_drug_table = f"{topics_file_includes_filepath}/drug_toc_table.txt"
+outfile_drug_table_style = f"{topics_file_includes_filepath}/drug_toc_table_style.txt"
+outfile_drug_header_style = f"{topics_file_includes_filepath}/drug_toc_header_style.txt"
+
+with open(outfile_drug_table, "w", encoding="utf-8") as outfile_drug_table_file, \
+    open(outfile_drug_table_style, "w", encoding="utf-8") as outfile_drug_table_style_file, \
+        open(outfile_drug_header_style, "w", encoding="utf-8") as outfile_drug_header_style_file:
+
+
+            for key in found_drugs.keys():
+                value = found_topics[key]
+                print(f"Drug: {key}: {value} ",  file=sys.stderr)
+
+                print(table_header,  file=outfile_drug_table_file)
+
+                #     result = " ".join(value.values())original.keys() & target_keys
+                relevant_values = [value[k] for k in relevant_keys if k in value]
+                # print(f"{key}: {"; ".join(relevant_values)}",  file=sys.stderr)
+                subsection3_prefix = value['prefix']
+                subsection3_count = value['count']
+                subsection3_slug = value['slug']
+                subsection3_key = value['key']
+                subsection3_entry = value['entry']
+
+                # print(f"{key}: {value} • {subsection3_prefix} • {"; ".join(relevant_values)}",  file=sys.stderr)
+                if current_prefix != subsection3_prefix:
+                    current_prefix = subsection3_prefix
+                    current_count = subsection3_count
+                    current_slug = subsection3_slug
+                    print(f"table tr:nth-child({current_count}), /*{current_prefix}*/",  file=outfile_drug_table_style_file)
+                    print(f"#{current_slug}, ",  file=outfile_drug_header_style_file)
+                    print(f"|[{subsection3_key} &darr;](#{subsection3_slug}) <a id=\"{subsection3_prefix}\"></a>|{"; ".join(relevant_values)}|",  file=outfile_drug_table_file)
+                else:
+                    print(f"|[{subsection3_key} &darr;](#{subsection3_slug})|{"; ".join(relevant_values)}|",  file=outfile_drug_table_file)
+
+                if True:
+                    print(f"{key}: {subsection3_slug} • {subsection3_entry}",  file=sys.stderr)
+                    outfile_entry = f"{topics_includes_filepath}/{subsection3_slug}__entry.txt"
+                    subsection3_text = value['text']
+                    with open(outfile_entry, "w", encoding="utf-8") as outfile_entry_file:
+                        print(subsection3_text,  file=outfile_entry_file)
 
 
 
