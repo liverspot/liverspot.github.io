@@ -343,44 +343,52 @@ with open(outfile_table, "w", encoding="utf-8") as outfile_table_file, \
 outfile_drug_table = f"{topics_file_includes_filepath}/drug_toc_table.txt"
 outfile_drug_table_style = f"{topics_file_includes_filepath}/drug_toc_table_style.txt"
 outfile_drug_header_style = f"{topics_file_includes_filepath}/drug_toc_header_style.txt"
+outfile_drug_content = f"{topics_file_includes_filepath}/drug_content.txt"
+content_spacer = """
+"""
+
+current_prefix = ''
+key_count = 0
 
 with open(outfile_drug_table, "w", encoding="utf-8") as outfile_drug_table_file, \
     open(outfile_drug_table_style, "w", encoding="utf-8") as outfile_drug_table_style_file, \
-        open(outfile_drug_header_style, "w", encoding="utf-8") as outfile_drug_header_style_file:
-
-
-            for key in found_drugs.keys():
-                value = found_topics[key]
-                print(f"Drug: {key}: {value} ",  file=sys.stderr)
-
+        open(outfile_drug_content, "w", encoding="utf-8") as outfile_drug_content_file, \
+            open(outfile_drug_header_style, "w", encoding="utf-8") as outfile_drug_header_style_file:
                 print(table_header,  file=outfile_drug_table_file)
 
-                #     result = " ".join(value.values())original.keys() & target_keys
-                relevant_values = [value[k] for k in relevant_keys if k in value]
-                # print(f"{key}: {"; ".join(relevant_values)}",  file=sys.stderr)
-                subsection3_prefix = value['prefix']
-                subsection3_count = value['count']
-                subsection3_slug = value['slug']
-                subsection3_key = value['key']
-                subsection3_entry = value['entry']
 
-                # print(f"{key}: {value} • {subsection3_prefix} • {"; ".join(relevant_values)}",  file=sys.stderr)
-                if current_prefix != subsection3_prefix:
-                    current_prefix = subsection3_prefix
-                    current_count = subsection3_count
-                    current_slug = subsection3_slug
-                    print(f"table tr:nth-child({current_count}), /*{current_prefix}*/",  file=outfile_drug_table_style_file)
-                    print(f"#{current_slug}, ",  file=outfile_drug_header_style_file)
-                    print(f"|[{subsection3_key} &darr;](#{subsection3_slug}) <a id=\"{subsection3_prefix}\"></a>|{"; ".join(relevant_values)}|",  file=outfile_drug_table_file)
-                else:
-                    print(f"|[{subsection3_key} &darr;](#{subsection3_slug})|{"; ".join(relevant_values)}|",  file=outfile_drug_table_file)
+                for key in found_drugs.keys():
+                    value = found_topics[key]
+                    print(f"Drug: {key}: {value} ",  file=sys.stderr)
+                    key_count += 1
 
-                if True:
-                    print(f"{key}: {subsection3_slug} • {subsection3_entry}",  file=sys.stderr)
-                    outfile_entry = f"{topics_includes_filepath}/{subsection3_slug}__entry.txt"
+
+                    #     result = " ".join(value.values())original.keys() & target_keys
+                    relevant_values = [value[k] for k in relevant_keys if k in value]
+                    # print(f"{key}: {"; ".join(relevant_values)}",  file=sys.stderr)
+                    subsection3_prefix = value['prefix']
+                    subsection3_count = value['count']
+                    subsection3_slug = value['slug']
+                    subsection3_key = value['key']
+                    subsection3_entry = value['entry']
+
+                    # print(f"{key}: {value} • {subsection3_prefix} • {"; ".join(relevant_values)}",  file=sys.stderr)
+                    if current_prefix != subsection3_prefix:
+                        current_prefix = subsection3_prefix
+                        current_count = key_count
+                        current_slug = subsection3_slug
+                        print(f"table tr:nth-child({current_count}), /*{current_prefix}*/",  file=outfile_drug_table_style_file)
+                        print(f"#{current_slug}, ",  file=outfile_drug_header_style_file)
+                        print(f"|[{subsection3_key} &darr;](#{subsection3_slug}) <a id=\"{subsection3_prefix}\"></a>|{"; ".join(relevant_values)}|",  file=outfile_drug_table_file)
+                    else:
+                        print(f"|[{subsection3_key} &darr;](#{subsection3_slug})|{"; ".join(relevant_values)}|",  file=outfile_drug_table_file)
+
                     subsection3_text = value['text']
-                    with open(outfile_entry, "w", encoding="utf-8") as outfile_entry_file:
-                        print(subsection3_text,  file=outfile_entry_file)
+                    print(content_spacer, file=outfile_drug_content_file)
+                    print(f"### [{subsection3_key}](#{subsection3_slug})",  file=outfile_drug_content_file)
+                    # print(f"<h3>{subsection3_key}</h3>", file=outfile_drug_content_file)
+                    print(subsection3_text,  file=outfile_drug_content_file)
+
 
 
 

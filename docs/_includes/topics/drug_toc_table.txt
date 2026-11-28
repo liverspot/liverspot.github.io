@@ -1,0 +1,32 @@
+| Topic                                                                              | Alternate Name                                |
+|------------------------------------------------------------------------------------|-----------------------------------------------|
+|[Acyclovir &darr;](#acyclovir) <a id="a"></a>|Acyclovir; Zovirax|
+|[Aranesp &darr;](#aranesp)|Darbepoetin Alfa; Aranesp|
+|[Atovaquone &darr;](#atovaquone)|Atovaquone; Mepron|
+|[Avatrombopag &darr;](#avatrombopag)|Avatrombopag; Doptelet|
+|[Bactrim &darr;](#bactrim) <a id="b"></a>|Sulfamethoxazole and Trimethoprim; Bactrim|
+|[Everolimus &darr;](#everolimus) <a id="e"></a>|Everolimus; Afinitor, Zortress|
+|[Filgrastim &darr;](#filgrastim) <a id="f"></a>|Filgrastim; Neupogen, Nivestym, Zarxio|
+|[Furosemide &darr;](#furosemide)|Furosemide; Furocot, Lasix|
+|[Gabapentin &darr;](#gabapentin) <a id="g"></a>|Gabapentin; Neurontin|
+|[Jardiance &darr;](#jardiance) <a id="j"></a>|Empagliflozin; Jardiance|
+|[Ketorolac &darr;](#ketorolac) <a id="k"></a>|Ketorolac; Toradol|
+|[Lactulose &darr;](#lactulose) <a id="l"></a>|Lactulose; Kristalose, Enulose|
+|[Letermovir &darr;](#letermovir)|Letermovir; Prevymis|
+|[Livtencity &darr;](#livtencity)|Maribavir; Livtencity|
+|[Mycophenolate Mofetil &darr;](#mycophenolate-mofetil) <a id="m"></a>|Mycophenolate Mofetil; CellCept, Myfortic|
+|[Naltrexone &darr;](#naltrexone) <a id="n"></a>|Naltrexone; Vivitrol, ReVia|
+|[Nystatin &darr;](#nystatin)|Nystatin; Mycostatin, Nilstat, Nystex|
+|[Oxycodone &darr;](#oxycodone) <a id="o"></a>|Oxycodone; OxyContin, Percocet|
+|[Prednisone &darr;](#prednisone) <a id="p"></a>|Prednisone; Deltasone|
+|[Retacrit &darr;](#retacrit) <a id="r"></a>|Epoetin Alfa-epbx; Retacrit|
+|[Rituximab &darr;](#rituximab)|Rituximab; Rituxan®, Truxima®, Ruxience®, Riabni®|
+|[Spironolactone &darr;](#spironolactone) <a id="s"></a>|Spironolactone; Aldactone, Carospir|
+|[Tacrolimus &darr;](#tacrolimus) <a id="t"></a>|Tacrolimus; Prograf, Astagraf, Envarsus|
+|[Tramadol &darr;](#tramadol)|Tramadol; ConZip, Qdolo, Ultram|
+|[Ursodiol &darr;](#ursodiol) <a id="u"></a>|Ursodiol; Actigall, Reltone, Urso|
+|[Valcyte &darr;](#valcyte) <a id="v"></a>|Valganciclovir; Valcyte|
+|[Veltassa &darr;](#veltassa)|Patiromer; Veltassa|
+|[Vivitrol &darr;](#vivitrol)|Naltrexone; Vivitrol|
+|[XIAFLEX &darr;](#xiaflex) <a id="x"></a>|Collagenase Clostridium Histolyticum; XIAFLEX|
+|[Xifaxan &darr;](#xifaxan)|Rifaximin; Xifaxan, Xifaxanta, Zaxine|

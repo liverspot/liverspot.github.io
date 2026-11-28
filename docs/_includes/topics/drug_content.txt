@@ -1,0 +1,554 @@
+
+
+### [Acyclovir](#acyclovir)
+
+«Acyclovir is used to treat viral infections like chickenpox, herpes zoster (shingles) and genital herpes (a sexually transmitted disease). Acyclovir is in a class of medications called antivirals. It works by stopping the spread of the virus in the body.» — [2]
+
+#### Drug Names
+
+* _Generic:_ Acyclovir
+* _Brand:_ Zovirax
+
+#### Refs
+
+* [1] [NIH](/source/nihgov/) «Acyclovir and renal transplantation» — <https://pubmed.ncbi.nlm.nih.gov/3912970/>
+* [2] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a681045.html>
+* [3] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/acyclovir-oral-route-intravenous-route/description/drg-20068393>
+
+
+
+
+### [Aranesp](#aranesp)
+
+«Darbepoetin alfa 〚Aranesp〛 injection causes the bone marrow to produce red blood cells. If the body does not produce enough red blood cells, severe anemia can occur. This often occurs in people with chronic kidney failure whose kidneys are not working properly. Darbepoetin may be used for patients on kidney dialysis or for those not on dialysis. Anemia can also occur in people who are receiving chemotherapy to treat cancer. Darbepoetin alfa is used to treat severe anemia in these patients.» — [1]
+
+#### Drug Names
+
+* _Generic:_ Darbepoetin Alfa
+* _Brand:_ Aranesp
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/darbepoetin-alfa-injection-route/description/drg-20068072>
+
+
+
+
+### [Atovaquone](#atovaquone)
+
+«Atovaquone is used to prevent and treat Pneumocystis jirovecii pneumonia (PCP) in patients who cannot tolerate other medicines (eg, trimethoprim-sulfamethoxazole). PCP is a very serious type of pneumonia that occurs usually in patients who have a weak immune system, including cancer patients, transplant patients, and patients with acquired immune deficiency syndrome (AIDS). » 
+
+
+#### Drug Names
+
+* _Generic:_ Atovaquone
+* _Brand:_ Mepron
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/atovaquone-oral-route/description/drg-20062055>
+
+
+
+
+
+
+### [Avatrombopag](#avatrombopag)
+
+«DOPTELET is a prescription medicine used to treat low blood platelet counts in:
+
+* Adults with long-lasting (chronic) liver disease (CLD) who are scheduled to have a medical or dental procedure
+* Adults with chronic immune thrombocytopenia (ITP) when other treatments have not worked well enough.
+* Children 1 year and older with persistent or chronic ITP when other treatments have not worked well enough» — [1]
+
+#### Drug Names
+
+* _Generic:_ Avatrombopag
+* _Brand:_ Doptelet
+
+#### Refs
+
+* [1] <https://doptelet.com/support-and-resources/itp-patient-resources/>
+
+
+
+
+### [Bactrim](#bactrim)
+
+«Bactrim and Bactrim DS are antibiotics used to treat ear infections, urinary tract infections, bronchitis, traveler's diarrhea, shigellosis, and Pneumocystis jiroveci pneumonia. Bactrim and Bactrim DS contain a combination of two antibiotics, sulfamethoxazole and trimethoprim, that treat different types of infection caused by bacteria. Bactrim DS (double strength) tablets are twice as strong as Bactrim tablets.» — [1]
+
+«Trimethoprim/sulfamethoxazole (TMP/SMX) is a combination of two antibiotics: trimethoprim and sulfamethoxazole. It is also known as cotrimoxazole. Its brand names are Bactrim or Septra. TMP/SMX is sold under many other names in different parts of the world.» — [2]
+
+«Antibiotics fight infections caused by bacteria. TMP/SMX is also used to fight infections caused by protozoa and some opportunistic infections (OIs) in people with HIV.» — [2]
+
+#### Drug Names
+
+* _Generic:_ Sulfamethoxazole and Trimethoprim
+* _Brand:_ Bactrim
+
+#### Refs
+
+* [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/bactrim.html>
+* [2] <https://www.iapac.org/fact-sheet/trimethoprim-sulfamethoxazole-tmp-smx-bactrim-septra/>
+
+
+
+
+### [Everolimus](#everolimus)
+
+«Everolimus is used to treat advanced (late-stage) cancers or noncancerous tumors, such as kidney and breast cancer, subependymal giant cell astrocytoma (SEGA, a brain tumor), renal angiomyolipoma (kidney tumor), and partial-onset seizures (epilepsy) with tuberous sclerosis complex (TSC), and neuroendocrine tumors of the pancreas, stomach or bowels, and lungs. It is used for patients who have already received other medicines that did not work well or those who will not be treated with surgery.
+
+Everolimus works by interfering with the growth of cancer cells, which are eventually destroyed by the body. Since the growth of normal body cells may also be affected, other unwanted effects will also occur. It belongs to the group of medicines known as antineoplastics (cancer medicines).
+» — [2]
+
+« Everolimus is also used together with other medicines to prevent the body from rejecting a transplanted organ (eg, kidney or liver) in patients who have received kidney or liver transplant » — [2]
+
+#### Drug Names
+
+* _Generic:_ Everolimus
+* _Brand:_ Afinitor, Zortress
+
+#### Refs
+
+* [1] [NIH](/source/nihgov/) «Efficacy and safety of everolimus with reduced tacrolimus» — <https://pubmed.ncbi.nlm.nih.gov/41110610/>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/everolimus-oral-route/description/drg-20072842>
+* [3]&nbsp;<https://www.cancer.gov/publications/dictionaries/cancer-terms/def/everolimus>
+* [4] «ELIMINATE • Tacrolimus Minimization and Everolimus Monotherapy for Renal Function Preservation in Liver Transplant Recipients» — <https://www.patlynk.com/trial/NCT06280950>
+* [5] [NIH](/source/nihgov/) «Everolimus With Reduced Tacrolimus Improves Renal Function in De Novo Liver Transplant Recipients: A Randomized Controlled Trial» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3533764/>
+
+
+
+
+### [Filgrastim](#filgrastim)
+
+«Filgrastim injection is used to treat neutropenia (low white blood cells) that is caused by cancer medicines. It is a synthetic (man-made) form of a substance that is naturally produced in your body called a colony stimulating factor. Filgrastim helps the bone marrow to make new white blood cells. » — [1]
+
+«NIVESTYM (filgrastim-aafi) is a biosimilar to Neupogen (filgrastim) and part of the largest oncology biosimilars portfolio, brought to you by Pfizer» — [Unknown]
+
+So it is a brand name related to filgrastim
+
+#### Drug Names
+
+* _Generic:_ Filgrastim
+* _Brand:_ Neupogen, Nivestym, Zarxio
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/filgrastim-injection-route/description/drg-20071547>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/filgrastim-aafi-intravenous-route-subcutaneous-route/description/drg-20443903>
+
+
+
+
+### [Furosemide](#furosemide)
+
+«Furosemide belongs to a group of medicines called loop diuretics (also known as water pills). Furosemide is given to help treat fluid retention (edema) and swelling that is caused by congestive heart failure, liver disease, kidney disease, or other medical conditions. It works by acting on the kidneys to increase the flow of urine.» — [1]
+
+#### Drug Names
+
+* _Generic:_ Furosemide
+* _Brand:_ Furocot, Lasix
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/furosemide-oral-route/description/drg-20071281>
+
+
+
+
+
+### [Gabapentin](#gabapentin)
+«Gabapentin works in the brain to prevent seizures and relieve pain for certain conditions in the nervous system. It can also be used for controlling the effects of neuropathy.» — [2]
+
+#### Drug Names
+
+* _Generic:_ Gabapentin
+* _Brand:_ Neurontin
+
+#### Refs
+
+
+* [1] [NIH](/source/nihgov/) «Gabapentin for chronic neuropathic pain in adults» — <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6452908/>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/gabapentin-oral-route/description/drg-20064011>
+* [3] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/drugs/21561-gabapentin>
+
+
+
+
+### [Jardiance](#jardiance)
+
+«Jardiance (empagliflozin) is an FDA-approved tablet used to help control blood sugar levels in type 2 diabetes and is also used to reduce the risk of cardiovascular problems in adults with heart failure or cardiovascular disease with type 2 diabetes. Jardiance lowers blood glucose levels (HbA1c) by helping the kidney increase the amount of glucose passing into the urine. Jardiance should be used together with diet and exercise when prescribed for type 2 diabetes.» — [1]
+
+#### Drug Names
+* _Generic:_ Empagliflozin
+* _Brand:_ Jardiance
+
+#### Refs
+* [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/jardiance.html>
+
+
+
+
+### [Ketorolac](#ketorolac)
+«Ketorolac is used to relieve moderately severe pain, usually pain that occurs after an operation or other painful procedure. It belongs to the group of medicines called nonsteroidal anti-inflammatory drugs (NSAIDs).» — [1]
+
+#### Drug Names
+* _Generic:_ Ketorolac
+* _Brand:_ Toradol
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/ketorolac-oral-route-injection-route/description/drg-20066882>
+
+
+
+
+### [Lactulose](#lactulose)
+«Lactulose (sometimes called 'The L-Word') is a laxative with a secondary treatment for Hepatic Encephalopathy. Its chief mechanism of action is by decreasing the intestinal production and absorption of ammonia.» — [2]
+
+#### Drug Names
+
+* _Generic:_ Lactulose
+* _Brand:_ Kristalose, Enulose
+
+#### Refs
+
+* [1] [NIH](/source/nihgov/) — <https://www.ncbi.nlm.nih.gov/books/NBK536930/>
+* [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/lactulose>
+
+
+
+
+### [Letermovir](#letermovir)
+
+«Letermovir is used to help prevent cytomegalovirus (CMV) infection and disease in certain people who have received a hematopoietic stem-cell transplant (HSCT; a procedure that replaces diseased bone marrow with healthy bone marrow) and are at increased risk of developing a CMV infection. Letermovir is also used to help prevent CMV infection and disease in certain people who have received a kidney transplant and are at increased risk of developing a CMV infection. Letermovir is in a class of medications called antivirals. It works by slowing the growth of CMV.»
+
+#### Drug Names
+
+* _Generic:_ Letermovir
+* _Brand:_ Prevymis
+
+#### Refs
+
+* [1]&nbsp;<https://www.merckconnect.com/prevymis/>
+* [2] [MedlinePlus](/source/medlineplusgov/) «Letermovir» — <https://medlineplus.gov/druginfo/meds/a618006.html>
+
+
+
+
+### [Livtencity](#livtencity)
+
+«Livtencity is an antiviral medicine used to treat illness caused by cytomegalovirus (CMV) in adults who have had a haematopoietic stem cell transplant or an organ transplant. It is used in patients whose CMV illness has not responded to at least one other treatment, including ganciclovir, valganciclovir, cidofovir or foscarnet.» — [1]
+
+#### Drug Names
+
+* _Generic:_ Maribavir
+* _Brand:_ Livtencity
+
+#### Refs
+
+* [1] <https://www.ema.europa.eu/en/medicines/human/EPAR/livtencity>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/maribavir-oral-route/description/drg-20526952>
+* [3] <https://pharsight.greyb.com/ingredient/maribavir-patent-expiration>
+
+
+
+
+### [Mycophenolate Mofetil](#mycophenolate-mofetil)
+«Mycophenolate Mofetil is an immunosuppressant that prevents rejection of transplanted organs and augments Tacrolimus.» — [3]
+
+#### Drug Names
+
+* _Generic:_ Mycophenolate Mofetil
+* _Brand:_ CellCept, Myfortic
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/mycophenolate-mofetil-oral-route/description/drg-20073191>
+* [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Mycophenolic_acid>
+* [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/mycophenolate-mofetil>
+* [4] [MedlinePlus](/source/medlineplusgov/) «Mycophenolate» — <https://medlineplus.gov/druginfo/meds/a601081.html>
+* [5] «CELLCEPT (mycophenolate mofetil) GUIDE FOR PATIENTS: information about risks to the unborn baby» — <https://www.medicines.org.uk/emc/rmm/392/Document>
+
+
+
+
+### [Naltrexone](#naltrexone)
+
+«Naltrexone is a prescription medication used to treat alcohol use disorder (AUD) and opioid use disorder (OUD) to reduce cravings and help control physiological dependence.» — [1]
+
+#### Drug Names
+
+* _Generic:_ Naltrexone
+* _Brand:_ Vivitrol, ReVia
+
+#### Refs
+
+* [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/naltrexone.html>
+
+
+
+
+### [Nystatin](#nystatin)
+
+«Nystatin is used to treat fungal infections of the inside of the mouth and lining of the stomach and intestines. Nystatin is in a class of antifungal medications called polyenes. It works by stopping the growth of fungi that cause infection» — [1]
+
+«People on chemotherapy for cancer, receiving a transplant or with AIDS are at risk of fungal infections. These infections can be life‐threatening, especially when they spread throughout the body. Nystatin is sometimes given as a routine preventive measure or as treatment in these patients. The review found that nystatin was no better than placebo (no treatment).» — [3]
+
+«Oral candidiasis (OC) is a prevalent opportunistic infection in patients with human immunodeficiency virus (HIV) infection. The increasing resistance to antifungal agents in HIV-positive individuals suffering from OC raised concerns. Thus, this study aimed to investigate the prevalence of drug-resistant OC in HIV-positive patients.» — [4]
+
+#### Drug Names
+
+* _Generic:_ Nystatin
+* _Brand:_ Mycostatin, Nilstat, Nystex
+
+#### Refs
+
+* [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a682758.html>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/nystatin-oral-route/description/drg-20065146>
+* [3] [NIH](/source/nihgov/) «Nystatin prophylaxis and treatment in severely immunodepressed patients» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6457783/>
+* [4] [NIH](/source/nihgov/) «Drug-resistant oral candidiasis in patients with HIV infection: a systematic review and meta-analysis» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC11143751/>
+
+
+
+
+
+### [Oxycodone](#oxycodone)
+
+«Oxycodone is used to relieve severe pain. Oxycodone is in a class of medications called opiate (narcotic) analgesics. It works by changing the way the brain and nervous system respond to pain.» — [1]
+
+#### Drug Names
+
+* _Generic:_ Oxycodone
+* _Brand:_ OxyContin, Percocet
+
+#### Refs
+
+
+* [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a682132.html>
+
+
+
+
+### [Prednisone](#prednisone)
+
+«Corticosteroid medicines such as prednisolone and dexamethasone (commonly called steroids) 〚…〛 also causes the liver to release extra sugar into the blood stream. » — [3]
+
+«Total Clearance: It takes about 5 to 5.5 half-lives for a medication to be almost completely cleared from the body. This means prednisone is generally out of your system within 16.5 to 22 hours after your last dose» — [4]
+
+#### Drug Names
+
+* _Generic:_ Prednisone
+* _Brand:_ Deltasone
+
+#### Refs
+
+* [1]&nbsp;<https://www.medicalnewstoday.com/articles/317015>
+* [2] [NIH](/source/nihgov/) «Prednisone affects inflammation, glucose tolerance, and bone turnover within hours of treatment in healthy individuals» — <https://pubmed.ncbi.nlm.nih.gov/22180452/>
+* [3]&nbsp;<https://eyeandear.org.au/patients-visitors/fact-sheets/oral-corticosteroids-and-your-blood-sugar-levels/>
+* [4] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/medical-answers/prednisone-how-long-does-it-take-predesone-to-get-372449/>
+
+
+
+
+### [Retacrit](#retacrit)
+
+«This medication is used to treat anemia (low red blood cell count) in people with long-term serious kidney disease (chronic kidney failure), people receiving zidovudine to treat HIV, and people receiving chemotherapy for some types of cancer (cancer that does not involve the bone marrow or blood cells). It may also be used in anemic patients to reduce the need for blood transfusions before certain planned surgeries that have a high risk of blood loss (usually given with an anticoagulant/"blood thinner" medication such as warfarin to lower the risk of serious blood clots).» — [2]
+
+#### Drug Names
+
+* _Generic:_ Epoetin Alfa-epbx
+* _Brand:_ Retacrit
+
+#### Refs
+
+* [1]&nbsp;<https://retacrit.pfizerpro.com>
+* [2]&nbsp;<https://www.healio.com/clinical-guidance/drugs/retacrit>
+
+
+
+
+### [Rituximab](#rituximab)
+
+«Rituximab is an antibody that is designed to target and bind to a protein on the surface of B-cells (also known as B-lymphocytes).
+
+In ITP, B-cells are responsible for producing antibodies (similar to rituximab) that happen to destroy your platelets, instead of fighting infection.
+
+When rituximab binds to B-cells, it helps your immune system destroy the B-cell. By decreasing these B-lymphocytes, the production of antibodies that attack platelets decreases or goes away altogether.» — [1]
+
+#### Refs
+
+* [1] <https://www.chemoexperts.com/rituximab-rituxan-itp.html>
+
+#### Drug Names
+* _Generic:_ Rituximab
+* _Brand:_ Rituxan®, Truxima®, Ruxience®, Riabni®
+
+
+
+
+
+### [Spironolactone](#spironolactone)
+
+«Spironolactone is a potassium-sparing diuretic (water pill). It prevents your body from absorbing too much salt and keeps your potassium levels from getting too low. This medicine is also used to treat or prevent hypokalemia (low potassium levels in the blood).» — [1]
+
+«Spironolactone is used in combination with other medicines to treat high blood pressure (hypertension) and heart failure. Lowering blood pressure can reduce the risk of strokes and heart attacks. Spironolactone is also used to lessen the need for hospitalization for heart failure.» — [1]
+
+#### Drug Names
+
+* _Generic:_ Spironolactone
+* _Brand:_ Aldactone, Carospir
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/spironolactone-oral-route/description/drg-20071534>
+
+
+
+
+### [Tacrolimus](#tacrolimus)
+«Tacrolimus is a very powerful immunosuppressant that prevents rejection of transplanted organs.» — [2]
+
+«The average elimination half-life of tacrolimus is about 12 hours» — [3]
+
+«ENVARSUS XR is an extended-release tablet and is not the same as once-daily tacrolimus extended-release capsules (Astagraf XL®) or twice-daily tacrolimus immediate-release capsules (Prograf® or generic tacrolimus).» — [4]
+
+#### Drug Names
+
+* _Generic:_ Tacrolimus
+* _Brand:_ Prograf, Astagraf, Envarsus
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/tacrolimus-oral-route/description/drg-20068314>
+* [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/tacrolimus>
+* [3] [NIH](/source/nihgov/) «Tacrolimus» — <https://www.ncbi.nlm.nih.gov/books/NBK544318/>
+* [4] <https://www.envarsusxr.com/why-envarsus-xr>
+
+
+
+
+### [Tramadol](#tramadol)
+
+«Tramadol is used to relieve moderate to moderately severe pain, including pain after surgery. It is also used to treat pain severe enough to require opioid treatment and when other pain medicines did not work well enough or cannot be tolerated. The extended-release capsules or tablets are used for chronic ongoing pain.» — [1]
+
+#### Drug Names
+
+* _Generic:_ Tramadol
+* _Brand:_ ConZip, Qdolo, Ultram
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/tramadol-oral-route/description/drg-20068050>
+
+
+
+
+### [Ursodiol](#ursodiol)
+Ursodiol is a bile thinner that helps your body recover from the removal of the gallbladder.
+
+#### Drug Names
+
+* _Generic:_ Ursodiol
+* _Brand:_ Actigall, Reltone, Urso
+
+#### Refs
+
+* [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a699047.html>
+
+
+
+
+
+### [Valcyte](#valcyte)
+
+«Valganciclovir is used to treat symptoms of cytomegalovirus (CMV) retinitis, an infection in the eyes of people with acquired immunodeficiency syndrome (AIDS). Valganciclovir will not cure this eye infection, but it may help to keep the symptoms from becoming worse.» — [1]
+
+«Valganciclovir hydrochloride is an antiviral prescription medicine approved by the U.S. Food and Drug Administration (FDA) for the treatment of cytomegalovirus retinitis (CMV retinitis) in adults with AIDS. Valganciclovir hydrochloride is also FDA-approved for the prevention of CMV disease in recipients of organ transplants who are at risk for CMV diseases.» — [2]
+
+«CMV diseases, including CMV retinitis, can be opportunistic infections (OIs) of HIV. An OI is an infection that occurs more frequently or is more severe in people with weakened immune systems—such as people with HIV—than in people with healthy immune systems. To learn more about OIs, read the HIVinfo What is an Opportunistic Infection? fact sheet.» — [2]
+
+
+#### Drug Names
+
+* _Generic:_ Valganciclovir
+* _Brand:_ Valcyte
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/valganciclovir-oral-route/description/drg-20066642>
+* [2] <https://clinicalinfo.hiv.gov/en/drugs/valganciclovir-hydrochloride/patient>
+
+
+
+
+### [Veltassa](#veltassa)
+
+«Veltassa (patiromer) belongs to a class of medications called potassium removing agents.
+
+Veltassa is used in adults to treat hyperkalemia (high levels of potassium in your blood). It works by removing excess potassium from the body.» — [1]
+
+#### Drug Names
+
+* _Generic:_ Patiromer
+* _Brand:_ Veltassa
+
+#### Refs
+* [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/veltassa.html>
+
+
+
+
+### [Vivitrol](#vivitrol)
+
+«Vivitrol is a long-acting injectable form of naltrexone, which is a medication used to treat two substance use disorders - opioid use disorder and alcohol use disorder (alcoholism). Vivitrol is used as part of a treatment program. It helps prevent people with alcohol or opioid dependence from feeling like they need to use these substances.» — [2]
+
+#### Drug Names
+
+* _Generic:_ Naltrexone
+* _Brand:_ Vivitrol
+
+#### Refs
+
+* [1]&nbsp;<https://www.vivitrol.com/>
+* [2] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/vivitrol.html>
+
+
+
+
+### [XIAFLEX](#xiaflex)
+
+«XIAFLEX is an FDA-approved nonsurgical injectable treatment for adults with Dupuytren’s contracture when a “cord” can be felt.» — [1]
+
+#### Drug Names
+
+* _Generic:_ Collagenase Clostridium Histolyticum
+* _Brand:_ XIAFLEX
+
+#### Refs
+
+* [1]&nbsp;<https://dupuytrens-contracture.xiaflex.com/patient/about-xiaflex/>
+
+
+
+
+### [Xifaxan](#xifaxan)
+Rifaximin (tradename Xifaxan) treats traveler's diarrhea and irritable bowel syndrome by stopping the growth of the bacteria that cause diarrhea. Rifaximin treats hepatic encephalopathy by stopping the growth of bacteria that produce toxins and that may worsen liver disease.
+
+Xifaxan is now available as a generic (Rifaxamin) in Canada.  The patent protection in the US (Until 2029?) did not happen in Canada.
+
+#### Drug Names
+
+* _Generic:_ Rifaximin
+* _Brand:_ Xifaxan, Xifaxanta, Zaxine
+
+#### Refs
+
+* [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a604027.html>
+* [2]&nbsp;<https://www.xifaxan.com/he/about-xifaxan-he/>
+* [3]&nbsp;<https://www.canadianmedcenter.com/drug/xifaxan>
+* [4]&nbsp;<https://www.canadapharmacy.com/products/xifaxan>
+* [5] [Drugs.com](/source/drugscom/) «Drug Interactions • Rifaximin» — <https://www.drugs.com/drug-interactions/rifaximin,xifaxan-index.html>
+
+
+
+
