@@ -259,7 +259,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 «Asterixis is an inability to maintain sustained posture, commonly causing hands to flap when the wrist is extended. It is a symptom of hepatic encephalopathy and is why a doctor may ask a patient to hold out their hands.» — [3]
 
 * _Topic Page:_ <a href="/topic/asterixis/">/topic/asterixis/</a>
-* _Related:_ [HE](#he)
+* _Related To:_ [HE](#he)
 
 #### Refs
 * [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Asterixis>
@@ -519,7 +519,7 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 
 «Someone with compensated cirrhosis doesn’t necessarily look or feel sick. Their symptoms of the disease may be mild or nonexistent even though the liver is severely scarred.» — [2]
 
-* _Related:_ [Cirrhosis](#cirrhosis)
+* _Related To:_ [Cirrhosis](#cirrhosis)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Compensated liver cirrhosis: Natural course and disease-modifying strategies» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10523240/>
@@ -609,7 +609,7 @@ California Pacific Medical Center (CPMC)
 
 Liver damage and severe scarring can progress to the point where the liver can no longer function properly and the patient will begin to experience more severe symptoms. Liver function will continue to decrease with the patient being more at risk for more severe complications like internal bleeding, liver cancer and liver failure and the need for liver transplant.» — [3]
 
-* _Related:_ [Cirrhosis](#cirrhosis)
+* _Related To:_ [Cirrhosis](#cirrhosis)
 
 #### Refs
 * [1]&nbsp;<https://www.hepmag.com/blog/compensated-decompensated-cirrhosis>
@@ -1047,7 +1047,7 @@ Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (
 
 * _Alternate Names:_ Hepatic Encephalopathy; Portosystemic Encephalopathy
 * _Topic Page:_ <a href="/topic/he/">/topic/he/</a>
-* _Mentions:_ [Asterixis](#asterixis)
+* _Mentioned By:_ [Asterixis](#asterixis)
 
 
 #### Refs
@@ -1982,7 +1982,7 @@ In order for a patient to be considered recompensated, all of the following crit
 
 «Adapting a concept of recompensation can have its own ethical issues, especially in countries where disease-specific scores are used to decide the timing of transplantation. Labelling a patient recompensated may lead to delisting from transplant list.» — [1]
 
-* _Related:_ [Cirrhosis](#cirrhosis); [Compensated Cirrhosis](#compensated-cirrhosis); [Decompensated Cirrhosis](#decompensated-cirrhosis)
+* _Related To:_ [Cirrhosis](#cirrhosis); [Compensated Cirrhosis](#compensated-cirrhosis); [Decompensated Cirrhosis](#decompensated-cirrhosis)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Prednisone affects inflammation, glucose tolerance, and bone turnover within hours of treatment in healthy individuals» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10025679/>
