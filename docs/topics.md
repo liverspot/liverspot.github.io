@@ -877,8 +877,6 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 «NIVESTYM (filgrastim-aafi) is a biosimilar to Neupogen (filgrastim) and part of the largest oncology biosimilars portfolio, brought to you by Pfizer» — [Unknown]
 
-So it is a brand name related to filgrastim
-
 #### Drug Names
 
 * _Generic:_ Filgrastim
