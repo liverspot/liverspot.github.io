@@ -79,6 +79,7 @@ Acute cellular rejection
 «High dose corticosteroids are standard of care for ACR and doses vary at different centers. Usually 500–1000 mg pulse of methylprednisolone is given for 1–3 days followed by taper» — [1]
 
 * _Alternate Names:_ Acute Cellular Rejection
+* _Category:_ Condition
 
 #### Refs 
 
@@ -116,6 +117,7 @@ An acuity circle provides a distance-based (radius-of-circle) prioritization fro
 «An AFP tumor marker test is a blood test that measures the level of AFP (alpha-fetoprotein) in a sample of your blood. It's usually used to help diagnose certain types of cancer and to check how well treatment is working.» —  [1]
 
 * _Alternate Names:_ Alpha-Fetoprotein
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/>
@@ -126,6 +128,7 @@ An acuity circle provides a distance-based (radius-of-circle) prioritization fro
 «Autoimmune hepatitis 〚AIH〛 is a liver disease that happens when the body's immune system attacks the liver. This can cause swelling, irritation and damage to the liver. The exact cause of autoimmune hepatitis is unclear, but genetic and environmental factors appear to interact over time to trigger the disease.» — [1]
 
 * _Alternate Names:_ Autoimmune hepatitis
+* _Category:_ Condition
 
 #### Refs
 
@@ -136,6 +139,9 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 ### [Albumin](#albumin)
 «Albumin is responsible for transporting vitamins, enzymes and hormones throughout your body. Albumin makes up 50% of the proteins found in your plasma. When your albumin levels are low, hormones and other important compounds aren’t able to get to where they need to go in your body to fulfill their duties.» — [2]
 
+* _Category:_ Anatomy
+
+#### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22529-hypoalbuminemia>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/albumin>
 
@@ -147,6 +153,9 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 
 «Alcohol-related liver disease (ARLD) is where your liver is damaged by drinking too much alcohol over a long time. Getting help early can stop the damage getting worse.» — [3]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/17853-alcoholic-hepatitis>
 * [2] [NIH](/source/nihgov/) «Acute Alcoholic Hepatitis, the Clinical Aspects» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6130321/>
 * [3] [NHS](/source/nhsuk/) — <https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/>
@@ -160,6 +169,7 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 «Alkaline phosphatase (ALP) is an enzyme primarily found in your liver and bones. When a bone is injured or fractured, bone-forming cells (osteoblasts) become highly active to repair the damage. Consequently, serum ALP levels typically begin to rise within 7 to 10 days of the injury, peaking within a month before gradually returning to normal» — [AI: Google Summary]
 
 * _Alternate Names:_ Alkaline phosphatase
+* _Category:_ Anatomy
 
 #### Refs
 
@@ -172,6 +182,7 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 «Alpha-1-antitrypsin deficiency (AATD) is a condition that's passed through families, called inherited. It can cause damage to the lungs, liver, skin and blood vessels. Not everyone who has AATD develops symptoms or health concerns. People in the same family may have different symptoms.» — [1]
 
 * _Alternate Names:_ AATD
+* _Category:_ Condition
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/alpha-1-antitrypsin-deficiency/symptoms-causes/syc-20588790>
@@ -183,24 +194,34 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 «An alanine aminotransferase test, also called an ALT test, is a blood test to check the health of your liver. ALT is a substance found mostly in the liver. If your liver is OK, the ALT level usually stays low. But when liver cells are irritated or damaged, ALT can leak into the bloodstream. So the ALT level can go up.» — [1]
 
 * _Alternate Names:_ Alanine aminotransferase
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/alanine-aminotransferase-alt-test/about/pac-20582729>
 
 ### [Ammonia Level](#ammonia-level)
 
-* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/articles/22686-ammonia-levels>
-
 «A blood ammonia level of 200 micromol /L is associated with coma and convulsions.» — [1]
+
+* _Category:_ Anatomy
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/articles/22686-ammonia-levels>
 
 ### [Angiogram](#angiogram)
 
 «An angiogram is a diagnostic procedure that uses imaging to show your provider how your blood flows through your blood vessels or heart. An injected contrast material makes it easy to see where blood is moving and where blockages are. Your provider can use X-rays or other types of imaging for your angiogram.» — [1]
 
+* _Category:_ Diagnostic
+
+#### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/4977-angiography>
 
 ### [Angioplasty](#angioplasty)
 
+* _Category:_ Treatment
+
+#### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/22060-angioplasty>
 
 ### [Animals after transplant](#animals-after-transplant)
@@ -239,6 +260,9 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 ### [Ascites](#ascites)
 «Ascites is the accumulation of water in the abdomen, commonly due to leakage from the liver’s portal vein. Ascites adds significant body weight as the water accumulates, making movement more difficult. It also pushes on internal organs, and this compression can affect ability to breath, eat, and other body activities.» — [3]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Ascites>
 * [2] [British Liver Trust](/source/britishlivertrustorguk/) — <https://britishlivertrust.org.uk/what-is-ascites/>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/ascites>
@@ -248,6 +272,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 «An aspartate aminotransferase test, also called an AST test, is a blood test. It's commonly used to check the health of the liver. AST is a substance found mostly in the liver. But it's also in the heart, kidneys, muscles and other organs. When tissues in these organs are damaged, AST can leak into the blood. So the AST level goes up.» — [1]
 
 * _Alternate Names:_ Aspartate aminotransferase
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -260,6 +285,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 
 * _Topic Page:_ <a href="/topic/asterixis/">/topic/asterixis/</a>
 * _Related To:_ [HE](#he)
+* _Category:_ Condition
 
 #### Refs
 * [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Asterixis>
@@ -290,7 +316,9 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 
 «showing an average loss of about 1 kg (2.2 lbs) within 24 hours of acute care and up to 2.3 kg (5 lbs) by discharge,» — [2]
 
+* _Category:_ Condition
 
+#### Refs
 * [1] [LWW](/source/lwwcom/) «
   Muscle preservation during hospitalization〚…〛» — <https://journals.lww.com/co-clinicalnutrition/fulltext/2025/11000/muscle_preservation_during_hospitalization__energy.3.aspx>
 * [2] [NIH](/source/nihgov/) «Hospitalization and Change in Body Composition and Strength 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3059115/>
@@ -360,6 +388,9 @@ After that first year you need to determine a balance that works for you, withou
 ### [Bilirubin](#bilirubin)
 «Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
 
+* _Category:_ Anatomy
+
+#### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/bilirubin-blood-test/>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/bilirubin>
 
@@ -370,6 +401,9 @@ When you take anti-rejection medications due to an organ transplant, the BK Viru
 
 The 'BK' are initials for a patient and do not stand for any drug or condition.
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [NKF](/source/kidneyorg/) — <https://www.kidney.org/atoz/content/bk-virus-what-transplant-patients-need-know>
 * [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/BK_virus>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/bk-virus>
@@ -379,6 +413,7 @@ The 'BK' are initials for a patient and do not stand for any drug or condition.
 « A basic metabolic panel (BMP) is a blood test that measures eight different substances in your blood. The panel provides helpful information about your body’s chemical balance and metabolism (how your body transforms the food you eat into energy). » — [1]
 
 * _Alternate Names:_ Basic Metabolic Panel
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -397,6 +432,7 @@ Balloon-occluded retrograde transvenous obliteration (BRTO) generally of the a g
 The techniques employed are typically adapted depending on specific portosystemic anatomy and operator experience and preference.» — [3]
 
 * _Alternate Names:_ BATO; BRTO; CARTO; PATO; Balloon-occluded transvenous obliteration
+* _Category:_ Treatment
 
 #### Refs
 
@@ -423,6 +459,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 
 * _Alternate Names:_ Bubble Study
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -433,6 +470,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 ### [BUN Test](#bun-test)
 
 * _Alternate Names:_ Blood-urea-nitrogen
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -456,6 +494,7 @@ Cholangiocarcinoma, also known as bile duct cancer, occurs mostly in people olde
 » — [1]
 
 * _Alternate Names:_ Bile Duct Cancer
+* _Category:_ Condition
 
 #### Refs
 
@@ -468,6 +507,7 @@ Cholangiocarcinoma, also known as bile duct cancer, occurs mostly in people olde
 «Liver cirrhosis (LC) is defined as an advanced stage of liver fibrosis with distortion of the hepatic vasculature and architecture. Histologically, regenerative nodules with fibrous tissues form in response to chronic injury and lead to LC[4,5]. Consequently, disruption of the liver architecture due to liver fibrosis and/or cirrhosis causes hemodynamic instability and portal hypertension. The development of portal hypertension is a hallmark of LC.» — [6]
 
 * _Topic Page:_ <a href="/topic/cirrhosis/">/topic/cirrhosis/</a>
+* _Category:_ Condition
 
 #### Refs
 * [1] [NIH](/source/nihgov/) — <https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis>
@@ -504,6 +544,7 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 «Human cytomegalovirus (HCMV), also called human herpesvirus 5 (HHV-5), is a species of virus in the genus Cytomegalovirus» — [3]
 
 * _Alternate Names:_ Human CytoMegaloVirus; HCMV
+* _Category:_ Condition
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/cmv/symptoms-causes/syc-20355358>
@@ -520,6 +561,7 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 «Someone with compensated cirrhosis doesn’t necessarily look or feel sick. Their symptoms of the disease may be mild or nonexistent even though the liver is severely scarred.» — [2]
 
 * _Related To:_ [Cirrhosis](#cirrhosis)
+* _Category:_ Condition
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Compensated liver cirrhosis: Natural course and disease-modifying strategies» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10523240/>
@@ -561,6 +603,9 @@ California Pacific Medical Center (CPMC)
 
 ### [Creatinine Test](#creatinine-test)
 
+* _Category:_ Diagnostic
+
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/creatinine-test/about/pac-20384646>
 
 ### [CTA](#cta])
@@ -569,6 +614,7 @@ California Pacific Medical Center (CPMC)
 
 
 * _Alternate Names:_ Computed Tomography Angiogram
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -580,6 +626,7 @@ California Pacific Medical Center (CPMC)
 
 
 * _Alternate Names:_ Computed Tomography Scan
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -589,6 +636,7 @@ California Pacific Medical Center (CPMC)
 
 «An increase in the serum concentration of tacrolimus can be caused by CYP3A4 inhibitors, such as grapefruit, pomelo, clementine, pomegranate, ginger and turmeric, 〚…〛» — [1]
 
+#### Refs
 * [1] [NIH](/source/nihgov/) «Controversial Interactions of Tacrolimus with Dietary Supplements, Herbs and Food» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9611668/>
 * [2] <https://www.bocsci.com/resources/what-are-cyp3a4-inhibitors-and-examples.html>
 
@@ -610,6 +658,7 @@ California Pacific Medical Center (CPMC)
 Liver damage and severe scarring can progress to the point where the liver can no longer function properly and the patient will begin to experience more severe symptoms. Liver function will continue to decrease with the patient being more at risk for more severe complications like internal bleeding, liver cancer and liver failure and the need for liver transplant.» — [3]
 
 * _Related To:_ [Cirrhosis](#cirrhosis)
+* _Category:_ Condition
 
 #### Refs
 * [1]&nbsp;<https://www.hepmag.com/blog/compensated-decompensated-cirrhosis>
@@ -621,6 +670,7 @@ Liver damage and severe scarring can progress to the point where the liver can n
 «Dialysis functions as a very effective but partial replacement for the processes of the kidneys. The main capability is the removal of waste products (e.g. see Creatinine above) from the blood supply. A secondary capability is the removal of water from the blood supply, and through that, from areas water is over-accumulating.» — [3]
 
 * _Topic Page:_ <a href="/topic/dialysis/">/topic/dialysis/</a>
+* _Category:_ Treatment
 
 #### Refs
 * [1] [NHS](/source/nhsuk/) — <https://www.nhs.uk/conditions/dialysis/>
