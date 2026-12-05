@@ -1,7 +1,6 @@
 | Topic                                                                              | Alternate Name                                |
 |------------------------------------------------------------------------------------|-----------------------------------------------|
 |[Albumin &darr;](#albumin) <a id="a"></a>||
-|[ALP &darr;](#alp)|Alkaline phosphatase|
 |[Ammonia Level &darr;](#ammonia-level)||
 |[Bilirubin &darr;](#bilirubin) <a id="b"></a>||
 |[Gallbladder &darr;](#gallbladder) <a id="g"></a>||

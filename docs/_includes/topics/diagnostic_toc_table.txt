@@ -1,6 +1,7 @@
 | Topic                                                                              | Alternate Name                                |
 |------------------------------------------------------------------------------------|-----------------------------------------------|
 |[AFP &darr;](#afp) <a id="a"></a>|Alpha-Fetoprotein|
+|[ALP &darr;](#alp)|Alkaline phosphatase|
 |[ALT &darr;](#alt)|Alanine aminotransferase|
 |[Angiogram &darr;](#angiogram)||
 |[AST &darr;](#ast)|Aspartate aminotransferase|
