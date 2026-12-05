@@ -1,0 +1,2 @@
+table tr:nth-child(1), /*a*/
+table tr:nth-child(4), /*b*/

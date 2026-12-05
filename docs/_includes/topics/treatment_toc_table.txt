@@ -1,0 +1,5 @@
+| Topic                                                                              | Alternate Name                                |
+|------------------------------------------------------------------------------------|-----------------------------------------------|
+|[Angioplasty &darr;](#angioplasty) <a id="a"></a>||
+|[BRTO &darr;](#brto) <a id="b"></a>|BATO; BRTO; CARTO; PATO; Balloon-occluded transvenous obliteration|
+|[Dialysis &darr;](#dialysis) <a id="d"></a>||

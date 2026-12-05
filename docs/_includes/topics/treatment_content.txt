@@ -1,0 +1,50 @@
+
+
+### [Angioplasty](#angioplasty)
+
+* _Category:_ Treatment
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/22060-angioplasty>
+
+
+
+
+### [BRTO](#brto)
+
+Balloon-occluded retrograde transvenous obliteration (BRTO) generally of the a gastrorenal or gastrocaval shunt.
+
+«The classic BRTO procedure has been largely supplanted by modified techniques which involve shorter procedure times. These include:
+
+* vascular plug-assisted retrograde transvenous obliteration (PARTO)
+* coil-assisted retrograde transvenous obliteration (CARTO)
+* balloon-occluded antegrade transvenous obliteration (BATO)
+
+The techniques employed are typically adapted depending on specific portosystemic anatomy and operator experience and preference.» — [3]
+
+* _Alternate Names:_ BATO; BRTO; CARTO; PATO; Balloon-occluded transvenous obliteration
+* _Category:_ Treatment
+
+#### Refs
+
+* [1] «Balloon-occluded retrograde transvenous obliteration (BRTO)» — <https://www.cirse.org/patients/general-information/ir-procedures/balloon-occluded-retrograde-transvenous-obliteration-brto/>
+* [2] <https://floridaradiologyconsultants.com/interventional-radiology/brto-bato/>
+* [3] [Radiopaedia](/source/radiopaediaorg/) «Balloon-occluded retrograde transvenous obliteration» — <https://radiopaedia.org/articles/balloon-occluded-retrograde-transvenous-obliteration?lang=us>
+* [4] [NIH](/source/nihgov/) «Portosystemic Shunt Syndrome and Endovascular Management of Hepatic Encephalopathy» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4139430/>
+* [5] [NIH](/source/nihgov/) «Balloon-occluded Retrograde Transvenous Obliteration (BRTO): Preprocedural Evaluation and Imaging» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3312157/>
+* [6] «Retrograde Balloon Occlusion Variceal Ablation» — <https://radiologykey.com/retrograde-balloon-occlusion-variceal-ablation/
+
+
+
+
+### [Dialysis](#dialysis)
+«Dialysis functions as a very effective but partial replacement for the processes of the kidneys. The main capability is the removal of waste products (e.g. see Creatinine above) from the blood supply. A secondary capability is the removal of water from the blood supply, and through that, from areas water is over-accumulating.» — [3]
+
+* _Category:_ Treatment
+
+#### Refs
+* [1] [NHS](/source/nhsuk/) — <https://www.nhs.uk/conditions/dialysis/>
+* [2] [NKF](/source/kidneyorg/) — <https://www.kidney.org/atoz/content/dialysisinfo>
+* [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/dialysis>
+
+

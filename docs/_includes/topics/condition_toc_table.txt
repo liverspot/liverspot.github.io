@@ -1,0 +1,15 @@
+| Topic                                                                              | Alternate Name                                |
+|------------------------------------------------------------------------------------|-----------------------------------------------|
+|[ACR &darr;](#acr) <a id="a"></a>|Acute Cellular Rejection|
+|[AIH &darr;](#aih)|Autoimmune hepatitis|
+|[Alcohol-Induced Hepatitis &darr;](#alcohol-induced-hepatitis)||
+|[Alpha-1-antitrypsin deficiency &darr;](#alpha-1-antitrypsin-deficiency)|AATD|
+|[Ascites &darr;](#ascites)||
+|[Asterixis &darr;](#asterixis)||
+|[Atrophy &darr;](#atrophy)||
+|[BK Virus &darr;](#bk-virus) <a id="b"></a>||
+|[Cholangiocarcinoma &darr;](#cholangiocarcinoma) <a id="c"></a>|Bile Duct Cancer|
+|[Cirrhosis &darr;](#cirrhosis)||
+|[CMV &darr;](#cmv)|Human CytoMegaloVirus; HCMV|
+|[Compensated Cirrhosis &darr;](#compensated-cirrhosis)||
+|[Decompensated Cirrhosis &darr;](#decompensated-cirrhosis) <a id="d"></a>||

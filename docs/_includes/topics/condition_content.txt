@@ -1,0 +1,240 @@
+
+
+### [ACR](#acr)
+
+Acute cellular rejection
+
+«While antibody mediated hyper-acute vasculitic rejection is rare in liver transplant recipients, acute and chronic rejection have clinical significance. The liver allograft behaves differently to other solid organ transplants as acute rejection generally does not impair graft survival and chronic rejection (CR) is uncommon. The incidence of acute and chronic rejection has declined in current era due to improved immunosuppressive regimens. Acute rejection generally improves with steroid boluses and steroid resistant rejection is uncommon. CR may improve with escalation of immunosuppression or may result in irreversible loss of graft function leading to retransplantation or death. The current review discusses diagnosis and management of acute and chronic liver allograft rejection» — [1]
+
+«High dose corticosteroids are standard of care for ACR and doses vary at different centers. Usually 500–1000 mg pulse of methylprednisolone is given for 1–3 days followed by taper» — [1]
+
+* _Alternate Names:_ Acute Cellular Rejection
+* _Category:_ Condition
+
+#### Refs 
+
+* [1] [NIH](/source/nihgov/) «Acute and Chronic Rejection After Liver Transplantation: What A Clinician Needs to Know» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC5715482/>
+
+
+
+
+### [AIH](#aih)
+
+«Autoimmune hepatitis 〚AIH〛 is a liver disease that happens when the body's immune system attacks the liver. This can cause swelling, irritation and damage to the liver. The exact cause of autoimmune hepatitis is unclear, but genetic and environmental factors appear to interact over time to trigger the disease.» — [1]
+
+* _Alternate Names:_ Autoimmune hepatitis
+* _Category:_ Condition
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/autoimmune-hepatitis/symptoms-causes/syc-20352153>
+
+Interestingly, the treatment for AIH is similar to the treatment for a post-transplant hepatic replacement procedure: in both cases the body needs to be prevented from attacking the liver but still function effectively against pathogens.
+
+
+
+
+### [Alcohol-Induced Hepatitis](#alcohol-induced-hepatitis)
+
+«Alcohol-induced hepatitis is inflammation of the liver caused by alcohol use. Too much alcohol overloads the liver with toxins and damages the tissues.» — [1]
+
+«Alcohol is a socially accepted hepatotoxin and its use is common worldwide with geographical variability in consumption patterns driven in part by local cultures and habits. The health-related consequences of alcohol are immense and depend on a number of factors related to the patterns of alcohol consumption, as well as, an individual’s co-morbidities and genetic predisposition to alcohol’s pathophysiological effects.» — [2]
+
+«Alcohol-related liver disease (ARLD) is where your liver is damaged by drinking too much alcohol over a long time. Getting help early can stop the damage getting worse.» — [3]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/17853-alcoholic-hepatitis>
+* [2] [NIH](/source/nihgov/) «Acute Alcoholic Hepatitis, the Clinical Aspects» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6130321/>
+* [3] [NHS](/source/nhsuk/) — <https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/>
+* [4] «Use of MELD scores in alcoholic hepatitis» — <https://www.thelancet.com/journals/langas/article/PIIS2468-1253(20)30194-1/abstract>
+
+
+
+
+
+### [Alpha-1-antitrypsin deficiency](#alpha-1-antitrypsin-deficiency)
+
+«Alpha-1-antitrypsin deficiency (AATD) is a condition that's passed through families, called inherited. It can cause damage to the lungs, liver, skin and blood vessels. Not everyone who has AATD develops symptoms or health concerns. People in the same family may have different symptoms.» — [1]
+
+* _Alternate Names:_ AATD
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/alpha-1-antitrypsin-deficiency/symptoms-causes/syc-20588790>
+* [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21175-alpha-1-antitrypsin-deficiency>
+* [3] <https://alpha1.org/what-is-alpha1/>
+
+
+
+
+### [Ascites](#ascites)
+«Ascites is the accumulation of water in the abdomen, commonly due to leakage from the liver’s portal vein. Ascites adds significant body weight as the water accumulates, making movement more difficult. It also pushes on internal organs, and this compression can affect ability to breath, eat, and other body activities.» — [3]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Ascites>
+* [2] [British Liver Trust](/source/britishlivertrustorguk/) — <https://britishlivertrust.org.uk/what-is-ascites/>
+* [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/ascites>
+
+
+
+
+### [Asterixis](#asterixis)
+«Asterixis is an inability to maintain sustained posture, commonly causing hands to flap when the wrist is extended. It is a symptom of hepatic encephalopathy and is why a doctor may ask a patient to hold out their hands.» — [3]
+
+* _Related To:_ [HE](#he)
+* _Category:_ Condition
+
+#### Refs
+* [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Asterixis>
+* [2]&nbsp;<https://www.osmosis.org/answers/asterixis>
+* [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/asterixis>
+
+
+
+
+### [Atrophy](#atrophy)
+
+«Muscle loss during hospitalization is a major clinical concern, as it has been associated with reduced physical function, quality of life, and increased mortality. This review outlines the key causes of muscle wasting and highlights practical strategies to support muscle mass preservation during hospitalization.» — [1]
+
+«National Institutes of Health. Critical care patients can lose up to 3% of leg muscle mass per day.» — [1]
+
+«showing an average loss of about 1 kg (2.2 lbs) within 24 hours of acute care and up to 2.3 kg (5 lbs) by discharge,» — [2]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [LWW](/source/lwwcom/) «
+  Muscle preservation during hospitalization〚…〛» — <https://journals.lww.com/co-clinicalnutrition/fulltext/2025/11000/muscle_preservation_during_hospitalization__energy.3.aspx>
+* [2] [NIH](/source/nihgov/) «Hospitalization and Change in Body Composition and Strength 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3059115/>
+
+
+
+
+### [BK Virus](#bk-virus)
+«The BK virus is a virus that most people get in childhood. Symptoms can feel like a common cold. Once you get a BK virus infection, the virus stays in your system for good but in an inactive state.
+
+When you take anti-rejection medications due to an organ transplant, the BK Virus can become active to the point that it will damage kidneys.» — [3]
+
+The 'BK' are initials for a patient and do not stand for any drug or condition.
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [NKF](/source/kidneyorg/) — <https://www.kidney.org/atoz/content/bk-virus-what-transplant-patients-need-know>
+* [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/BK_virus>
+* [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/bk-virus>
+
+
+
+
+### [Cholangiocarcinoma](#cholangiocarcinoma)
+
+«Cholangiocarcinoma is a type of cancer that forms in the slender tubes (bile ducts) that carry the digestive fluid bile. Bile ducts connect your liver to your gallbladder and to your small intestine.
+
+Cholangiocarcinoma, also known as bile duct cancer, occurs mostly in people older than age 50, though it can occur at any age.
+» — [1]
+
+* _Alternate Names:_ Bile Duct Cancer
+* _Category:_ Condition
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/cholangiocarcinoma/symptoms-causes/syc-20352408>
+
+<span class='topic-arrow' >[&rarr;](/topic/cirrhosis/)</span>
+
+
+
+### [Cirrhosis](#cirrhosis)
+«Cirrhosis is a condition in which your liver is scarred and permanently damaged. Scar tissue replaces healthy liver tissue and prevents your liver from working normally. As cirrhosis gets worse, your liver begins to fail.» — [5]
+
+«Liver cirrhosis (LC) is defined as an advanced stage of liver fibrosis with distortion of the hepatic vasculature and architecture. Histologically, regenerative nodules with fibrous tissues form in response to chronic injury and lead to LC[4,5]. Consequently, disruption of the liver architecture due to liver fibrosis and/or cirrhosis causes hemodynamic instability and portal hypertension. The development of portal hypertension is a hallmark of LC.» — [6]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) — <https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/cirrhosis/symptoms-causes/syc-20351487>
+* [3] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Cirrhosis>
+* [4]&nbsp;<https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=aa67653>
+* [5] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/cirrhosis>
+* [6] [NIH](/source/nihgov/) «Staging of liver fibrosis or cirrhosis 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4381184/>
+* [7] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/15572-cirrhosis-of-the-liver>
+
+
+
+
+### [CMV](#cmv)
+
+«A cytomegalovirus (CMV) infection is a condition caused by a common virus. The CMV virus stays in the body for life after infection.
+
+〚…〛
+
+For people who have weakened immune systems, CMV infection can be fatal. The risk is especially high for people who've had an organ, stem cell or bone marrow transplant.» — [1]
+
+〚…〛
+
+«CMV is a common virus that infects people of all ages. In the United States, nearly 1 in 3 children is already infected with CMV by age 5. Over half of adults have been infected with CMV by age 40.
+
+Once CMV is in a person’s body, it stays there for life and can reactivate. A person can also be re-infected with a different strain of the virus.» — [6]
+
+〚…〛
+
+«Health conditions that stem from CMV infections can include:
+* Vision loss due to swelling called inflammation in the light-sensing layer of the eye. This condition is called retinitis.
+* Digestive system conditions. These include swelling of the colon called colitis, swelling of the esophagus called esophagitis and swelling of the liver called hepatitis.
+* Nervous system problems, including brain inflammation called encephalitis.
+* An infection in one or both lungs called pneumonia.
+» — [1]
+
+«Human cytomegalovirus (HCMV), also called human herpesvirus 5 (HHV-5), is a species of virus in the genus Cytomegalovirus» — [3]
+
+* _Alternate Names:_ Human CytoMegaloVirus; HCMV
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/cmv/symptoms-causes/syc-20355358>
+* [2] [NIH](/source/nihgov/) «Human Cytomegalovirus and Autoimmune Diseases: Where Are We?» — <https://pubmed.ncbi.nlm.nih.gov/33567734/>
+* [3] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Human_cytomegalovirus>
+* [4] [CDC](/source/cdcgov/) — <https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/index.html>
+* [5] [NIH](/source/nihgov/) «Cytomegalovirus (CMV) Infection and Latency» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8001800/>
+* [6] [CDC](/source/cdcgov/) — <https://www.cdc.gov/cytomegalovirus/about/index.html>
+
+
+
+
+### [Compensated Cirrhosis](#compensated-cirrhosis)
+
+« Compensated liver cirrhosis (CLC) is defined as cirrhosis with one or more decompensating events, such as ascites, variceal haemorrhage, or hepatic encephalopathy. Patients with CLC are largely asymptomatic with preserved hepatic function.» — [1]
+
+«Someone with compensated cirrhosis doesn’t necessarily look or feel sick. Their symptoms of the disease may be mild or nonexistent even though the liver is severely scarred.» — [2]
+
+* _Related To:_ [Cirrhosis](#cirrhosis)
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Compensated liver cirrhosis: Natural course and disease-modifying strategies» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10523240/>
+* [2] [ALF](/source/liverfoundationorg/) — <https://liverfoundation.org/about-your-liver/how-liver-diseases-progress/cirrhosis-severe-scarring/#:~:text=decompensated.%20Someone%20with-,compensated%20cirrhosis,-doesn’t%20necessarily%20look>
+
+
+
+
+### [Decompensated Cirrhosis](#decompensated-cirrhosis)
+«Decompensated cirrhosis is defined as an acute deterioration in liver function in a patient with cirrhosis and is characterized by jaundice, ascites, hepatic encephalopathy, hepatorenal syndrome or variceal haemorrhage.
+
+Liver damage and severe scarring can progress to the point where the liver can no longer function properly and the patient will begin to experience more severe symptoms. Liver function will continue to decrease with the patient being more at risk for more severe complications like internal bleeding, liver cancer and liver failure and the need for liver transplant.» — [3]
+
+* _Related To:_ [Cirrhosis](#cirrhosis)
+* _Category:_ Condition
+
+#### Refs
+* [1]&nbsp;<https://www.hepmag.com/blog/compensated-decompensated-cirrhosis>
+* [2]&nbsp;<https://www.hepatitis.va.gov/cirrhosis/patient/decompensated.asp>
+* [3] [NIH](/source/nihgov/) «Management of decompensated cirrhosis» — <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6334027/>
+
+<span class='topic-arrow' >[&rarr;](/topic/dialysis/)</span>
+

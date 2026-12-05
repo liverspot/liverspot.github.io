@@ -1,0 +1,148 @@
+
+
+### [AFP](#afp)
+
+«An AFP tumor marker test is a blood test that measures the level of AFP (alpha-fetoprotein) in a sample of your blood. It's usually used to help diagnose certain types of cancer and to check how well treatment is working.» —  [1]
+
+* _Alternate Names:_ Alpha-Fetoprotein
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/>
+* [2] [URochester](/source/rochesteredu/) — <https://www.urmc.rochester.edu/encyclopedia/content.aspx?contenttypeid=167&contentid=alpha_fetoprotein_tumor_marker>
+
+
+
+
+### [ALT](#alt)
+
+«An alanine aminotransferase test, also called an ALT test, is a blood test to check the health of your liver. ALT is a substance found mostly in the liver. If your liver is OK, the ALT level usually stays low. But when liver cells are irritated or damaged, ALT can leak into the bloodstream. So the ALT level can go up.» — [1]
+
+* _Alternate Names:_ Alanine aminotransferase
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/alanine-aminotransferase-alt-test/about/pac-20582729>
+
+
+
+
+### [Angiogram](#angiogram)
+
+«An angiogram is a diagnostic procedure that uses imaging to show your provider how your blood flows through your blood vessels or heart. An injected contrast material makes it easy to see where blood is moving and where blockages are. Your provider can use X-rays or other types of imaging for your angiogram.» — [1]
+
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/4977-angiography>
+
+
+
+
+### [AST](#ast)
+
+«An aspartate aminotransferase test, also called an AST test, is a blood test. It's commonly used to check the health of the liver. AST is a substance found mostly in the liver. But it's also in the heart, kidneys, muscles and other organs. When tissues in these organs are damaged, AST can leak into the blood. So the AST level goes up.» — [1]
+
+* _Alternate Names:_ Aspartate aminotransferase
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/aspartate-aminotransferase-ast-test/about/pac-20583406>
+
+
+<span class='topic-arrow' >[&rarr;](/topic/asterixis/)</span>
+
+
+
+### [BMP](#bmp)
+
+« A basic metabolic panel (BMP) is a blood test that measures eight different substances in your blood. The panel provides helpful information about your body’s chemical balance and metabolism (how your body transforms the food you eat into energy). » — [1]
+
+* _Alternate Names:_ Basic Metabolic Panel
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/22020-basic-metabolic-panel-bmp>
+
+
+
+
+### [Bubble contrast echocardiogram](#bubble-contrast-echocardiogram)
+
+«What is a bubble contrast echocardiogram?
+
+You may have already had an echocardiogram performed. This is a non-invasive imaging test using ultrasound to look at your heart. Ultrasound is made of high-frequency sound waves which cannot be heard by the human ear. It is used to gain information regarding the structure and function of the heart muscles, chambers of the heart and structures within the heart such as the valves. The test involves placing a probe on the chest and does not use radioactivity.
+
+A bubble contrast echocardiogram uses ultrasound combined with an injection of microbubbles to help determine additional information.» — [1]
+
+«A. A bubble study, which is done during an echocardiogram (heart ultrasound), can provide added information about blood flow through your heart. Doctors often do bubble studies on people who experience an unexpected stroke — that is, those who have no obvious stroke risk factors, such as high blood pressure or atrial fibrillation. The results can provide clues about a possible cause and may affect the treatment you receive.
+
+During the test, a technician injects a solution into a vein in your arm. The fluid contains tiny bubbles of air, which then circulate through your bloodstream to the right side of your heart. You'll be asked to cough or bear down, which briefly increases the pressure in the heart's right side. On the ultrasound image, the bubbles can be seen traveling into the heart's upper chamber (atrium), then down to the lower chamber (ventricle), and then out through the pulmonary artery into the lungs, where they are filtered out of the blood.» — [2]
+
+«A bubble study is an ultrasound test that uses a contrast agent, called agitated saline, to examine blood flow in your heart and lungs. The saline contains tiny bubbles (microbubbles) that appear in the images and can show if blood is flowing the wrong way. It’s a common test for diagnosing a patent foramen ovale, which is a hole in your heart.» — [3]
+
+
+* _Alternate Names:_ Bubble Study
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] [NHS](/source/nhsuk/) — <https://www.chelwest.nhs.uk/your-visit/patient-leaflets/medicine-services/bubble-contrast-echocardiogram-echo>
+* [2] <https://www.harvardhealth.org/heart-health/what-is-a-bubble-study>
+* [3] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/bubble-study>
+
+
+
+
+### [BUN Test](#bun-test)
+
+* _Alternate Names:_ Blood-urea-nitrogen
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/blood-urea-nitrogen/about/pac-20384821>
+
+
+
+
+### [Creatinine Test](#creatinine-test)
+
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/creatinine-test/about/pac-20384646>
+
+
+
+
+### [CTA](#cta)
+
+«A CT angiogram 〚Computed Tomography Angiogram〛 is a test that checks for blockages and other problems in your arteries. It’s a CT scan with the added benefit of contrast dye. A healthcare provider injects the dye into a vein in your arm. The dye flows through your blood vessels and makes them look bright on the CT images. This means it’s easier to see blood flow and spot issues.» — [1]
+
+
+* _Alternate Names:_ Computed Tomography Angiogram
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/ct-angiogram>
+
+
+
+
+### [CT Scan](#ct-scan)
+
+«A CT (computed tomography) scan is an imaging test that helps healthcare providers detect diseases and injuries. It uses a series of X-rays and a computer to create detailed images of your bones and soft tissues. A CT scan is painless and noninvasive. You might go to a hospital or imaging center for your CT scan.» — [1]
+
+
+* _Alternate Names:_ Computed Tomography Scan
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/4808-ct-computed-tomography-scan>
+
+
