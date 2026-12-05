@@ -55,7 +55,6 @@ The following entries are treatments that are used to treat conditions associate
 There is a broader collection of information available at [Topics](/topics).
 
 * *Index:*  &nbsp;&nbsp; [A-C](#a) &nbsp;•&nbsp; [D-F](#d) &nbsp;•&nbsp; [G-H](#g) &nbsp;•&nbsp; [I-L](#i) &nbsp;•&nbsp; [M-O](#m) &nbsp;•&nbsp; [P-S](#p) &nbsp;•&nbsp; [T-U](#t) &nbsp;•&nbsp; [V-Z](#v)
-* *Entries:* &nbsp;&nbsp; [A&darr;](#acr) &nbsp;•&nbsp; [D&darr;](#deceased-organ-donation) &nbsp;•&nbsp; [G&darr;](#gabapentin) &nbsp;•&nbsp; [I&darr;](#icu) &nbsp;•&nbsp; [M&darr;](#medical-marijuana) &nbsp;•&nbsp; [P&darr;](#paracentesis) &nbsp;•&nbsp; [T&darr;](#tace) &nbsp;•&nbsp; [V&darr;](#valcyte)
 
 ## Index
 
