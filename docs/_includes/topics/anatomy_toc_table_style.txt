@@ -1,2 +1,4 @@
 table tr:nth-child(1), /*a*/
 table tr:nth-child(4), /*b*/
+table tr:nth-child(5), /*g*/
+table tr:nth-child(7), /*h*/

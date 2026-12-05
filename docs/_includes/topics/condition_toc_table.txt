@@ -13,3 +13,27 @@
 |[CMV &darr;](#cmv)|Human CytoMegaloVirus; HCMV|
 |[Compensated Cirrhosis &darr;](#compensated-cirrhosis)||
 |[Decompensated Cirrhosis &darr;](#decompensated-cirrhosis) <a id="d"></a>||
+|[Diverticulitis &darr;](#diverticulitis)||
+|[DRESS &darr;](#dress)|Drug Reaction with Eosinophilia and Systemic Symptoms|
+|[Dysphagia &darr;](#dysphagia)||
+|[Edema &darr;](#edema) <a id="e"></a>|Oedema|
+|[Encephalitis &darr;](#encephalitis)||
+|[Encephalopathy &darr;](#encephalopathy)||
+|[Epstein-Barr Virus &darr;](#epstein-barr-virus)|EBV|
+|[ESLD &darr;](#esld)|End-Stage Liver Disease|
+|[Esophageal Varices &darr;](#esophageal-varices)||
+|[Foot Drop &darr;](#foot-drop) <a id="f"></a>|Drop Foot|
+|[Gallbladder Cancer &darr;](#gallbladder-cancer) <a id="g"></a>||
+|[HE &darr;](#he) <a id="h"></a>|Hepatic Encephalopathy; Portosystemic Encephalopathy|
+|[Hemochromatosis &darr;](#hemochromatosis)||
+|[Hepatic hydrothorax &darr;](#hepatic-hydrothorax)|HH|
+|[Hepatitis &darr;](#hepatitis)||
+|[Hepatopulmonary Syndrome &darr;](#hepatopulmonary-syndrome)||
+|[Hyperbilirubinemia &darr;](#hyperbilirubinemia)||
+|[Hypoalbuminemia &darr;](#hypoalbuminemia)||
+|[Hypomagnesium &darr;](#hypomagnesium)||
+|[Hyponatremia &darr;](#hyponatremia)||
+|[ICU Delirium &darr;](#icu-delirium) <a id="i"></a>||
+|[Itching &darr;](#itching)||
+|[Jaundice &darr;](#jaundice) <a id="j"></a>||
+|[Kidney Failure &darr;](#kidney-failure) <a id="k"></a>||

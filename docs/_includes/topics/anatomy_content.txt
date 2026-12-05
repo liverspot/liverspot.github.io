@@ -52,3 +52,58 @@
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/bilirubin>
 
 
+
+
+### [Gallbladder](#gallbladder)
+
+« gallbladder attached to the donor liver will be detached to ensure that it does not cause problems with your new liver, and your gallbladder will also be removed. » — [1]
+
+* _Category:_ Anatomy
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «A “reappearance” of gallbladder in a liver transplant recipient» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6230845/>
+* [2]&nbsp;<https://www.dukehealth.org/treatments/transplant-program/liver-transplant/liver-transplant-surgery>
+
+
+
+
+### [GFR and Aging](#gfr-and-aging)
+
+«This paper discusses the known effects of ageing on GFR 〚Glomerular Filtration Rate〛and the consequences of using a classification system for defining CKD that does not take into account the normal decline of GFR with ageing» — [1]
+
+
+* _Alternate Names:_ Glomerular Filtration Rate
+* _Category:_ Anatomy
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Ageing and the Glomerular Filtration Rate» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC2744545/>
+
+
+
+
+
+### [HLA](#hla)
+
+«HLA DSA (Human Leukocyte Antigen Donor-Specific Antibody) refers to antibodies in a transplant recipient's bloodstream that specifically target and attack the unique HLA proteins of a donor. These are routinely monitored because they can trigger immune rejection of a transplanted organ or stem cells» — [AI:Google]
+
+
+* _Alternate Names:_ Human Leukocyte Antigen
+* _Category:_ Anatomy
+
+#### Refs
+* [1] [ScienceDirect](/source/sciencedirectcom/) — <https://www.sciencedirect.com/topics/medicine-and-dentistry/hla-antigen>
+* [2] [NIH](/source/nihgov/) «Donor specific anti-HLA antibodies in hematopoietic stem cell transplantation 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10920073/>
+* [3]&nbsp;<https://mlabs.umich.edu/tests/hla-donor-specific-antibody>
+
+
+
+
+### [HPMV](#hpmv)
+
+* _Alternate Names:_ Human Metapneumovirus
+* _Category:_ Anatomy
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22443-human-metapneumovirus-hmpv>
+
+

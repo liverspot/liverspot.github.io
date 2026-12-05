@@ -3,3 +3,13 @@
 |[Angioplasty &darr;](#angioplasty) <a id="a"></a>||
 |[BRTO &darr;](#brto) <a id="b"></a>|BATO; BRTO; CARTO; PATO; Balloon-occluded transvenous obliteration|
 |[Dialysis &darr;](#dialysis) <a id="d"></a>||
+|[Drug Regimen &darr;](#drug-regimen)||
+|[ESWL &darr;](#eswl) <a id="e"></a>|Extracorporeal Shock Wave Lithotripsy|
+|[Fistula &darr;](#fistula) <a id="f"></a>||
+|[HCC Ablation &darr;](#hcc-ablation) <a id="h"></a>||
+|[Hemodialysis &darr;](#hemodialysis)||
+|[Immunosuppressant &darr;](#immunosuppressant) <a id="i"></a>||
+|[Immunosuppression &darr;](#immunosuppression)||
+|[Intravenous Immunoglobulin &darr;](#intravenous-immunoglobulin)|IVIG|
+|[IOP &darr;](#iop)|Intensive Outpatient Program|
+|[J-Tube &darr;](#j-tube) <a id="j"></a>|Jejunal Tube|

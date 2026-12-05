@@ -10,3 +10,16 @@
 |[Creatinine Test &darr;](#creatinine-test) <a id="c"></a>||
 |[CTA &darr;](#cta)|Computed Tomography Angiogram|
 |[CT Scan &darr;](#ct-scan)|Computed Tomography Scan|
+|[DXA scan &darr;](#dxa-scan) <a id="d"></a>|Dual-Energy X-Ray Absorptiometry|
+|[eGFR &darr;](#egfr) <a id="e"></a>|Estimated Glomerular Filtration Rate|
+|[ERCP &darr;](#ercp)|Endoscopic retrograde cholangiopancreatography|
+|[FIB-4 &darr;](#fib-4) <a id="f"></a>|Fibrosis-4|
+|[Fibroscan &darr;](#fibroscan)||
+|[Fine-Needle Aspiration &darr;](#fine-needle-aspiration)|FNA|
+|[GGT &darr;](#ggt) <a id="g"></a>|Gamma-glutamyl Transferase|
+|[HCC GALAD model &darr;](#hcc-galad-model) <a id="h"></a>|Hepatocellular Carcinoma: Gender, Age, L3, AFP, DCP|
+|[Hemaglobin A1C Test &darr;](#hemaglobin-a1c-test)|HbA1C; A1C|
+|[HIDA Scan &darr;](#hida-scan)|Hepatobiliary iminodiacetic acid|
+|[INR &darr;](#inr) <a id="i"></a>|International Normalized Ratio|
+|[Kidney Biopsy &darr;](#kidney-biopsy) <a id="k"></a>||
+|[Kt/V &darr;](#ktv)||

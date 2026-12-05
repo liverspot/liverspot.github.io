@@ -50,7 +50,7 @@ table tr:nth-child(1) /*Z*/
 </style>
 
 
-The following entries contain information on topics that have been brought up during discussions related to organ disease and treatments.  There is also a page specifically for the [Drugs](/drugs) listed below.
+The following entries contain information on topics that have been brought up during discussions related to organ disease and treatments.  There are also pages specifically for [Anatomies](/anatomies), [Conditions](/conditions), [Diagnostics](/diagnostics), [Drugs](/drugs), and [Treatments](/treatments) listed below.
 
 * *Index:*  &nbsp;&nbsp; [A-C](#a) &nbsp;•&nbsp; [D-F](#d) &nbsp;•&nbsp; [G-H](#g) &nbsp;•&nbsp; [I-L](#i) &nbsp;•&nbsp; [M-O](#m) &nbsp;•&nbsp; [P-S](#p) &nbsp;•&nbsp; [T-U](#t) &nbsp;•&nbsp; [V-Z](#v)
 * *Entries:* &nbsp;&nbsp; [A&darr;](#acr) &nbsp;•&nbsp; [D&darr;](#deceased-organ-donation) &nbsp;•&nbsp; [G&darr;](#gabapentin) &nbsp;•&nbsp; [I&darr;](#icu) &nbsp;•&nbsp; [M&darr;](#medical-marijuana) &nbsp;•&nbsp; [P&darr;](#paracentesis) &nbsp;•&nbsp; [T&darr;](#tace) &nbsp;•&nbsp; [V&darr;](#valcyte)
@@ -682,6 +682,9 @@ Liver damage and severe scarring can progress to the point where the liver can n
 «Diverticula are common, especially after age 50. They are usually found in the lower part of the colon. Most often, they don't cause problems. The presence of diverticula is called diverticulosis. Diverticulosis isn't a disease condition.
 When these pouches become inflamed, the condition is called diverticulitis. Inflammation is immune system activity that increases blood flow and fluids to a site in the body and delivers disease-fighting cells. Inflammation of diverticula can cause severe pain, fever, nausea and changes in your stool habits.» — [1]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/diverticulitis/symptoms-causes/syc-20371758>
 
 
@@ -701,6 +704,7 @@ Donor and Recipient contact and letter writing resources.
 «Drug Reaction with Eosinophilia and Systemic Symptoms (DRESS) Syndrome» — [1]
 
 * _Alternate Names:_ Drug Reaction with Eosinophilia and Systemic Symptoms
+* _Category:_ Condition
 
 #### Refs
 * [1] <https://dermskinhealth.com/mohs-surgery-on-lower-leg/>
@@ -708,6 +712,9 @@ Donor and Recipient contact and letter writing resources.
 ### [Drug Regimen](#drug-regimen)
 «A drug regimen describes the specific instructions and schedule for administering one or more drugs to a patient. It includes factors such as drug dosage, frequency, route of administration, and duration of treatment.» — [2]
 
+* _Category:_ Treatment
+
+#### Refs
 * [1]&nbsp;<https://www.jove.com/science-education/14419/drug-dosage-regimen-overview>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/drug-regimen>
 * [3] [DAIR](/source/dairbookcom/) «Post Transplant Drug Regimen» — <https://www.dairbook.com/stories/mark-20240229a>
@@ -738,6 +745,7 @@ A Donor Service Area (DSA) is a smaller portion of a UNOS Region in which organs
 
 
 * _Alternate Names:_ Dual-Energy X-Ray Absorptiometry
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/10683-dexa-dxa-scan-bone-density-test>
@@ -745,6 +753,9 @@ A Donor Service Area (DSA) is a smaller portion of a UNOS Region in which organs
 ### [Dysphagia](#dysphagia)
 Dysphagia is an inability to swallow properly. Food and liquids orally taken can be aspirated (inhaled) and cause pneumonia and other illness.
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/dysphagia/symptoms-causes/syc-20372028>
 
 ### [Edema](#edema)
@@ -752,6 +763,7 @@ Edema (or Oedema) is swelling caused by too much fluid trapped in the body's tis
 
 
 * _Alternate Names:_ Oedema
+* _Category:_ Condition
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/edema/symptoms-causes/syc-20366493>
@@ -785,6 +797,7 @@ Or more simply, expressing in percent of 100:
 #### Additional Info
 
 * _Alternate Names:_ Estimated Glomerular Filtration Rate
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -799,6 +812,10 @@ Or more simply, expressing in percent of 100:
 
 ### [Encephalitis](#encephalitis)
 «Encephalitis is swelling of the brain. Frequently also used as an easier to pronounce version of encephalopathy by laymen, myself included.» — [4]
+
+* _Category:_ Condition
+
+#### Refs
 * [1] [NIH](/source/nihgov/) — <https://www.ninds.nih.gov/health-information/disorders/encephalitis>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/encephalitis/symptoms-causes/syc-20356136>
 * [3] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Encephalitis>
@@ -807,6 +824,9 @@ Or more simply, expressing in percent of 100:
 ### [Encephalopathy](#encephalopathy)
 «Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (about the brain) and ‘pathos’ (disease). Depending on severity encephalopathy can show up as symptoms from headaches to coma. Hepatic encephalopathy (HE) is caused by liver problems and accumulated toxins in the blood.» — [3]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/encephalopathy>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21220-hepatic-encephalopathy>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/encephalopathy>
@@ -816,6 +836,7 @@ Or more simply, expressing in percent of 100:
 «Epstein-Barr virus (EBV) is a very common viral infection that spreads through saliva and body fluids. EBV is a type of herpesvirus called herpesvirus 4. Most cases of EBV don’t cause symptoms. Other cases, especially in adolescents and young adults, can lead to infectious mononucleosis.» — [1]
 
 * _Alternate Names:_ EBV
+* _Category:_ Condition
 
 #### Refs
 
@@ -828,6 +849,7 @@ Or more simply, expressing in percent of 100:
 
 
 * _Alternate Names:_ Endoscopic retrograde cholangiopancreatography
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/endoscopic-retrograde-cholangiopancreatography-ercp>
@@ -842,6 +864,7 @@ End-Stage Liver Disease (ESLD) is when the liver is damaged beyond repair due to
 
 
 * _Alternate Names:_ End-Stage Liver Disease
+* _Category:_ Condition
 
 #### Refs
 * [1] [NHS](/source/nhsuk/) — <https://www.nhsbt.nhs.uk/organ-transplantation/liver/is-a-liver-transplant-right-for-you/end-stage-liver-disease/>
@@ -850,6 +873,9 @@ End-Stage Liver Disease (ESLD) is when the liver is damaged beyond repair due to
 ### [Esophageal Varices](#esophageal-varices)
 Esophageal varices are enlarged veins in the esophagus, the tube that connects the throat and stomach. Esophageal varices most often happen in people with serious liver diseases.
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/esophageal-varices/symptoms-causes/syc-20351538>
 
 ### [ESWL](#eswl)
@@ -857,6 +883,7 @@ Esophageal varices are enlarged veins in the esophagus, the tube that connects t
 «Extracorporeal shock wave lithotripsy 〚ESWL〛is a procedure to break up stones inside the urinary tract, bile ducts or pancreatic duct with a series of shock waves generated by a machine called a lithotripter.» — [1]
 
 * _Alternate Names:_ Extracorporeal Shock Wave Lithotripsy
+* _Category:_ Treatment
 
 #### Refs
 * [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/conditions-and-diseases/kidney-stones/extracorporeal-shock-wave-lithotripsy-eswl>
@@ -904,6 +931,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 «We use FIB-4 as an initial assessment. In chronic HCV, when combined with APRI, it has excellent negative predictive value for excluding advanced fibrosis. The positive predictive value is less clear.  Those with FIB-4 >1.5 and/or APRI >0.5 often go on to liver elastography.» — [1]
 
 * _Alternate Names:_ Fibrosis-4
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [MDCalc](/source/mdcalccom/) — <https://www.mdcalc.com/calc/2200/fibrosis-4-fib-4-index-liver-fibrosis>
@@ -913,6 +941,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 «FibroScan is a special ultrasound technology that measures liver stiffness (hardness) and fatty changes in your liver. These measurements help your healthcare provider learn more about your liver disease» — [1]
 
 * _Topic Page:_ <a href="/topic/fibroscan/">/topic/fibroscan/</a>
+* _Category:_ Diagnostic
 
 #### Refs
 * [1]&nbsp;<https://www.mskcc.org/cancer-care/patient-education/understanding-your-fibroscan-results>
@@ -943,6 +972,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 
 * _Alternate Names:_ FNA
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/17872-fine-needle-aspiration-fna>
@@ -951,6 +981,9 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 ### [Fistula](#fistula)
 «An Arteriovenous (AV) fistula is a direct connection between an artery and a vein. Normal blood flow goes from arteries through capillaries and then into veins. The fistula’s direct connection causes much more blood flow into a vein. Surgically creating a fistula in a chronic hemodialysis patient enables more effective and safer treatment compared to using a central venous catheter.» — [3]
 
+* _Category:_ Treatment
+
+#### Refs
 * [1] [Yale Medicine](/source/yalemedicineorg/) — <https://www.yalemedicine.org/conditions/preparing-dialysis-av-fistula>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/arteriovenous-fistula/symptoms-causes/syc-20369567>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/fistula>
@@ -972,6 +1005,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 
 * _Alternate Names:_ Drop Foot
+* _Category:_ Condition
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/foot-drop/symptoms-causes/syc-20372628>
@@ -1011,6 +1045,9 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 « gallbladder attached to the donor liver will be detached to ensure that it does not cause problems with your new liver, and your gallbladder will also be removed. » — [1]
 
+* _Category:_ Anatomy
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «A “reappearance” of gallbladder in a liver transplant recipient» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6230845/>
 * [2]&nbsp;<https://www.dukehealth.org/treatments/transplant-program/liver-transplant/liver-transplant-surgery>
 
@@ -1018,6 +1055,9 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gallbladder cancer] is recognized as a specific MELD exception condition, often receiving a score equal to the median MELD at transplant (MMaT) minus 3 points, subject to National Liver Review Board (NLRB) approval. 
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Current status of liver transplantation for cholangiocarcinoma» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8790328/>
 
 
@@ -1027,6 +1067,7 @@ Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gall
 
 
 * _Alternate Names:_ Glomerular Filtration Rate
+* _Category:_ Anatomy
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Ageing and the Glomerular Filtration Rate» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC2744545/>
@@ -1038,6 +1079,7 @@ Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gall
 
 
 * _Alternate Names:_ Gamma-glutamyl Transferase
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/gamma-glutamyl-transferase-ggt-test/>
@@ -1067,6 +1109,8 @@ Professional Education
 «Local ablation for hepatocellular carcinoma (HCC), a non-surgical option that directly targets and destroys tumor cells, has advanced significantly since the 1990s. Therapies with different energy sources, such as radiofrequency ablation, microwave ablation, and cryoablation, employ different mechanisms to induce tumor necrosis. The precision, safety, and effectiveness of these therapies have increased with advances in guiding technologies and device improvements. Consequently, local ablation has become the firstline treatment for early-stage HCC. » — [1]
 
 * _Topic Page:_ <a href="/topic/hcc-ablation/">/topic/hcc-ablation/</a>
+* _Category:_ Treatment
+
 
 #### Refs
 * [1] [JLC](/source/e-jlcorg/) «Local ablation for hepatocellular carcinoma: 2024 expert consensus-based practical recommendation of the Korean Liver Cancer Association» — <https://www.e-jlc.org/journal/view.php?number=576>
@@ -1077,6 +1121,7 @@ Professional Education
 « The GALAD model has been demonstrated to have higher diagnostic accuracy for the detection of hepatocellular carcinoma (HCC) when compared to the use AFP, AFP-L3, and DCP markers alone or in combination. The performance of the GALAD score has also been reported to be superior to ultrasound for HCC detection» — [1]
 
 * _Alternate Names:_ Hepatocellular Carcinoma: Gender, Age, L3, AFP, DCP
+* _Category:_ Diagnostic
 
 #### Refs
 * [1]&nbsp;<https://www.mayocliniclabs.com/test-catalog/overview/606585>
@@ -1096,6 +1141,7 @@ Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (
 * _Alternate Names:_ Hepatic Encephalopathy; Portosystemic Encephalopathy
 * _Topic Page:_ <a href="/topic/he/">/topic/he/</a>
 * _Mentioned By:_ [Asterixis](#asterixis)
+* _Category:_ Condition
 
 
 #### Refs
@@ -1112,6 +1158,7 @@ Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (
 
 
 * _Alternate Names:_ HbA1C; A1C
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/>
@@ -1122,12 +1169,18 @@ Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (
 
 Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much iron from the food you eat. Excess iron is stored in your organs, especially your liver, heart and pancreas. Too much iron can lead to life-threatening conditions, such as liver disease, heart problems and diabetes.
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hemochromatosis/symptoms-causes/syc-20351443>
 
 ### [Hemodialysis](#hemodialysis)
 
 «Hemodialysis is dialysis done by pulling blood from the body and running it through a dialyzer (filter) along with a dialysate (solution) to filter the blood of toxins.» — [2]
 
+* _Category:_ Treatment
+
+#### Refs
 * [1] [NIH](/source/nihgov/) — <https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/hemodialysis>
 
@@ -1137,6 +1190,7 @@ Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much ir
 
 
 * _Alternate Names:_ HH
+* _Category:_ Condition
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Pleural effusion in liver disease» — <https://pubmed.ncbi.nlm.nih.gov/21213201/>
@@ -1145,6 +1199,9 @@ Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much ir
 ### [Hepatitis](#hepatitis)
 «Hepatitis means inflammation of the liver. Usually the term is short for one of the five [Viral Hepatitis](#viral-hepatitis) strains: Hepatitis A, B, C, D and E.» — [1]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/hepatitis>
 
 ### [Hepatopulmonary Syndrome](#hepatopulmonary-syndrome)
@@ -1164,6 +1221,10 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 * Hepatic artery thrombosis*
 » — [3]
 
+#### Additional Information
+
+* _Category:_ Condition
+
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hepatopulmonary-syndrome/symptoms-causes/syc-20373350>
 * [2] [NIH](/source/nihgov/) «Impact of the Hepatopulmonary Syndrome MELD Exception Policy on Outcomes of Patients After Liver Transplantation: An Analysis of the UNOS Database» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3992191/>
@@ -1177,6 +1238,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 
 * _Alternate Names:_ Hepatobiliary iminodiacetic acid
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/17099-hida-scan>
@@ -1189,6 +1251,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 
 * _Alternate Names:_ Human Leukocyte Antigen
+* _Category:_ Anatomy
 
 #### Refs
 * [1] [ScienceDirect](/source/sciencedirectcom/) — <https://www.sciencedirect.com/topics/medicine-and-dentistry/hla-antigen>
@@ -1198,6 +1261,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 ### [HPMV](#hpmv)
 
 * _Alternate Names:_ Human Metapneumovirus
+* _Category:_ Anatomy
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22443-human-metapneumovirus-hmpv>
@@ -1212,6 +1276,9 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 «Hyperbilirubinemia is a condition in which there is a build up of bilirubin in the blood, causing yellow discoloration of the eyes and skin, called jaundice. 〚…〛» — [1]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [CHOP](/source/chopedu/) — <https://www.chop.edu/conditions-diseases/hyperbilirubinemia-and-jaundice>
 
 ### [Hypo](#hypo)
@@ -1224,6 +1291,9 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 «Hypoalbuminemia, or low albumin levels in your blood, affects your body’s ability to manage body fluids. Albumin is a protein that keeps fluid inside your blood vessels. It also transports vitamins, enzymes and hormones throughout your body. Hypoalbuminemia happens when your body doesn’t produce enough albumin, or you lose unusually large amounts of it when you pee or poop. This condition is often a symptom of health issues like heart failure and kidney disease» — [1]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22529-hypoalbuminemia>
 
 
@@ -1243,6 +1313,9 @@ Your provider will also prescribe a treatment plan to manage the underlying caus
 
 «By consuming foods high in magnesium, such as green vegetables, fruit, whole grains, cereals, and legumes, one can meet the RDA for this mineral. In order of highest to lowest magnesium concentration, some foods include Trusted Source:» — [1]
 
+* _Category:_ Condition
+
+#### Refs
 * [1]&nbsp;<https://www.relainstitute.com/articles/magnesium-deficiency-foods-to-eat-and-treatment-options/>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/23264-hypomagnesemia>
 * [3]&nbsp;<https://www.chp.edu/our-services/transplant/liver/education/medications/tacrolimus-prograf#:~:text=Tacrolimus%20Drug%20Interactions>
@@ -1258,6 +1331,9 @@ Sodium is an important mineral that helps balance the amount of fluid (water) in
 
 In hyponatremia, one or more factors cause the sodium in the body to be diluted. These factors can range from an underlying medical condition to drinking too much water. When this happens, the body's water levels rise, and cells begin to swell. This swelling can cause many health problems, from mild to life-threatening.» — [2]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [NKF](/source/kidneyorg/) — <https://www.kidney.org/kidney-topics/hyponatremia-low-sodium-level-blood>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hyponatremia/symptoms-causes/syc-20373711>
 
@@ -1274,11 +1350,17 @@ In hyponatremia, one or more factors cause the sodium in the body to be diluted.
 
 Delirium that occurs either concurrently to being in the ICU or actually caused by aspects of being in the ICU of a hospital.
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/podcasts/respiratory-inspirations/understanding-delirium-in-patients-in-the-intensive-care-unit>
 
 ### [Immunosuppressant](#immunosuppressant)
 «Immunosuppressants are drugs or medicines that lower the body's ability to reject a transplanted organ. Another term for these drugs is anti-rejection drugs.» — [5]
 
+* _Category:_ Treatment
+
+#### Refs
 * [1] [NKF](/source/kidneyorg/) — <https://www.kidney.org/atoz/content/immuno>
 * [2] [NIH](/source/nihgov/) «Immunosuppressive Drugs» — <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8987166/>
 * [3] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/10418-immunosuppressants>
@@ -1289,6 +1371,7 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 ### [Immunosuppression](#immunosuppression)
 
 * _Topic Page:_ <a href="/topic/immunosuppression/">/topic/immunosuppression/</a>
+* _Category:_ Treatment
 
 #### Refs
 * [1] [AASLD](/source/aasldorg/) — <https://www.aasld.org/liver-fellow-network/core-series/clinical-pearls/beginners-guide-liver-transplant-immunosuppression>
@@ -1297,6 +1380,7 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 «An International Normalized Ratio (INR) test calculates how long it takes for blood to clot compared to a normal healthy person (with a value of ‘1’). Blood thinners and illness can cause blood to take several times longer than normal to clot.» — [3]
 
 * _Alternate Names:_ International Normalized Ratio
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/>
@@ -1309,6 +1393,7 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 
 
 * _Alternate Names:_ IVIG
+* _Category:_ Treatment
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/ivig-intravenous-immunoglobulin>
@@ -1319,6 +1404,7 @@ An Intensive Outpatient Program (IOP) is a hospital program that meets several t
 
 
 * _Alternate Names:_ Intensive Outpatient Program
+* _Category:_ Treatment
 
 #### Refs
 * [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Intensive_outpatient_program>
@@ -1363,6 +1449,8 @@ An Intensive Outpatient Program (IOP) is a hospital program that meets several t
 * Zyrtec, Cetirizine Hydrochloride (different names-same drug).
 » — [3]
 
+* _Category:_ Condition
+
 #### Refs
 * [1] [Healthline](/source/healthlinecom/) — <https://www.healthline.com/health/liver-disease-and-itching>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/itching>
@@ -1372,6 +1460,7 @@ An Intensive Outpatient Program (IOP) is a hospital program that meets several t
 A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to your duodenum (small intestine). It is used to deliver food and medicines to people who are incapable of orally consuming them.
 
 * _Alternate Names:_ Jejunal Tube
+* _Category:_ Treatment
 
 #### Refs
 * [1]&nbsp;<https://starship.org.nz/guidelines/gastrostomy-transgastric-jejunal-jejunal-tube-care/>
@@ -1393,6 +1482,9 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 
 «Jaundice is a yellow color of the skin, mucus membranes, or eyes. The yellow coloring comes from bilirubin, a byproduct of old red blood cells. Jaundice can be a symptom of several health problems.»
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/ency/article/000210.htm>
 
 
@@ -1418,7 +1510,9 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 
 » — [1]
 
+* _Category:_ Diagnostic
 
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/kidney-biopsy/about/pac-20394494>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/procedures/21160-kidney-biopsy>
 
@@ -1426,11 +1520,17 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 
 «Your kidneys' primary function is to filter and excrete waste products. To find out how well your kidneys are doing, we measure the quantity of waste that circulates in your blood» — [1]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] «The Kidney Failure Risk Equation» — <https://kidneyfailurerisk.com>
 
 ### [Kt/V](#ktv)
 The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo or peritoneal)
 
+* _Category:_ Diagnostic
+
+#### Refs
 * [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Kt/V>
 * [2] [ScienceDirect](/source/sciencedirectcom/) — <https://www.sciencedirect.com/topics/medicine-and-dentistry/kt-v>
 * [3] [NIH](/source/nihgov/) «Association of Kt/V and creatinine clearance with outcomes in anuric peritoneal dialysis patients» — <https://pubmed.ncbi.nlm.nih.gov/18617306/>

@@ -146,3 +146,230 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/4808-ct-computed-tomography-scan>
 
 
+
+
+### [DXA scan](#dxa-scan)
+
+«A DXA scan is an imaging test that measures the strength of your bones. It uses X-rays to measure your bone density. DXA is an abbreviation for dual-energy X-ray absorptiometry.» — [1]
+
+
+* _Alternate Names:_ Dual-Energy X-Ray Absorptiometry
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/10683-dexa-dxa-scan-bone-density-test>
+
+
+
+
+### [eGFR](#egfr)
+
+eGFR is an estimated value of GFR (glomerular filtration rate) based on another bodily measurement.  The most common is creatinine.
+
+«A calculation used to estimate how well your kidneys are filtering wastes produced by your body, such as:
+* creatinine (a waste product that comes from the normal wear and tear on muscles)
+* cystatin C (a protein that slows down the breakdown of other protein cells)
+
+» — [2]
+
+The calculation for eGFR based on serum-creatinine (SCr) is the following formula where:
+* eGFR = estimated GFR in mL/min/1.73 m2
+* SCr = standardized serum creatinine in mg/dL
+* κ = 0.7 (females) or 0.9 (males)
+* α = -0.241 (females) or -0.302 (males)
+* min = indicates the minimum of SCr/κ or 1
+* max = indicates the maximum of SCr/κ or 1
+* age = years
+
+«eGFR = 142 × min(SCr/κ,1)^α × max(SCr/κ,1)^-1.200 × 0.9938Age × 1.012 [if female]» — [1]
+
+Or more simply, expressing in percent of 100: 
+  * Women: 90% / SCr^1.2 • {SCr > 0.7} — <https://www.desmos.com/calculator/x0i9pjl68i>
+  * Men: 120% / SCr^1.2 • {SCr > 0.9} — <https://www.desmos.com/calculator/kvjclma4yr>
+
+#### Additional Info
+
+* _Alternate Names:_ Estimated Glomerular Filtration Rate
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] [NIH](/source/nihgov/) «eGFR Equations for Adults» — <https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults>
+* [2] [NKF](/source/kidneyorg/) — <https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr>
+
+
+
+
+
+### [ERCP](#ercp)
+
+«Endoscopic retrograde cholangiopancreatography (ERCP) is a procedure to diagnose and treat problems in the liver, gallbladder, bile ducts, and pancreas» — [1]
+
+
+* _Alternate Names:_ Endoscopic retrograde cholangiopancreatography
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/endoscopic-retrograde-cholangiopancreatography-ercp>
+* [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/4951-ercp-endoscopic-retrograde-cholangiopancreatography>
+
+
+
+
+### [FIB-4](#fib-4)
+Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarring in HCV and HBV patients, to assess need for biopsy.
+
+«We use FIB-4 as an initial assessment. In chronic HCV, when combined with APRI, it has excellent negative predictive value for excluding advanced fibrosis. The positive predictive value is less clear.  Those with FIB-4 >1.5 and/or APRI >0.5 often go on to liver elastography.» — [1]
+
+* _Alternate Names:_ Fibrosis-4
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [MDCalc](/source/mdcalccom/) — <https://www.mdcalc.com/calc/2200/fibrosis-4-fib-4-index-liver-fibrosis>
+
+<span class='topic-arrow' >[&rarr;](/topic/fibroscan/)</span>
+
+
+
+### [Fibroscan](#fibroscan)
+«FibroScan is a special ultrasound technology that measures liver stiffness (hardness) and fatty changes in your liver. These measurements help your healthcare provider learn more about your liver disease» — [1]
+
+* _Category:_ Diagnostic
+
+#### Refs
+* [1]&nbsp;<https://www.mskcc.org/cancer-care/patient-education/understanding-your-fibroscan-results>
+* [2]&nbsp;<https://agcosprings.com/procedures/fibroscan/>
+* [3] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/fibrosscan-stiffness-results/>
+* [4] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/wp-content/uploads/2024/07/Liver-Stiffness-ranges-1.png>
+* [5] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/wp-content/uploads/2024/07/Liver-Steatosis-Ranges.png>
+
+
+
+
+### [Fine-Needle Aspiration](#fine-needle-aspiration)
+
+«Fine-needle aspiration (FNA) is a procedure healthcare providers use to get a cell sample from a suspicious lump or an abnormal area of your body. It’s also called a fine-needle biopsy. FNA involves using a thin needle and a syringe to pull out cells, tissue and fluids.» — [1]
+
+
+* _Alternate Names:_ FNA
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/17872-fine-needle-aspiration-fna>
+
+
+
+
+
+### [GGT](#ggt)
+
+«A gamma-glutamyl transferase (GGT) test measures the amount of GGT in your blood GGT is an enzyme. Enzymes are proteins that speed up certain chemical reactions in your body. Thousands of enzymes play an important role in all of your body functions. The GGT enzyme is found throughout your body, but it is mainly found in your liver.» — [1]
+
+
+* _Alternate Names:_ Gamma-glutamyl Transferase
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/gamma-glutamyl-transferase-ggt-test/>
+
+
+
+
+### [HCC GALAD model](#hcc-galad-model)
+
+« The GALAD model has been demonstrated to have higher diagnostic accuracy for the detection of hepatocellular carcinoma (HCC) when compared to the use AFP, AFP-L3, and DCP markers alone or in combination. The performance of the GALAD score has also been reported to be superior to ultrasound for HCC detection» — [1]
+
+* _Alternate Names:_ Hepatocellular Carcinoma: Gender, Age, L3, AFP, DCP
+* _Category:_ Diagnostic
+
+#### Refs
+* [1]&nbsp;<https://www.mayocliniclabs.com/test-catalog/overview/606585>
+* [2] [MDCalc](/source/mdcalccom/) — <https://www.mdcalc.com/calc/10094/galad-model-hepatocellular-carcinoma-hcc>
+
+<span class='topic-arrow' >[&rarr;](/topic/he/)</span>
+
+
+
+### [Hemaglobin A1C Test](#hemaglobin-a1c-test)
+
+«A hemoglobin A1C (HbA1C) test is a blood test that shows your average level of blood glucose, also called blood sugar, over the past two to three months.» — [1]
+
+«An A1C test measures the average amount of sugar in your blood over the past few months. Healthcare providers use it to help diagnose prediabetes and Type 2 diabetes and to monitor how well your diabetes treatment plan is working.» — [2]
+
+«An A1C test measures your average blood sugar over the past three months. Normal is below 5.7%, prediabetes is 5.7% to 6.4%, and diabetes is 6.5% or higher. For most adults managing diabetes, the target goal is under 7%» — [2]
+
+
+* _Alternate Names:_ HbA1C; A1C
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/>
+* [2] [Cleveland Clinic](/source/clevelandclinicorg/) «A1C Test» — <https://my.clevelandclinic.org/health/diagnostics/9731-a1c>
+
+
+
+
+
+### [HIDA Scan](#hida-scan)
+
+«A hepatobiliary iminodiacetic acid (HIDA) scan is an imaging procedure that shows how well your liver, bile ducts and gallbladder are functioning. It can help diagnose certain conditions, such as cholecystitis, biliary leak and biliary atresia.» — [1]
+
+
+* _Alternate Names:_ Hepatobiliary iminodiacetic acid
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/17099-hida-scan>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/hida-scan/about/pac-20384701>
+
+
+
+
+
+### [INR](#inr)
+«An International Normalized Ratio (INR) test calculates how long it takes for blood to clot compared to a normal healthy person (with a value of ‘1’). Blood thinners and illness can cause blood to take several times longer than normal to clot.» — [3]
+
+* _Alternate Names:_ International Normalized Ratio
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/prothrombin-time/about/pac-20384661>
+* [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/inr>
+
+
+
+
+### [Kidney Biopsy](#kidney-biopsy)
+
+«A kidney biopsy may be done to:
+
+* Diagnose a kidney problem that can't otherwise be identified
+* Help develop treatment plans based on the kidney's condition
+* Determine how quickly kidney disease is progressing
+* Determine the extent of damage from kidney disease or another disease
+
+» — [1]
+
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/kidney-biopsy/about/pac-20394494>
+* [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/procedures/21160-kidney-biopsy>
+
+
+
+
+### [Kt/V](#ktv)
+The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo or peritoneal)
+
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Kt/V>
+* [2] [ScienceDirect](/source/sciencedirectcom/) — <https://www.sciencedirect.com/topics/medicine-and-dentistry/kt-v>
+* [3] [NIH](/source/nihgov/) «Association of Kt/V and creatinine clearance with outcomes in anuric peritoneal dialysis patients» — <https://pubmed.ncbi.nlm.nih.gov/18617306/>
+* [4]&nbsp; «Standardized Kt/V on Home Hemodialysis〚…〛» — <https://advancingdialysis.org/standardized-kt-v-home-hemodialysis-matter/>
+
+
+

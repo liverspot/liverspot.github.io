@@ -238,3 +238,397 @@ Liver damage and severe scarring can progress to the point where the liver can n
 
 <span class='topic-arrow' >[&rarr;](/topic/dialysis/)</span>
 
+
+
+### [Diverticulitis](#diverticulitis)
+
+«Diverticula are common, especially after age 50. They are usually found in the lower part of the colon. Most often, they don't cause problems. The presence of diverticula is called diverticulosis. Diverticulosis isn't a disease condition.
+When these pouches become inflamed, the condition is called diverticulitis. Inflammation is immune system activity that increases blood flow and fluids to a site in the body and delivers disease-fighting cells. Inflammation of diverticula can cause severe pain, fever, nausea and changes in your stool habits.» — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/diverticulitis/symptoms-causes/syc-20371758>
+
+
+
+
+
+### [DRESS](#dress)
+
+«Drug Reaction with Eosinophilia and Systemic Symptoms (DRESS) Syndrome» — [1]
+
+* _Alternate Names:_ Drug Reaction with Eosinophilia and Systemic Symptoms
+* _Category:_ Condition
+
+#### Refs
+* [1] <https://dermskinhealth.com/mohs-surgery-on-lower-leg/>
+
+
+
+
+### [Dysphagia](#dysphagia)
+Dysphagia is an inability to swallow properly. Food and liquids orally taken can be aspirated (inhaled) and cause pneumonia and other illness.
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/dysphagia/symptoms-causes/syc-20372028>
+
+
+
+
+### [Edema](#edema)
+Edema (or Oedema) is swelling caused by too much fluid trapped in the body's tissues. Edema can affect any part of the body. But it's more likely to show up in the legs and feet.
+
+
+* _Alternate Names:_ Oedema
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/edema/symptoms-causes/syc-20366493>
+* [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Edema>
+
+
+
+
+### [Encephalitis](#encephalitis)
+«Encephalitis is swelling of the brain. Frequently also used as an easier to pronounce version of encephalopathy by laymen, myself included.» — [4]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) — <https://www.ninds.nih.gov/health-information/disorders/encephalitis>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/encephalitis/symptoms-causes/syc-20356136>
+* [3] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Encephalitis>
+* [4] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/encephalitis>
+
+
+
+
+### [Encephalopathy](#encephalopathy)
+«Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (about the brain) and ‘pathos’ (disease). Depending on severity encephalopathy can show up as symptoms from headaches to coma. Hepatic encephalopathy (HE) is caused by liver problems and accumulated toxins in the blood.» — [3]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/encephalopathy>
+* [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21220-hepatic-encephalopathy>
+* [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/encephalopathy>
+
+
+
+
+### [Epstein-Barr Virus](#epstein-barr-virus)
+
+«Epstein-Barr virus (EBV) is a very common viral infection that spreads through saliva and body fluids. EBV is a type of herpesvirus called herpesvirus 4. Most cases of EBV don’t cause symptoms. Other cases, especially in adolescents and young adults, can lead to infectious mononucleosis.» — [1]
+
+* _Alternate Names:_ EBV
+* _Category:_ Condition
+
+#### Refs
+
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/23469-epstein-barr-virus>
+* [2] [ScienceDirect](/source/sciencedirectcom/) «Epstein-Barr virus infection in liver transplantation patients 〚…〛» — <https://www.sciencedirect.com/science/article/abs/pii/004681779390264H>
+	
+
+
+
+### [ESLD](#esld)
+End-Stage Liver Disease (ESLD) is when the liver is damaged beyond repair due to chronic liver disease or acute liver failure.
+
+
+* _Alternate Names:_ End-Stage Liver Disease
+* _Category:_ Condition
+
+#### Refs
+* [1] [NHS](/source/nhsuk/) — <https://www.nhsbt.nhs.uk/organ-transplantation/liver/is-a-liver-transplant-right-for-you/end-stage-liver-disease/>
+
+
+
+
+
+### [Esophageal Varices](#esophageal-varices)
+Esophageal varices are enlarged veins in the esophagus, the tube that connects the throat and stomach. Esophageal varices most often happen in people with serious liver diseases.
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/esophageal-varices/symptoms-causes/syc-20351538>
+
+
+
+
+### [Foot Drop](#foot-drop)
+
+«Foot drop, sometimes called drop foot, is a general term for difficulty lifting the front part of the foot. If you have foot drop, the front of your foot might drag on the ground when you walk.» — [1]
+
+«Foot drop is a symptom in which you drag your toes when you walk due to weakness or paralysis of certain muscles in your foot. It has several possible causes. The most common causes are peroneal nerve injury and lumbar radiculopathy. It’s treatable in most, but not all, cases.» — [2]
+
+
+* _Alternate Names:_ Drop Foot
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/foot-drop/symptoms-causes/syc-20372628>
+* [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/symptoms/17814-foot-drop>
+* [3] [NIH](/source/nihgov/) «Foot Drop Syndrome» — <https://www.ninds.nih.gov/health-information/disorders/foot-drop-syndrome>
+
+
+
+
+### [Gallbladder Cancer](#gallbladder-cancer)
+
+Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gallbladder cancer] is recognized as a specific MELD exception condition, often receiving a score equal to the median MELD at transplant (MMaT) minus 3 points, subject to National Liver Review Board (NLRB) approval. 
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Current status of liver transplantation for cholangiocarcinoma» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8790328/>
+
+
+
+
+
+### [HE](#he)
+
+«Hepatic encephalopathy 〚(HE)〛, also called portosystemic encephalopathy, happens when your liver isn’t filtering toxins as it should. These toxins build up in your blood and affect your brain, causing confusion, disorientation and other changes. Hepatic encephalopathy can get better with treatment, but it can be life-threatening without.» — [2]
+
+Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (about the brain) and ‘pathos’ (disease). Depending on severity encephalopathy can show up as symptoms from headaches to coma. Hepatic encephalopathy (HE) is caused by liver problems and accumulated toxins in the blood that ultimately infiltrate the brain.
+
+«Dizziness and lightheadedness in hepatic encephalopathy (HE) are common physical symptoms caused by the brain's reaction to unprocessed toxins in the bloodstream, such as ammonia.» — [2]
+
+«Can your brain recover from hepatic encephalopathy? With timely treatment, recovery is possible, but how much your brain recovers can vary. … » — [2]
+
+* _Alternate Names:_ Hepatic Encephalopathy; Portosystemic Encephalopathy
+* _Mentioned By:_ [Asterixis](#asterixis)
+* _Category:_ Condition
+
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/encephalopathy>
+* [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21220-hepatic-encephalopathy>
+
+
+
+
+### [Hemochromatosis](#hemochromatosis)
+
+Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much iron from the food you eat. Excess iron is stored in your organs, especially your liver, heart and pancreas. Too much iron can lead to life-threatening conditions, such as liver disease, heart problems and diabetes.
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hemochromatosis/symptoms-causes/syc-20351443>
+
+
+
+
+### [Hepatic hydrothorax](#hepatic-hydrothorax)
+
+« Hepatic hydrothorax 〚HH〛is the paradigmatic pleural effusion in liver cirrhosis. It is defined as a pleural effusion in a patient with portal hypertension and no cardiopulmonary disease. The estimated prevalence of this complication in patients with liver cirrhosis is 5 to 6%. Its pathophysiology involves movement of ascitic fluid from the peritoneal cavity into the pleural space through diaphragmatic defects. » — [1]
+
+
+* _Alternate Names:_ HH
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Pleural effusion in liver disease» — <https://pubmed.ncbi.nlm.nih.gov/21213201/>
+* [2] «Pleural effusion» — <https://cirrhosiscare.ca/pleural-effusion/>
+
+
+
+
+### [Hepatitis](#hepatitis)
+«Hepatitis means inflammation of the liver. Usually the term is short for one of the five [Viral Hepatitis](#viral-hepatitis) strains: Hepatitis A, B, C, D and E.» — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/hepatitis>
+
+
+
+
+### [Hepatopulmonary Syndrome](#hepatopulmonary-syndrome)
+
+«Hepatopulmonary syndrome is a condition in which low oxygen levels in the blood are caused by enlarged blood vessels in the lungs. Hepatopulmonary (hep-uh-toe-POOL-moe-nar-e) syndrome affects the lungs of some people who have advanced liver disease.» — [1]
+
+Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Scores / Points [2,3]
+
+«
+* Hepatocellular carcinoma (HCC)
+* Hepatopulmonary syndrome
+* Portopulmonary hypertension
+* Familial amyloid polyneuropathy
+* Primary hyperoxaluria*
+* Cystic fibrosis
+* Hilar/perihilar cholangiocarcinoma
+* Hepatic artery thrombosis*
+» — [3]
+
+#### Additional Information
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hepatopulmonary-syndrome/symptoms-causes/syc-20373350>
+* [2] [NIH](/source/nihgov/) «Impact of the Hepatopulmonary Syndrome MELD Exception Policy on Outcomes of Patients After Liver Transplantation: An Analysis of the UNOS Database» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3992191/>
+* [3] [AASLD](/source/aasldorg/) «Why do we use the model for end-stage liver disease (MELD) score?: Part 2» — <https://www.aasld.org/liver-fellow-network/core-series/why-series/why-do-we-use-model-end-stage-liver-disease-meld-0>
+* [4] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/24190-hepatopulmonary-syndrome>
+* [5] [ScienceDirect](/source/sciencedirectcom/) «Hepatopulmonary syndrome» — <https://www.sciencedirect.com/science/article/pii/S2589555922000994>
+
+
+
+
+### [Hyperbilirubinemia](#hyperbilirubinemia)
+
+«Hyperbilirubinemia is a condition in which there is a build up of bilirubin in the blood, causing yellow discoloration of the eyes and skin, called jaundice. 〚…〛» — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [CHOP](/source/chopedu/) — <https://www.chop.edu/conditions-diseases/hyperbilirubinemia-and-jaundice>
+
+
+
+
+### [Hypoalbuminemia](#hypoalbuminemia)
+
+«Hypoalbuminemia, or low albumin levels in your blood, affects your body’s ability to manage body fluids. Albumin is a protein that keeps fluid inside your blood vessels. It also transports vitamins, enzymes and hormones throughout your body. Hypoalbuminemia happens when your body doesn’t produce enough albumin, or you lose unusually large amounts of it when you pee or poop. This condition is often a symptom of health issues like heart failure and kidney disease» — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22529-hypoalbuminemia>
+
+
+
+
+
+### [Hypomagnesium](#hypomagnesium)
+
+«
+How is hypomagnesemia treated?
+
+*  Treatment for hypomagnesemia depends on how mild or severe it is and the underlying cause.
+*  If the hypomagnesemia is mild, your healthcare provider will likely recommend magnesium tablets taken by mouth.
+*  If the hypomagnesemia is severe, you’ll likely be in a hospital and receive fluids and magnesium through an IV.
+
+Your provider will also prescribe a treatment plan to manage the underlying cause.
+» — [2]
+
+«Magnesium oxide, sodium bicarbonate, Sucralfate, or other antacids should not be taken within two hours of taking tacrolimus. For example, if your child takes tacrolimus at 8:00 a.m., magnesium oxide should not be given until 10:00 a.m. or later.» — [3]
+
+«By consuming foods high in magnesium, such as green vegetables, fruit, whole grains, cereals, and legumes, one can meet the RDA for this mineral. In order of highest to lowest magnesium concentration, some foods include Trusted Source:» — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1]&nbsp;<https://www.relainstitute.com/articles/magnesium-deficiency-foods-to-eat-and-treatment-options/>
+* [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/23264-hypomagnesemia>
+* [3]&nbsp;<https://www.chp.edu/our-services/transplant/liver/education/medications/tacrolimus-prograf#:~:text=Tacrolimus%20Drug%20Interactions>
+
+
+
+
+
+### [Hyponatremia](#hyponatremia)
+
+«Hyponatremia (hi-poh-nay-tree-me-uh) is when the level of sodium in your blood is lower than normal.
+
+Sodium is an important mineral that helps balance the amount of fluid (water) in your body. It also helps your nerves and muscles to work properly. When the sodium level in your blood is too low, extra water moves into your cells and makes them swell (get bigger). This can be dangerous, especially in the brain where there is not a lot of room to expand.» — [1]
+
+«Hyponatremia is a condition that happens when the level of sodium in the blood is lower than the typical range. Sodium is an electrolyte, and it helps regulate the amount of water that's in and around your cells.
+
+In hyponatremia, one or more factors cause the sodium in the body to be diluted. These factors can range from an underlying medical condition to drinking too much water. When this happens, the body's water levels rise, and cells begin to swell. This swelling can cause many health problems, from mild to life-threatening.» — [2]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [NKF](/source/kidneyorg/) — <https://www.kidney.org/kidney-topics/hyponatremia-low-sodium-level-blood>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hyponatremia/symptoms-causes/syc-20373711>
+
+
+
+
+### [ICU Delirium](#icu-delirium)
+
+Delirium that occurs either concurrently to being in the ICU or actually caused by aspects of being in the ICU of a hospital.
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/podcasts/respiratory-inspirations/understanding-delirium-in-patients-in-the-intensive-care-unit>
+
+
+
+
+### [Itching](#itching)
+«Itching is a common symptom from liver damage. Possible helpful treatments include: Cholestyramime Powder,  Hydroxyzine, and Sarna lotion .» — [2]
+
+«PRESCRIPTION DRUGS
+* Cholestyramine, Colestyramine, Questran, Prevalite (different names-same drug).
+* Eucrisa
+* Hydrocortisone.
+* Hydroxine, Vistaril, Atarax (different names-same drug).
+* Lidocaine ointment (lower percentages of Lidocaine treatments available OTC).
+* Naltrexone.
+* Rifampin.
+* Zoloft.» — [3]
+
+«OVER THE COUNTER TREATMENTS
+* Allegra.
+* Aloe vera lotion.
+* Aveeno with oatmeal bath.
+* Aveeno with oatmeal lotion.
+* Benadryl lotion.
+* Benadryl tablets.
+* Bengay.
+* Cetaphil lotion.
+* Claritin.
+* Eucerin Intensive Repair.
+* Gold Bond anti-itch cream.
+* Icyhot.
+* Lidocaine-based treatments: •  Desitin Maximum Strength •  Aspercreme with Lidocaine •  Solarcain sunburn spray •  (cremes with higher percentages of Lidocaine by prescription).
+* Plain soaps like Ivory or Dove.
+* Quinol Liquid CoQ10
+* SARNA with Pramoxine Hydrochloride 1% Lotion
+* Tricalm Hydrogel • 5x more effective than hydrocortisone • 6x more effective than diphenhydramine
+* Zim's Max-Freeze spray.
+* Zyrtec, Cetirizine Hydrochloride (different names-same drug).
+» — [3]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Healthline](/source/healthlinecom/) — <https://www.healthline.com/health/liver-disease-and-itching>
+* [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/itching>
+* [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/stories/jacobus-20171029a>
+
+
+
+
+### [Jaundice](#jaundice)
+
+«Jaundice is a yellow color of the skin, mucus membranes, or eyes. The yellow coloring comes from bilirubin, a byproduct of old red blood cells. Jaundice can be a symptom of several health problems.»
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/ency/article/000210.htm>
+
+
+
+
+
+### [Kidney Failure](#kidney-failure)
+
+«Your kidneys' primary function is to filter and excrete waste products. To find out how well your kidneys are doing, we measure the quantity of waste that circulates in your blood» — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] «The Kidney Failure Risk Equation» — <https://kidneyfailurerisk.com>
+
+
