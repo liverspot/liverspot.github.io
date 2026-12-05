@@ -373,3 +373,262 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 
 
 
+
+
+### [Liver Function Tests](#liver-function-tests)
+
+«Liver function tests are blood tests used to help find the cause of your symptoms and monitor liver disease or damage. The tests measure the levels of certain enzymes and proteins in your blood.
+
+Some of these tests measure how well the liver is performing its regular functions of producing protein and clearing bilirubin, a blood waste product. Other liver function tests measure enzymes that liver cells release in response to damage or disease.» — [1]
+
+* [Albumin](#albumin) and total protein
+* [Bilirubin](#bilirubin)
+* Enzyme Tests
+    * [ALP](#alp) — Alkaline phosphatase
+    * [ALT](#alt) — Alanine transaminase
+    * [AST](#ast) — Aspartate transaminase
+* [GGT](#ggt) — Gamma-glutamyltransferase
+
+[Albumin](#albumin) and [Bilirubin](#bilirubin) are also part of the [MELD](#meld) liver transplant prioritization score.
+
+#### Additional Information
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/liver-function-tests/about/pac-20394595>
+
+
+
+
+### [MELD](#meld)
+
+«The model for end-stage liver disease (MELD) score helps decide how urgently someone needs a liver transplant in the next three months. The score ranges from 6 to 40. A person with a higher score needs a liver transplant sooner than does a person with a lower score.» — [1]
+
+The MELD score is really only germane if a transplant is indicated, but used somewhat to produce an approximate  sickness level for someone with Cirrhosis.
+
+There are statistical correlations between level of liver illness (e.g. the MELD score) and the chance of survival for a period of time (E.g. « A MELD score above 30 indicates a 50% chance of dying in three months.» — [2] ).
+
+«A MELD score of 25 indicates a high risk of mortality, with estimated 3-month mortality rates typically falling within the range of 19.6% to 45.5%. » — [6]
+
+«Here are typical MELD scores and how often they're recalculated:
+
+* 25 or higher — Every week.
+* 19 to 24 — Every 30 days.
+* 11 to 18 — Every three months.
+* 10 or less — Once a year.
+  » — [7]
+
+#### Additional Information
+* _Alternate Names:_ Model for end-stage liver disease
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/meld-score-liver-disease/about/pac-20590545>
+* [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/meld>
+* [3] [Stanford](/source/stanfordedu/) — <https://medcalculators.stanford.edu/meld>
+* [4] [MDCalc](/source/mdcalccom/) — <https://www.mdcalc.com/calc/10437/model-end-stage-liver-disease-meld>
+* [5] [DAIR](/source/dairbookcom/) «MELD Score Explanation and Real-World Example» — <https://www.dairbook.com/stories/mark-20240219a>
+* [6] Very Well Health — <https://www.verywellhealth.com/meld-score-4783410>
+* [7] [UPMC](/source/upmccom/) «Understanding Your MELD Score for Liver Transplant» — <https://www.upmc.com/services/transplant/patients/resources/meld-score>
+* [8] [NIH](/source/nihgov/) «MELD 3.0 adequately predicts mortality and renal replacement therapy» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10339256/>
+
+
+
+
+### [MELD 3](#meld-3)
+
+«The Model for End-Stage Liver Disease (MELD) score, introduced in 2002, has since been refined. MELD 3.0, launched in 2023 in the United States, improves mortality prediction by incorporating sex and albumin. … » — [1]
+
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Validation of MELD 3.0 and ReMELD-Na scoring systems: a German clinical cohort study» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC12464064/>
+
+
+
+
+### [MELD Exception Score](#meld-exception-score)
+A MELD Exception Score is a modifier to the calculated MELD score. Some transplant candidates have a medical condition, such as cancer or rare forms of chronic liver disease, where MELD or PELD will not accurately predict their short-term transplant need. If so, they may qualify for an exception score — a separately assigned score to be used instead of their calculated MELD or PELD in matching the person for available organ offers. The goal of exception scores is to make access to transplant more equitable among patients with similar levels of medical urgency.
+
+Normally an exception score is awarded at first determination of the exceptional (non-MELD based) need for the transplant, but UNOS has enacted a schedule of scores based on times/extensions for Adults with HCC (hepatocellular carcinoma) as described in [2].
+
+«Adult HCC candidates will follow a new schedule of automatic score assignment, that increases the scores on the 3rd, 4th and 5th extension compared to the previous schedule» — [2]
+
+Conditions that can cause an exception score:
+
+«
+* Hepatocellular carcinoma (HCC)
+* Hepatopulmonary syndrome
+* Portopulmonary hypertension
+* Familial amyloid polyneuropathy
+* Primary hyperoxaluria*
+* Cystic fibrosis
+* Hilar/perihilar cholangiocarcinoma
+* Hepatic artery thrombosis*
+  » — [3]
+
+#### Additional Information
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [UNOS](/source/unosorg/) — <https://unos.org/policy/liver/exception-scores/>
+* [2] [UNOS](/source/unosorg/) — <https://unos.org/wp-content/uploads/HCC-FAQ-update-Feb-018.pdf>
+* [3] [AASLD](/source/aasldorg/) «Why do we use the model for end-stage liver disease (MELD) score?: Part 2» — <https://www.aasld.org/liver-fellow-network/core-series/why-series/why-do-we-use-model-end-stage-liver-disease-meld-0>
+
+
+
+
+
+### [PET](#pet)
+
+PET (positron emission tomography) scans produce pictures of the inside of the body
+
+«A PET scan uses a radioactive chemical called a radiotracer (or tracer) and a PET scan machine to produce images that help a doctor understand how tissues or organs are functioning. PET scans are most often used to:
+
+* find cancer or track its progress,
+* assess brain damage or disorders such as tumors, seizures, or cognitive issues,
+* evaluate damage to the heart following a heart attack, or
+* assess the state of coronary artery disease.
+  » — [1]
+
+«Positron emission tomography (PET) scans detect early signs of cancer, heart disease and brain conditions. It involves an injection of a safe radioactive tracer that helps detect diseased cells.» — [2]
+
+* _Alternate Names:_ Positron emission tomography
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1]&nbsp;<https://www.baptisthealth.com/blog/health-and-wellness/pet-scan-vs-mri-what-s-the-difference>
+* [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/10123-pet-scan>
+
+<span class='topic-arrow' >[&rarr;](/topic/peth/)</span>
+
+
+
+### [PEth](#peth)
+
+«Phosphatidylethanol (PEth) testing is a reliable method to help create a picture of alcohol consumption.» — [1]
+
+«The gold standard of alcohol consumption testing is the PEth test.  This blood test can detect alcohol consumption over the last four weeks by the presence of phosphatidylethanol in your bloodstream.  This phosphatidylethanol is produced due to consumption of ethanol (alcohol) and stays present for much longer than the alcohol and is detectable at the nanogram level.  That is one-billionth of a gram.  A tiny amount.
+
+Even though the PEth test is at the nanogram level, they do realize that there is some error range in the test.  For Stanford the values they use are:
+
+* Less than 10 ng/mL — Not detected
+* 10 – 20 ng/mL — Abstinence or light alcohol consumption
+* 20 – 200 ng/mL — Moderate consumption
+* 200+ ng/mL — Heavy or chronic alcohol use
+» — [2]
+
+#### Additional Information
+
+* _Alternate Names:_ Phosphatidylethanol
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1]&nbsp;<https://lextox.co.uk/blog-posts/phosphatidylethanol-peth-testing/>
+* [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/peth>
+
+
+
+
+### [PT](#pt)
+Prothrombin Time (PT) is a measure of blood coagulation.
+
+* _Alternate Names:_ Prothrombin Time
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] [Wikipedia](/source/wikipediaorg/) — <https://en.m.wikipedia.org/wiki/Prothrombin_time>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/prothrombin-time/about/pac-20384661>
+
+
+
+
+### [Transjugular Liver Biopsy](#transjugular-liver-biopsy)
+
+«An interventional radiologist uses ultrasound and X-rays to puncture the jugular vein and advance a small sheath into the vein draining the liver (hepatic vein). Through the sheath, a biopsy needle is passed through the vein wall and into the surrounding liver tissue to obtain samples. By using this technique, any bleeding that occurs from the biopsy will bleed into the hepatic vein, meaning no loss of blood by the patient.» — [1]
+
+Apparently the approach can also be used to check the Portal Vein blood pressure (HVPG: Hepatic venous pressure gradient) to confirm or refute (and quantify) portal vein hypertension.
+
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] — <https://www.uclahealth.org/medical-services/radiology/interventional-radiology/treatments-procedures/transjugular-liver-biopsy>
+
+
+
+
+### [Triphasic CT Scan](#triphasic-ct-scan)
+
+«The triple-phase liver CT protocol 〚Triphasic CT Scan〛 is a useful examination in the assessment of focal liver lesions, hypervascular liver metastases and endocrine tumors.
+
+It involves a dedicated late arterial phase, portal venous phase and delayed phase acquisition. Not to be confused with a four-phase which involves the addition of a non-contrast series.» — [2]
+
+«Triphasic Computed Tomography (CT) has been used extensively as a non-invasive imaging technique for the assessment of focal liver lesions, especially in cirrhotic patients where the differentiation between benign and malignant lesions continues to be important.» — [1]
+
+* _Alternate Names:_ Triple-phase; 3P; 3-Phase
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] «Diagnostic Accuracy of Triphasic CT Scan» — <https://jpmsonline.com/article/diagnostic-accuracy-of-triphasic-ct-scan-in-differentiating-malignant-from-benign-focal-liver-lesion-by-taking-histopathology-as-gold-standard-in-cirrhotic-patients-a-systematic-review-and-meta-analysis-867/>
+* [2] [Radiopaedia](/source/radiopaediaorg/) «CT triple-phase liver (protocol)» — <https://radiopaedia.org/articles/ct-triple-phase-liver-protocol?lang=us>
+
+
+
+
+
+### [uACR](#uacr)
+
+Urine Albumine Creatinine Ratio (uACR) is a calculated value that deals with the sampling issue with a point-in-time urine tests, where the 'Liters' is highly-variable so the amounts of excretions within the urine in absolute terms are highly-variable.  So instead uACR is a formula that calculates the excretion of Albumin given the excretion of Creatinine in any given sample of urine.
+
+So if you have:
+* Urine Albumin 'A' in mg/dL
+* Urine Creatinine 'C' in g/dL
+* uACR is simply A/C in mg/g
+
+«Albumin Creatinine Ratio = Albumin in mg/dL / Creatinine in g/dL» — [2]
+
+* _Alternate Names:_ Urine Albumine Creatinine Ratio
+* _Category:_ Diagnostic
+
+#### Refs
+
+* [1] [NKF](/source/kidneyorg/) — <https://www.kidney.org/kidney-failure-risk-factor-urine-albumin-creatinine-ratio-uacr>
+* [2]&nbsp;<https://www.mdapp.co/albumin-creatinine-ratio-calculator-461/>
+
+
+
+
+
+### [URS](#urs)
+
+«A ureteroscopy 〚URS〛 is a procedure in which a healthcare provider uses a tool to look inside your kidneys and ureters. Providers use ureteroscopy (yoo-ree-tuh-ROS-keh-pee) to evaluate and treat blockages and abnormalities in your urinary system.» — [1]
+
+* _Alternate Names:_ Ureteroscopy
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/16213-ureteroscopy>
+
+
+
+
+### [Vein Mapping](#vein-mapping)
+
+«Vein mapping uses ultrasound imaging to see inside your blood vessels. This test uses the images to create a map of your arteries and veins and any blockages in them. Your provider may order a vein mapping test before medical procedures or to check for health conditions that affect your blood vessels» — [1]
+
+«AccuVein’s near-infrared (NIR) technology enables healthcare professionals to visualize the superficial vasculature in order to identify veins for optimal peripheral venous access or avoiding veins during aesthetic procedures» — [2]
+
+* _Alternate Names:_ Arterial Mapping; Vessel Mapping
+* _Category:_ Diagnostic
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) «Arterial & Venous Mapping» — <https://my.clevelandclinic.org/health/diagnostics/17607-arterial--venous-mapping>
+* [2] <https://www.accuvein.com>
+
+

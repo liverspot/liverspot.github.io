@@ -9,3 +9,12 @@ table tr:nth-child(25), /*h*/
 table tr:nth-child(34), /*i*/
 table tr:nth-child(36), /*j*/
 table tr:nth-child(37), /*k*/
+table tr:nth-child(38), /*l*/
+table tr:nth-child(39), /*m*/
+table tr:nth-child(40), /*n*/
+table tr:nth-child(43), /*p*/
+table tr:nth-child(48), /*r*/
+table tr:nth-child(49), /*s*/
+table tr:nth-child(53), /*t*/
+table tr:nth-child(56), /*u*/
+table tr:nth-child(57), /*v*/

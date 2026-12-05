@@ -187,3 +187,248 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 * [3] [CHOP](/source/chopedu/) — <https://www.chop.edu/treatments/jejunostomy-tubes>
 
 
+
+
+### [Liver In A Box](#liver-in-a-box)
+The transportation of a donated liver by placing it into a 'box' (machine) that provide 'normothermic' (standard temperature) perfusion.
+
+* _Category:_ Treatment
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/medical-professionals/transplant-medicine/news/liver-in-a-box-offers-potential-for-providing-liver-transplant-to-more-patients/mac-20533186>
+* [2] [OHSU](/source/ohsuedu/) — <https://news.ohsu.edu/2023/08/16/liver-in-a-box-helps-save-more-lives-can-improve-transplant-outcomes>
+
+
+
+
+### [Liver Transplant Surgery](#liver-transplant-surgery)
+
+For deep information about the details of a liver transplant surgery,
+see this amazing (but very graphic) video [1] from UT Southwestern:
+
+* _Category:_ Treatment
+
+#### Refs
+* [1] «Liver Transplant Surgery - UT Southwestern Medical Center» — <https://www.youtube.com/watch?v=u9TSMfvq4LY>
+
+
+
+
+### [Living Donor Liver Transplant](#living-donor-liver-transplant)
+
+«A living-donor liver transplant is a surgery in which a portion of the liver from a healthy living person is removed and placed into someone whose liver is no longer working properly.
+
+The donor's remaining liver regrows and returns to its normal size, volume and capacity within a couple of months after the surgery. At the same time, the transplanted liver portion grows and restores normal liver function in the recipient.» — [1]
+
+* _Category:_ Treatment
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/living-donor-liver-transplant/pyc-20384846>
+* [2] [NIH](/source/nihgov/) «Liver transplant recipient survival benefit with living donation in the MELD allocation era» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3184197/>
+* [3] [NIH](/source/nihgov/) «Donor Morbidity After Living Donation for Liver Transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3731061/>
+
+
+
+
+### [LOLA](#lola)
+
+L‐ornithine‐L‐aspartate for hepatic encephalopathy
+
+«Results: A total of 12 articles were ultimately included, involving 858 patients, with 433 in the treatment group and 425 in the control group. Meta-analysis results: In terms of the total effective rate (RR: 1.31, 95%CI: 1.22, 1.42), the result is statistically significant (Z = 7.15, P = 0.00001 < 0.05), and for AST, ALT, NH3, TBIL, P = 0.00001 < 0.05. The pooled (RR: 1.31 [95% CI = 1.22, 1.42]), which is statistically significant, LOLA and Lactulose is 31% more effective than Lactulose alone in the control group in treating HE.» — [2]
+
+LOLA is not FDA approved for HE at all, although it wouldn't really be possible to prevent oral administration using foreign dispensaries.  It appears that the studies have been viewed as very weak and the usage of LOLA is always in addition to Lactulose (alone) or with Rifaximin.  So it is unclear what the benefits are if you are on L+R (which is FDA approved).
+
+* _Alternate Names:_ L‐ornithine‐L‐aspartate
+* _Category:_ Treatment
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «L‐ornithine‐L‐aspartate for hepatic encephalopathy» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6478143/>
+* [2] «Efficacy and safety of L-ornithine L-aspartate〚…〛»— <https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1581792/full>
+* [3] «Intravenous versus oral ‘L-ornithine-L-aspartate’ in overt hepatic encephalopathy〚…〛» — <https://www.nature.com/articles/s41598-024-62293-8>
+* [4] «Hepatic Encephalopathy Treatment: Beyond Lactulose and Rifaximin
+  » — <https://practicalgastro.com/2022/05/18/hepatic-encephalopathy-treatment-beyond-lactulose-and-rifaximin/>
+* [5] [NIH](/source/nihgov/) «Novel Drugs for the Management of Hepatic Encephalopathy〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9257922/>
+* [6] [Reddit](/source/redditcom/) «To the mod who locked the thread on LOLA» — <https://www.reddit.com/r/Cirrhosis/comments/1oox3h7/>
+
+
+
+
+### [MRE](#mre)
+Magnetic resonance elastography (MRE) is a technology that combines MRI imaging with low-frequency vibrations to create a visual map (elastogram) that shows stiffness of body tissues.
+
+* _Alternate Names:_ Magnetic resonance elastography
+* _Category:_ Treatment
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/magnetic-resonance-elastography/about/pac-20385177>
+
+
+
+
+### [MRI](#mri)
+Magnetic resonance imaging (MRI) is a type of diagnostic test that can create detailed images of nearly every structure and organ inside the body. MRI uses magnets and radio waves to produce images on a computer.
+
+* _Alternate Names:_ Magnetic resonance imaging
+* _Category:_ Treatment
+
+#### Refs
+* [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/magnetic-resonance-imaging-mri>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/mri/about/pac-20384768>
+
+
+
+
+
+### [Multiple Listing](#multiple-listing)
+
+Multiple listing involves registering at two or more transplant hospitals.
+In general, candidates listed at hospitals closest to the donor hospital will get more matching priority than other candidates who are in similar medical condition, but listed at transplant hospitals farther away.
+
+* _Category:_ Treatment
+
+#### Refs
+* [1] [HRSA](/source/hrsagov/) — <https://www.hrsa.gov/optn/patients/organ-transplants/multiple-listing>
+
+
+
+
+### [Paracentesis](#paracentesis)
+
+«Paracentesis is the process of draining water from the abdominal cavity. A long needle is inserted into a pocket of water (commonly found through ultrasound) and the water drained into vacuum bottles. With severe ascites, several liters can be removed. Beyond the comfort from draining excess water, the fluid can be analyzed for infections or other causes.» — [3]
+
+* _Category:_ Treatment
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/procedures/paracentesis>
+* [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Paracentesis>
+* [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/paracentesis>
+
+
+
+
+### [PCNL](#pcnl)
+
+«Percutaneous nephrolithotomy (per-kyoo-TAYN-ee-uhs NEF-roe-lih-THOT-uh-me) 〚PCNL〛 is a procedure used to remove kidney stones from the body when they can't pass on their own.
+
+"Percutaneous" means through the skin. The procedure creates a passageway from the skin on the back to the kidney. A surgeon uses special instruments passed through a tiny tube in your back to locate and remove stones from the kidney.
+» — [1] 
+
+* _Alternate Names:_ Percutaneous Nephrolithotomy
+* _Category:_ Treatment
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/percutaneous-nephrolithotomy/about/pac-20385051>
+
+
+
+
+
+### [PTPVS](#ptpvs)
+
+« Technical success was achieved in all patients. No procedure-related   complications occurred. Liver function was normalized gradually and the symptoms of PHT also improved following PTPVS. » — [1]
+
+* _Alternate Names:_ Percutaneous portal venoplasty and stenting
+* _Category:_ Treatment
+
+#### Refs
+
+* [1] [NIH](/source/nihgov/) «Percutaneous portal venoplasty and stenting 〚PTPVS〛 for anastomotic stenosis after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC2670417/>
+
+
+
+
+### [Stanford KPD](#stanford-kpd)
+
+«StanfordKPD is a platform for kidney paired donation (KPD). It allows hospitals to store patient and donor information and find matches using an intelligent matching algorithm.» — [1]
+
+* _Alternate Names:_ Kidney Paired Donation
+* _Category:_ Treatment
+
+#### Refs
+
+* [1]&nbsp;<https://stanfordkpd.org>
+
+
+
+
+### [TACE](#tace)
+«Transarterial chemoembolization (TACE) places chemotherapy and synthetic materials called embolic agents into a blood vessel feeding a cancerous tumor to cut off the tumor's blood supply and trap the chemotherapy within the tumor. It is most often used to treat liver cancer but may also be used in patients whose cancer has spread to other areas of the body. Chemoembolization may be used as a standalone treatment or in combination with surgery, ablation, chemotherapy or radiation therapy.» — [1]
+
+«Y-90 therapy, also known as selective internal radiation therapy or SIRT, is a minimally invasive, image-guided approach treating malignant lesions in the liver. The procedure uses a catheter to deliver tiny radioactive beads into the blood vessels that lead directly to the tumor. This allows doctors to treat tumors that are not accessible using conventional surgery or radiation treatments. A Y-90 procedure typically takes about two hours, but requires an overnight stay for observation.» — [2]
+
+* _Alternate Names:_ Transarterial chemoembolization
+* _Category:_ Treatment
+
+#### Refs
+* [1] [RadiologyInfo.org](/source/radiologyinfoorg/) — <https://www.radiologyinfo.org/en/info/chemoembol>
+* [2]&nbsp;<https://www.massgeneral.org/interventional-radiology/treatments-and-services/y-90>
+* [3]&nbsp;<https://www.columbiaradiology.org/patients/services/interventional-radiology/y90-treatment-radioembolization>
+
+
+
+
+### [Thoracentesis](#thoracentesis)
+
+Thoracentesis is a procedure that a provider uses to drain extra fluid from around the lungs (pleural space) with a needle. It’s used to test the fluid for infection or other illnesses and to relieve chest pressure that makes it tough to breathe. Thoracentesis is a short, low-risk procedure done while you’re awake.
+
+* _Category:_ Treatment
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/24254-thoracentesis>
+
+
+
+
+### [TIPS](#tips)
+
+Transjugular intrahepatic portosystemic shunt (TIPS) is a procedure to create a new connections between the portal vein (input) and hepatic vein (ouput) of the liver.  This makes some of the blood flow into the liver bypass the filtering done by the liver cells (e.g. hepatocytes) and immediately exit again.  This reduces portal vein pressure (HVPG) but also diminishes the amount of filtering done by the liver as the blood passes through it, potentially increasing the chance of HE (Hepatic Encephalopathy).
+
+«TIPS procedures typically take one to two hours. Your team will move you to a recovery room after the procedure. They’ll check on you as you wake up from anesthesia» — [1]
+
+* _Alternate Names:_ Transjugular intrahepatic portosystemic shunt
+* _Category:_ Treatment
+
+#### Refs
+
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/procedures/tips-procedure>
+* [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/tips>
+* [3] [Mount Sinai](/source/mountsinaiorg/) — <https://www.mountsinai.org/health-library/surgery/transjugular-intrahepatic-portosystemic-shunt-tips>
+* [4] [RadiologyInfo.org](/source/radiologyinfoorg/) — <https://www.radiologyinfo.org/en/info/tips>
+* [5] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/ency/images/ency/fullsize/21742.jpg>
+* [6] [UF Health](/source/medicineufledu/) — <https://gastroliver.medicine.ufl.edu/hepatology/for-patients/tips-shunt/>
+* [7] [UF Health](/source/medicineufledu/) — <https://gastroliver.medicine.ufl.edu/files/2012/07/TIPS1.jpg>
+
+
+
+
+### [Transplant Survival Benefit](#transplant-survival-benefit)
+
+The benefits of a transplant as a treatment for liver dysfunction depend on the patient but statistical research has correlated life expectancy with patient MELD-scores.  As the MELD score falls below 20, either the benefits are minimal to life expectancy, or the transplant will statistically shorten the patient's life.
+
+«With 1 year of available post-transplant follow-up, MELD category 15–17 represented a transition point. Posttransplant mortality risk was more than three times higher than waiting list mortality for MELD scores 6–11 (hazard ratio = 3.64; 95% confidence interval = 2.23–5.95; p < 0.001). The hazard ratio was also greater than 1.0 among patients with MELD 12–14 (hazard ratio = 2.35; 95% confidence interval 1.48–3.76; p < 0.001). Conversely, significant transplant survival benefit was observed at MELD scores 18 and higher, and the magnitude of transplant benefit increased with increasing MELD score» — [1]
+
+«Typically, people with MELD scores of 15 or higher are more likely to live longer 〚about a year longer if MELD < 20〛 if they receive new livers. This is known as life expectancy» — [3]
+
+* _Category:_ Treatment
+
+#### Refs
+
+* [1] [ScienceDirect](/source/sciencedirectcom/) — <https://www.sciencedirect.com/science/article/pii/S160061352203550X>
+* [2]&nbsp;<https://ars.els-cdn.com/content/image/1-s2.0-S160061352203550X-gr3_lrg.jpg>
+* [3] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/meld-score-liver-disease/about/pac-20590545>
+
+
+
+
+
+### [TriClip](#triclip)
+
+«A tricuspid valve clip (commonly known as the TriClip TEER device) is a minimally invasive treatment for severe tricuspid regurgitation (leaky valve).» — [1]
+
+* _Alternate Names:_ Tricuspid valve clip
+* _Category:_ Treatment
+
+#### Refs
+* [1] [Yale Medicine](/source/yalemedicineorg/) — <https://www.yalemedicine.org/news/new-minimally-invasive-procedure-can-fix-your-hearts-tricuspid-valve>
+
+

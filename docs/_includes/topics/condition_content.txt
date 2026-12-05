@@ -632,3 +632,321 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 * [1] «The Kidney Failure Risk Equation» — <https://kidneyfailurerisk.com>
 
 
+
+
+### [Late Acute Rejection](#late-acute-rejection)
+
+«Late acute rejection (LAR) is defined as an initial episode of acute rejection occurring >6 months after transplantation» — [2]
+
+«Late acute rejection has been variably defined as ocurring more than one, three, or six months after transplantation. Therefore, it differs from early acute cellular rejection, which occurs less than three months after liver transplantation» — [1]
+
+* _Alternate Names:_ LAR
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Late Acute Rejection In Liver Transplant: A Systematic Review» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4737366/>
+* [2] [LWW](/source/lwwcom/) «Late Acute Rejection After Liver Transplant Is Associated With Increased Risk Of Death» — <https://journals.lww.com/transplantjournal/fulltext/10.1097/01.tp.0000701028.35205.be~late-acute-rejection-after-liver-transplant-is-associated>
+
+
+
+
+### [Multifocal Cancer](#multifocal-cancer)
+
+«Multifocal lung cancer is a complex condition where more than one spot of lung cancer is present. Each of these spots could represent an individual cancer that is independent of the other spots in the lungs. Or, alternatively, the spots could mean a singular lung cancer has spread. The detection of multifocal lung cancer has increased with the use of low-dose CT scans for lung cancer screening and CT scans ordered for other conditions.» — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) «Multifocal Lung Cancer Specialty Group» — <https://www.mayoclinic.org/departments-centers/multifocal-lung-cancer-specialty-group/overview/ovc-20474869>
+* [2] [NIH](/source/nihgov/) «Multifocal hepatocellular carcinoma: intrahepatic metastasis or multicentric carcinogenesis?» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4293477/>
+
+
+
+
+### [NASH](#nash)
+«Nonalcoholic steatohepatitis (NASH) is the most severe form of nonalcoholic fatty liver disease (NAFLD), a condition in which the liver builds up excessive fat deposits.» — [2]
+
+* _Alternate Names:_ Nonalcoholic steatohepatitis
+* _Category:_ Condition
+
+#### Refs
+* [1]&nbsp;<https://www.pfizer.com/disease-and-conditions/nash>
+* [2]&nbsp;<https://www.acsh.org/news/2024/03/12/new-drug-offers-hope-common-life-threatening-liver-disease-17662>
+
+
+
+
+### [Neuropathy](#neuropathy)
+Peripheral neuropathy happens when the nerves that are located outside of the brain and spinal cord (peripheral nerves) are damaged.
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/peripheral-neuropathy/symptoms-causes/syc-20352061>
+
+
+
+
+### [Neutropenia](#neutropenia)
+
+«Neutropenia involves having lower-than-normal levels of neutrophils (a type of white blood cell) in your blood. It’s especially common among people receiving cancer treatments, like chemotherapy. Neutrophils help fight infections. If you have neutropenia, it’s important to take extra precautions to avoid germs that may make you sick.» — [2]
+
+«
+Hand washing should be done:
+Before eating, drinking, and taking medicine
+〚…〛
+After contact with pets
+
+You must avoid all of the following:
+* 〚…〛
+* Crowds
+* 〚…〛
+* Grooming pets or cleaning bird cages, litter boxes, and fish tanks
+  Long periods of bed rest
+  Hot and humid environments, such as saunas, greenhouses, and pools
+  » — [1]
+
+#### Additional Information
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [UPMC](/source/upmccom/) — <https://hillman.upmc.com/patients/community-support/education/miscellaneous/neutropenia>
+* [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21058-neutropenia>
+
+
+
+
+
+
+
+### [Persistent Ascites](#persistent-ascites)
+
+«Persistent ascites (PA) after liver transplantation (LT), commonly defined as ascites lasting more than 4 wk after LT, can be expected in up to 7% of patients. » — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Approach to persistent ascites after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9521448/>
+
+
+
+
+
+### [Pontine Stroke](#pontine-stroke)
+
+« A pontine stroke (infarction) happens when there’s a blood flow blockage to a part of your brainstem called the pons. It’s a type of ischemic stroke. The blockage may be sudden (acute) or develop over time (chronic).» — [1]
+
+* _Alternate Names:_ Pontine Infarction
+* _Category:_ Condition
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/pontine-stroke>
+
+
+
+
+
+### [Post-transplant cancer](#post-transplant-cancer)
+
+«Cancers in solid organ recipients may be classified as donor transmitted, donor derived, de novo or recurrent. The risk of donor-transmitted cancer is very low and can be reduced by careful screening of the donor but cannot be abolished and, in the United Kingdom series is less than 0.03%.» — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Donor transmitted and de novo cancer after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4033455/>
+
+
+
+
+### [Post-Transplant Relapse](#post-transplant-relapse)
+
+Relapse/recidivism of alcohol use after a liver transplant is surprisingly common and a major problem with long-term transplant success.
+
+«The prevalence rate of alcohol relapse in liver transplant patients with ALD varies across studies. Reported post-transplant alcohol relapse rates in recipients with ALD range from 15% to 50% [5].» — [1]
+
+«Alcohol relapse occurs in approximately 25% within 1 year, with harmful use in 10%-17%, though true relapse rates are likely higher due to under-reporting and inconsistent post-LT surveillance.» — [2]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Understanding Alcohol Relapse in Liver Transplant Patients With Alcohol-Related Liver Disease: A Comprehensive Review» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10934278/>
+* [2] [LWW](/source/lwwcom/) «Preemptive anticraving therapies reduce alcohol relapse after liver transplantation in high-risk individuals» — <https://journals.lww.com/lt/abstract/10.1097/lvt.0000000000000902~preemptive-anticraving-therapies-reduce-alcohol-relapse>
+
+
+
+
+### [Punctate Infarct](#punctate-infarct)
+
+«A punctate infarct is a very small, dot-like area of dead tissue in the brain caused by a localized lack of blood flow. These tiny lesions (often &le; 5 mm) typically indicate cerebral small vessel disease and are frequently found incidentally on MRI scans» — [AI: Google 'punctate infarct']
+
+«Background/Objective: Punctate infarcts (PI) 〚Punctate Strokes〛 are increasingly seen on DWI of patients with intracerebral hemorrhage (ICH) due to small vessel disease (SVD). We aimed to determine their incidence and potential causes in a large ischemic stroke (IS) cohort that had thorough etiologic workup.» — [1]
+
+
+* _Alternate Names:_ Punctate Stroke
+* _Category:_ Condition
+
+#### Refs
+* [1]&nbsp;«〚…〛Incidence and Etiology of Punctate Infarcts〚…〛» — <https://www.ahajournals.org/doi/10.1161/str.46.suppl_1.tmp58>
+* [2]&nbsp;«Progression From Early Multiterritorial Punctate
+  Infarcts to Massive Stroke» — <https://assets.cureus.com/uploads/case_report/pdf/392439/20250817-465288-h29q8a.pdf>
+* [3]&nbsp;«What does punctate chronic infarct mean?» — <https://www.justanswer.com/neurology/cw044-does-punctate-chronic-infarct-mean-recent-loss.html>
+
+
+
+
+
+### [Recompensated](#recompensated)
+
+«
+In order for a patient to be considered recompensated, all of the following criteria have to be met:
+* Sustained cure, suppression or removal of the underlying aetiology of cirrhosis.
+* Resolution of ascites and hepatic encephalopathy (HE) after discontinuation of diuretics and prophylactic therapies 〚e.g. lactulose/rifaximin〛, as well as the absence of variceal bleeding for 12 months.
+* Sustained improvement of biochemical liver function, as assessed by serum albumin, bilirubin and INR (international normalized ratio).
+» — [4]
+
+«As highlighted previously, the term recompensated cirrhosis is only limited to aetiologies where a clear cause is identified and can be targeted. This limits the application of this term to aetiologies like viral cirrhosis and ALD. According to the present evidence, patients with NAFLD by definition cannot be categorized as recompensated despite fulfilling other criteria. This may limit the application of this term as NAFLD remains the most common form of liver disease and in the future may become the leading cause of cirrhosis and its complications worldwide. There is an evidence that sustained weight loss decreases hepatic steatosis and can cause reversal of fibrosis. Defining recompensation in the context of NAFLD may need modification of the criteria mentioned above in the future. However, the pertinent question in this aspect is whether or not a patient with NAFLD can ever be considered recompensated as data regarding recompensation in NAFLD does not exist unlike other aetiologies. Conceptualizing a model to define recompensation in NAFLD cirrhosis with the current backdrop of aetiological suppression would be challenging given the dynamics of metabolic risk factors once cirrhosis sets inpatients with NAFLD.» — [1]
+
+«Adapting a concept of recompensation can have its own ethical issues, especially in countries where disease-specific scores are used to decide the timing of transplantation. Labelling a patient recompensated may lead to delisting from transplant list.» — [1]
+
+* _Related To:_ [Cirrhosis](#cirrhosis); [Compensated Cirrhosis](#compensated-cirrhosis); [Decompensated Cirrhosis](#decompensated-cirrhosis)
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Prednisone affects inflammation, glucose tolerance, and bone turnover within hours of treatment in healthy individuals» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10025679/>
+* [2]&nbsp;<https://bmcgastroenterol.biomedcentral.com/articles/10.1186/s12876-023-02956-4>
+* [3] [NIH](/source/nihgov/) «The Baveno VII concept of cirrhosis recompensation» — <https://pubmed.ncbi.nlm.nih.gov/36646527/>
+* [4] [ScienceDirect](/source/sciencedirectcom/) «The Baveno VII concept of cirrhosis recompensation» — <https://www.sciencedirect.com/science/article/pii/S159086582200860X>
+* [5] [ScienceDirect](/source/sciencedirectcom/) «Validation and expansion of Baveno VII recompensation criteria in patients with cirrhosis and curable liver disease» — <https://www.sciencedirect.com/science/article/pii/S0168827825002454>
+* [6] [ScienceDirect](/source/sciencedirectcom/) «Evolving portal hypertension through Baveno VII recommendations» — <https://www.sciencedirect.com/science/article/pii/S1665268123002831>
+
+
+
+
+### [Sepsis](#sepsis)
+
+«Sepsis is a serious condition in which the body responds improperly to an infection. The infection-fighting processes turn on the body, causing the organs to work poorly.» — [2]
+
+«Sepsis in the absence of fever: Determining the criteria for and feasibility of future therapeutic temperature management trials» — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Sepsis in the absence of fever» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC12554110/>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/sepsis/symptoms-causes/syc-20351214>
+
+
+
+
+### [Skin Cancer Risk](#skin-cancer-risk)
+
+At least need yearly skin checks, although someone heard it needs to be four times per year.
+
+* _Category:_ Condition
+
+#### Refs
+* [1] <https://www.ucsfhealth.org/education/organ-transplant-and-skin-cancer-risk>
+
+
+
+
+### [Skin Changes](#skin-changes)
+
+Cirrhosis can cause nutrient deficiencies that make skin more susceptible to cuts and tears.  Especially 'paper skin' where whole swaths of skin come off are 'disturbing', especially when combined with poor blood clotting (see INR or PT) that can also accompany cirrhosis.
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Skin Changes in Cirrhosis» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9257870/>
+* [2]&nbsp;<https://www.mypbcteam.com/resources/thin-skin-and-easy-bruising-are-they-symptoms-of-pbc>
+
+
+
+
+### [Steatotic Liver Disease](#steatotic-liver-disease)
+
+«Steatotic liver disease (SLD) involves having excess fat in your liver. Metabolic conditions and heavy alcohol use are risk factors. Depending on the type of SLD you have, the fat buildup may not cause problems, or it may lead to liver damage. Often, you can prevent or even reverse SLD with medications and lifestyle changes» — [1]
+
+«Metabolic dysfunction-associated steatotic liver disease (MASLD), formerly called nonalcoholic fatty liver disease (NAFLD), is a liver condition that affects people with excess weight, obesity or other metabolic conditions, such as type 2 diabetes, high blood pressure or high cholesterol. In MASLD, too much fat builds up in the liver.»
+
+* _Alternate Names:_ MASLD; MASH; NAFLD; SLD; Fatty Liver Disease
+* _Category:_ Condition
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/15831-fatty-liver-disease>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/fatty-liver-disease-masld/symptoms-causes/syc-20354567>
+* [3] [NIH](/source/nihgov/) «Nonalcoholic Fatty Liver Disease and Obesity Treatment» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6770992/>
+* [4] [Mayo Clinic](/source/mayoclinicorg/) «Fatty liver disease (MASLD) diet» — <https://www.mayoclinic.org/diseases-conditions/fatty-liver-disease-masld/in-depth/fatty-liver-disease-masld-diet/art-20588469>
+
+
+
+
+### [Tacrolimus Skin Cancer](#tacrolimus-skin-cancer)
+
+«Tacrolimus is a potent immunosuppressant used in liver transplants that significantly increases the risk of skin cancer—often by 10- to 30-fold—due to suppressed immune surveillance. Risk is linked to cumulative exposure, with higher doses in the first year increasing cancer likelihood. Regular dermatological monitoring is vital» — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(22)00129-0/fulltext>
+
+
+
+
+### [Thrombocytopenia](#thrombocytopenia)
+
+«Thrombocytopenia is low blood platelet count. Platelets, also called thrombocytes, are colorless blood cells that help blood clot. Platelets stop bleeding by clumping together and forming plugs in blood vessel injuries.» — [1]
+
+* _Alternate Names:_ Low blood platelet count
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/thrombocytopenia/symptoms-causes/syc-20378293>
+
+
+
+
+### [Tinnitus](#tinnitus)
+
+«Tinnitus is when you experience ringing or other noises in one or both of your ears.» — [1]
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/tinnitus/symptoms-causes/syc-20350156>
+
+
+<span class='topic-arrow' >[&rarr;](/topic/tips/)</span>
+
+
+
+### [Umbilical Hernia](#umbilical-hernia)
+
+* _Category:_ Condition
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/umbilical-hernia>
+
+
+
+
+
+### [Viral Hepatitis](#viral-hepatitis)
+
+Viral Hepatitis is [liver inflammation](#hepatitis) that is caused by a virus.  There are five different viruses that go simply by 'A', 'B', 'C', 'D', and 'E'.  Of these 'B' and 'C' are the most concerning to transplant patients because they can be transmitted along with the transplanted organ.
+
+Hepatitis B is not normally curable ([2]), but is manageable with drug treatment.  Given living with a transplanted organ is not curable, but is manageable (with immunosuppressant drug treatment and other regimens), this is not a significantly different situation for a transplant recipient.
+
+Hepatitis C is normally curable (95%+ success rate [2]).  It is also likely to be detected very early as part of the transplant procedure.
+
+* _Category:_ Condition
+
+#### Refs
+
+* [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/conditions-and-diseases/hepatitis>
+* [2] «Treatment Options for Hepatitis B» — <https://www.hepb.org/treatment-and-management/treatment/>
+* [3] [CDC](/source/cdcgov/) «Treatment of Hepatitis C» — <https://www.cdc.gov/hepatitis-c/treatment/index.html>
+* [4] [Mayo Clinic](/source/mayoclinicorg/) «Entecavir» — <https://www.mayoclinic.org/drugs-supplements/entecavir-oral-route/description/drg-20063656>
+
+
+

@@ -13,3 +13,19 @@
 |[Intravenous Immunoglobulin &darr;](#intravenous-immunoglobulin)|IVIG|
 |[IOP &darr;](#iop)|Intensive Outpatient Program|
 |[J-Tube &darr;](#j-tube) <a id="j"></a>|Jejunal Tube|
+|[Liver In A Box &darr;](#liver-in-a-box) <a id="l"></a>||
+|[Liver Transplant Surgery &darr;](#liver-transplant-surgery)||
+|[Living Donor Liver Transplant &darr;](#living-donor-liver-transplant)||
+|[LOLA &darr;](#lola)|L‐ornithine‐L‐aspartate|
+|[MRE &darr;](#mre) <a id="m"></a>|Magnetic resonance elastography|
+|[MRI &darr;](#mri)|Magnetic resonance imaging|
+|[Multiple Listing &darr;](#multiple-listing)||
+|[Paracentesis &darr;](#paracentesis) <a id="p"></a>||
+|[PCNL &darr;](#pcnl)|Percutaneous Nephrolithotomy|
+|[PTPVS &darr;](#ptpvs)|Percutaneous portal venoplasty and stenting|
+|[Stanford KPD &darr;](#stanford-kpd) <a id="s"></a>|Kidney Paired Donation|
+|[TACE &darr;](#tace) <a id="t"></a>|Transarterial chemoembolization|
+|[Thoracentesis &darr;](#thoracentesis)||
+|[TIPS &darr;](#tips)|Transjugular intrahepatic portosystemic shunt|
+|[Transplant Survival Benefit &darr;](#transplant-survival-benefit)||
+|[TriClip &darr;](#triclip)|Tricuspid valve clip|

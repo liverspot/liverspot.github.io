@@ -2,3 +2,5 @@
 #bilirubin, 
 #gallbladder, 
 #hla, 
+#scar-tissue, 
+#transplant-age, 

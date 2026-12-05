@@ -17,6 +17,7 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 
 #### Additional Information
 * _Alternate Names:_ Model for end-stage liver disease
+* _Category:_ Diagnostic
 
 #### Refs
 

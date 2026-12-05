@@ -23,3 +23,15 @@
 |[INR &darr;](#inr) <a id="i"></a>|International Normalized Ratio|
 |[Kidney Biopsy &darr;](#kidney-biopsy) <a id="k"></a>||
 |[Kt/V &darr;](#ktv)||
+|[Liver Function Tests &darr;](#liver-function-tests) <a id="l"></a>||
+|[MELD &darr;](#meld) <a id="m"></a>|Model for end-stage liver disease|
+|[MELD 3 &darr;](#meld-3)||
+|[MELD Exception Score &darr;](#meld-exception-score)||
+|[PET &darr;](#pet) <a id="p"></a>|Positron emission tomography|
+|[PEth &darr;](#peth)|Phosphatidylethanol|
+|[PT &darr;](#pt)|Prothrombin Time|
+|[Transjugular Liver Biopsy &darr;](#transjugular-liver-biopsy) <a id="t"></a>||
+|[Triphasic CT Scan &darr;](#triphasic-ct-scan)|Triple-phase; 3P; 3-Phase|
+|[uACR &darr;](#uacr) <a id="u"></a>|Urine Albumine Creatinine Ratio|
+|[URS &darr;](#urs)|Ureteroscopy|
+|[Vein Mapping &darr;](#vein-mapping) <a id="v"></a>|Arterial Mapping; Vessel Mapping|

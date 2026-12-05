@@ -107,3 +107,42 @@
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22443-human-metapneumovirus-hmpv>
 
 
+
+
+### [Scar Tissue](#scar-tissue)
+
+Scar tissue reaches approximately 50% of original skin strength at 6 weeks and up to 80% at 3 months, but it never regains the full elasticity or strength of uninjured skin. — [1]
+
+* _Category:_ Anatomy
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Biomechanics of Scar Tissue and Uninjured Skin» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3840475/>
+
+
+
+
+### [Transplant Age](#transplant-age)
+«There is no strict, universal maximum age for a liver transplant, as candidacy is based on physiological, not chronological, age. » — AI Summary
+
+* _Category:_ Anatomy
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «The Elderly Liver Transplant Recipient: A Call for Caution» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC1421173/>
+
+
+
+
+### [Transplant Blood Type Compatibility](#transplant-blood-type-compatibility)
+
+«Organ transplants in which the donor and recipient Rh factors are different are performed quite often. The Rh antigen does not function as a "transplantation antigen," because it is only present on the surface of red blood cells and not on the parenchymal cells of the graft. Therefore, Rh-mismatched transplanted organs are not rejected more frequently than Rh-matched organs» — [1]
+
+Blood types 'O' and 'B' are the rarer organs when Rh factor is removed (e.g. see [3] for Kidney wait time statistic).
+
+* _Category:_ Anatomy
+
+#### Refs
+* [1] <https://www.medscape.com/viewarticle/414309?form=fpf>
+* [2] [NIH](/source/nihgov/) «Liver Transplantation Across Rh Blood 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC1852383/>
+* [3] «Frequently Asked Questions For Waitlisted Patients» — <https://www.medstarhealth.org/-/media/project/mho/medstar/services/pdf/mgti-info-for-waitlisted-patients-revised-12-9-14.pdf>
+
+

@@ -37,3 +37,23 @@
 |[Itching &darr;](#itching)||
 |[Jaundice &darr;](#jaundice) <a id="j"></a>||
 |[Kidney Failure &darr;](#kidney-failure) <a id="k"></a>||
+|[Late Acute Rejection &darr;](#late-acute-rejection) <a id="l"></a>|LAR|
+|[Multifocal Cancer &darr;](#multifocal-cancer) <a id="m"></a>||
+|[NASH &darr;](#nash) <a id="n"></a>|Nonalcoholic steatohepatitis|
+|[Neuropathy &darr;](#neuropathy)||
+|[Neutropenia &darr;](#neutropenia)||
+|[Persistent Ascites &darr;](#persistent-ascites) <a id="p"></a>||
+|[Pontine Stroke &darr;](#pontine-stroke)|Pontine Infarction|
+|[Post-transplant cancer &darr;](#post-transplant-cancer)||
+|[Post-Transplant Relapse &darr;](#post-transplant-relapse)||
+|[Punctate Infarct &darr;](#punctate-infarct)|Punctate Stroke|
+|[Recompensated &darr;](#recompensated) <a id="r"></a>||
+|[Sepsis &darr;](#sepsis) <a id="s"></a>||
+|[Skin Cancer Risk &darr;](#skin-cancer-risk)||
+|[Skin Changes &darr;](#skin-changes)||
+|[Steatotic Liver Disease &darr;](#steatotic-liver-disease)|MASLD; MASH; NAFLD; SLD; Fatty Liver Disease|
+|[Tacrolimus Skin Cancer &darr;](#tacrolimus-skin-cancer) <a id="t"></a>||
+|[Thrombocytopenia &darr;](#thrombocytopenia)|Low blood platelet count|
+|[Tinnitus &darr;](#tinnitus)||
+|[Umbilical Hernia &darr;](#umbilical-hernia) <a id="u"></a>||
+|[Viral Hepatitis &darr;](#viral-hepatitis) <a id="v"></a>||

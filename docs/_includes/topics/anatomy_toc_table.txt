@@ -8,3 +8,6 @@
 |[GFR and Aging &darr;](#gfr-and-aging)|Glomerular Filtration Rate|
 |[HLA &darr;](#hla) <a id="h"></a>|Human Leukocyte Antigen|
 |[HPMV &darr;](#hpmv)|Human Metapneumovirus|
+|[Scar Tissue &darr;](#scar-tissue) <a id="s"></a>||
+|[Transplant Age &darr;](#transplant-age) <a id="t"></a>||
+|[Transplant Blood Type Compatibility &darr;](#transplant-blood-type-compatibility)||

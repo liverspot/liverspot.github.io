@@ -1562,6 +1562,7 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 «Late acute rejection has been variably defined as ocurring more than one, three, or six months after transplantation. Therefore, it differs from early acute cellular rejection, which occurs less than three months after liver transplantation» — [1]
 
 * _Alternate Names:_ LAR
+* _Category:_ Condition
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Late Acute Rejection In Liver Transplant: A Systematic Review» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4737366/>
@@ -1632,6 +1633,9 @@ Some of these tests measure how well the liver is performing its regular functio
 
 [Albumin](#albumin) and [Bilirubin](#bilirubin) are also part of the [MELD](#meld) liver transplant prioritization score.
 
+#### Additional Information
+* _Category:_ Diagnostic
+
 #### Refs
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/liver-function-tests/about/pac-20394595>
@@ -1639,6 +1643,9 @@ Some of these tests measure how well the liver is performing its regular functio
 ### [Liver In A Box](#liver-in-a-box)
 The transportation of a donated liver by placing it into a 'box' (machine) that provide 'normothermic' (standard temperature) perfusion.
 
+* _Category:_ Treatment
+
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/medical-professionals/transplant-medicine/news/liver-in-a-box-offers-potential-for-providing-liver-transplant-to-more-patients/mac-20533186>
 * [2] [OHSU](/source/ohsuedu/) — <https://news.ohsu.edu/2023/08/16/liver-in-a-box-helps-save-more-lives-can-improve-transplant-outcomes>
 
@@ -1666,6 +1673,9 @@ The transportation of a donated liver by placing it into a 'box' (machine) that 
 For deep information about the details of a liver transplant surgery,
 see this amazing (but very graphic) video [1] from UT Southwestern:
 
+* _Category:_ Treatment
+
+#### Refs
 * [1] «Liver Transplant Surgery - UT Southwestern Medical Center» — <https://www.youtube.com/watch?v=u9TSMfvq4LY>
 
 ### [Living Donor Liver Transplant](#living-donor-liver-transplant)
@@ -1674,6 +1684,9 @@ see this amazing (but very graphic) video [1] from UT Southwestern:
 
 The donor's remaining liver regrows and returns to its normal size, volume and capacity within a couple of months after the surgery. At the same time, the transplanted liver portion grows and restores normal liver function in the recipient.» — [1]
 
+* _Category:_ Treatment
+
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/living-donor-liver-transplant/pyc-20384846>
 * [2] [NIH](/source/nihgov/) «Liver transplant recipient survival benefit with living donation in the MELD allocation era» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3184197/>
 * [3] [NIH](/source/nihgov/) «Donor Morbidity After Living Donation for Liver Transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3731061/>
@@ -1682,8 +1695,12 @@ The donor's remaining liver regrows and returns to its normal size, volume and c
 
 L‐ornithine‐L‐aspartate for hepatic encephalopathy
 
+«Results: A total of 12 articles were ultimately included, involving 858 patients, with 433 in the treatment group and 425 in the control group. Meta-analysis results: In terms of the total effective rate (RR: 1.31, 95%CI: 1.22, 1.42), the result is statistically significant (Z = 7.15, P = 0.00001 < 0.05), and for AST, ALT, NH3, TBIL, P = 0.00001 < 0.05. The pooled (RR: 1.31 [95% CI = 1.22, 1.42]), which is statistically significant, LOLA and Lactulose is 31% more effective than Lactulose alone in the control group in treating HE.» — [2]
+
+LOLA is not FDA approved for HE at all, although it wouldn't really be possible to prevent oral administration using foreign dispensaries.  It appears that the studies have been viewed as very weak and the usage of LOLA is always in addition to Lactulose (alone) or with Rifaximin.  So it is unclear what the benefits are if you are on L+R (which is FDA approved).
 
 * _Alternate Names:_ L‐ornithine‐L‐aspartate
+* _Category:_ Treatment
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «L‐ornithine‐L‐aspartate for hepatic encephalopathy» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6478143/>
@@ -1693,10 +1710,6 @@ L‐ornithine‐L‐aspartate for hepatic encephalopathy
   » — <https://practicalgastro.com/2022/05/18/hepatic-encephalopathy-treatment-beyond-lactulose-and-rifaximin/>
 * [5] [NIH](/source/nihgov/) «Novel Drugs for the Management of Hepatic Encephalopathy〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9257922/>
 * [6] [Reddit](/source/redditcom/) «To the mod who locked the thread on LOLA» — <https://www.reddit.com/r/Cirrhosis/comments/1oox3h7/>
-
-«Results: A total of 12 articles were ultimately included, involving 858 patients, with 433 in the treatment group and 425 in the control group. Meta-analysis results: In terms of the total effective rate (RR: 1.31, 95%CI: 1.22, 1.42), the result is statistically significant (Z = 7.15, P = 0.00001 < 0.05), and for AST, ALT, NH3, TBIL, P = 0.00001 < 0.05. The pooled (RR: 1.31 [95% CI = 1.22, 1.42]), which is statistically significant, LOLA and Lactulose is 31% more effective than Lactulose alone in the control group in treating HE.» — [2]
-
-LOLA is not FDA approved for HE at all, although it wouldn't really be possible to prevent oral administration using foreign dispensaries.  It appears that the studies have been viewed as very weak and the usage of LOLA is always in addition to Lactulose (alone) or with Rifaximin.  So it is unclear what the benefits are if you are on L+R (which is FDA approved).
 
 ### [Medical Marijuana](#medical-marijuana)
 
@@ -1727,6 +1740,7 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 #### Additional Information
 * _Alternate Names:_ Model for end-stage liver disease
 * _Topic Page:_ <a href="/topic/meld/">/topic/meld/</a>
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -1743,6 +1757,9 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 
 «The Model for End-Stage Liver Disease (MELD) score, introduced in 2002, has since been refined. MELD 3.0, launched in 2023 in the United States, improves mortality prediction by incorporating sex and albumin. … » — [1]
 
+* _Category:_ Diagnostic
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Validation of MELD 3.0 and ReMELD-Na scoring systems: a German clinical cohort study» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC12464064/>
 
 ### [MELD Exception Score](#meld-exception-score)
@@ -1765,6 +1782,9 @@ Conditions that can cause an exception score:
 * Hepatic artery thrombosis*
   » — [3]
 
+#### Additional Information
+* _Category:_ Diagnostic
+
 #### Refs
 * [1] [UNOS](/source/unosorg/) — <https://unos.org/policy/liver/exception-scores/>
 * [2] [UNOS](/source/unosorg/) — <https://unos.org/wp-content/uploads/HCC-FAQ-update-Feb-018.pdf>
@@ -1775,6 +1795,7 @@ Conditions that can cause an exception score:
 Magnetic resonance elastography (MRE) is a technology that combines MRI imaging with low-frequency vibrations to create a visual map (elastogram) that shows stiffness of body tissues.
 
 * _Alternate Names:_ Magnetic resonance elastography
+* _Category:_ Treatment
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/magnetic-resonance-elastography/about/pac-20385177>
@@ -1783,6 +1804,7 @@ Magnetic resonance elastography (MRE) is a technology that combines MRI imaging 
 Magnetic resonance imaging (MRI) is a type of diagnostic test that can create detailed images of nearly every structure and organ inside the body. MRI uses magnets and radio waves to produce images on a computer.
 
 * _Alternate Names:_ Magnetic resonance imaging
+* _Category:_ Treatment
 
 #### Refs
 * [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/magnetic-resonance-imaging-mri>
@@ -1793,6 +1815,8 @@ Magnetic resonance imaging (MRI) is a type of diagnostic test that can create de
 
 «Multifocal lung cancer is a complex condition where more than one spot of lung cancer is present. Each of these spots could represent an individual cancer that is independent of the other spots in the lungs. Or, alternatively, the spots could mean a singular lung cancer has spread. The detection of multifocal lung cancer has increased with the use of low-dose CT scans for lung cancer screening and CT scans ordered for other conditions.» — [1]
 
+* _Category:_ Condition
+
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) «Multifocal Lung Cancer Specialty Group» — <https://www.mayoclinic.org/departments-centers/multifocal-lung-cancer-specialty-group/overview/ovc-20474869>
 * [2] [NIH](/source/nihgov/) «Multifocal hepatocellular carcinoma: intrahepatic metastasis or multicentric carcinogenesis?» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4293477/>
@@ -1802,6 +1826,9 @@ Magnetic resonance imaging (MRI) is a type of diagnostic test that can create de
 Multiple listing involves registering at two or more transplant hospitals.
 In general, candidates listed at hospitals closest to the donor hospital will get more matching priority than other candidates who are in similar medical condition, but listed at transplant hospitals farther away.
 
+* _Category:_ Treatment
+
+#### Refs
 * [1] [HRSA](/source/hrsagov/) — <https://www.hrsa.gov/optn/patients/organ-transplants/multiple-listing>
 
 ### [Mycophenolate Mofetil](#mycophenolate-mofetil)
@@ -1837,6 +1864,7 @@ In general, candidates listed at hospitals closest to the donor hospital will ge
 «Nonalcoholic steatohepatitis (NASH) is the most severe form of nonalcoholic fatty liver disease (NAFLD), a condition in which the liver builds up excessive fat deposits.» — [2]
 
 * _Alternate Names:_ Nonalcoholic steatohepatitis
+* _Category:_ Condition
 
 #### Refs
 * [1]&nbsp;<https://www.pfizer.com/disease-and-conditions/nash>
@@ -1845,6 +1873,9 @@ In general, candidates listed at hospitals closest to the donor hospital will ge
 ### [Neuropathy](#neuropathy)
 Peripheral neuropathy happens when the nerves that are located outside of the brain and spinal cord (peripheral nerves) are damaged.
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/peripheral-neuropathy/symptoms-causes/syc-20352061>
 
 ### [Neutropenia](#neutropenia)
@@ -1865,6 +1896,10 @@ You must avoid all of the following:
   Long periods of bed rest
   Hot and humid environments, such as saunas, greenhouses, and pools
   » — [1]
+
+#### Additional Information
+
+* _Category:_ Condition
 
 #### Refs
 * [1] [UPMC](/source/upmccom/) — <https://hillman.upmc.com/patients/community-support/education/miscellaneous/neutropenia>
@@ -1938,6 +1973,9 @@ Possible treats that the medical team might like and appreciate from patients in
 
 «Paracentesis is the process of draining water from the abdominal cavity. A long needle is inserted into a pocket of water (commonly found through ultrasound) and the water drained into vacuum bottles. With severe ascites, several liters can be removed. Beyond the comfort from draining excess water, the fluid can be analyzed for infections or other causes.» — [3]
 
+* _Category:_ Treatment
+
+#### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/procedures/paracentesis>
 * [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Paracentesis>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/paracentesis>
@@ -1950,6 +1988,7 @@ Possible treats that the medical team might like and appreciate from patients in
 » — [1] 
 
 * _Alternate Names:_ Percutaneous Nephrolithotomy
+* _Category:_ Treatment
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/percutaneous-nephrolithotomy/about/pac-20385051>
@@ -1959,6 +1998,9 @@ Possible treats that the medical team might like and appreciate from patients in
 
 «Persistent ascites (PA) after liver transplantation (LT), commonly defined as ascites lasting more than 4 wk after LT, can be expected in up to 7% of patients. » — [1]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Approach to persistent ascites after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9521448/>
 
 
@@ -1977,6 +2019,7 @@ PET (positron emission tomography) scans produce pictures of the inside of the b
 «Positron emission tomography (PET) scans detect early signs of cancer, heart disease and brain conditions. It involves an injection of a safe radioactive tracer that helps detect diseased cells.» — [2]
 
 * _Alternate Names:_ Positron emission tomography
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -2002,6 +2045,7 @@ Even though the PEth test is at the nanogram level, they do realize that there i
 
 * _Alternate Names:_ Phosphatidylethanol
 * _Topic Page:_ <a href="/topic/peth/">/topic/peth/</a>
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -2034,6 +2078,7 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 « A pontine stroke (infarction) happens when there’s a blood flow blockage to a part of your brainstem called the pons. It’s a type of ischemic stroke. The blockage may be sudden (acute) or develop over time (chronic).» — [1]
 
 * _Alternate Names:_ Pontine Infarction
+* _Category:_ Condition
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/pontine-stroke>
@@ -2043,6 +2088,9 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 
 «Cancers in solid organ recipients may be classified as donor transmitted, donor derived, de novo or recurrent. The risk of donor-transmitted cancer is very low and can be reduced by careful screening of the donor but cannot be abolished and, in the United Kingdom series is less than 0.03%.» — [1]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Donor transmitted and de novo cancer after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4033455/>
 
 ### [Post-Transplant Relapse](#post-transplant-relapse)
@@ -2053,6 +2101,9 @@ Relapse/recidivism of alcohol use after a liver transplant is surprisingly commo
 
 «Alcohol relapse occurs in approximately 25% within 1 year, with harmful use in 10%-17%, though true relapse rates are likely higher due to under-reporting and inconsistent post-LT surveillance.» — [2]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Understanding Alcohol Relapse in Liver Transplant Patients With Alcohol-Related Liver Disease: A Comprehensive Review» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10934278/>
 * [2] [LWW](/source/lwwcom/) «Preemptive anticraving therapies reduce alcohol relapse after liver transplantation in high-risk individuals» — <https://journals.lww.com/lt/abstract/10.1097/lvt.0000000000000902~preemptive-anticraving-therapies-reduce-alcohol-relapse>
 
@@ -2084,6 +2135,7 @@ Could 3D-printed livers make transplant lists a thing of the past?
 Prothrombin Time (PT) is a measure of blood coagulation.
 
 * _Alternate Names:_ Prothrombin Time
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -2095,6 +2147,7 @@ Prothrombin Time (PT) is a measure of blood coagulation.
 « Technical success was achieved in all patients. No procedure-related   complications occurred. Liver function was normalized gradually and the symptoms of PHT also improved following PTPVS. » — [1]
 
 * _Alternate Names:_ Percutaneous portal venoplasty and stenting
+* _Category:_ Treatment
 
 #### Refs
 
@@ -2108,6 +2161,7 @@ Prothrombin Time (PT) is a measure of blood coagulation.
 
 
 * _Alternate Names:_ Punctate Stroke
+* _Category:_ Condition
 
 #### Refs
 * [1]&nbsp;«〚…〛Incidence and Etiology of Punctate Infarcts〚…〛» — <https://www.ahajournals.org/doi/10.1161/str.46.suppl_1.tmp58>
@@ -2130,6 +2184,7 @@ In order for a patient to be considered recompensated, all of the following crit
 «Adapting a concept of recompensation can have its own ethical issues, especially in countries where disease-specific scores are used to decide the timing of transplantation. Labelling a patient recompensated may lead to delisting from transplant list.» — [1]
 
 * _Related To:_ [Cirrhosis](#cirrhosis); [Compensated Cirrhosis](#compensated-cirrhosis); [Decompensated Cirrhosis](#decompensated-cirrhosis)
+* _Category:_ Condition
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Prednisone affects inflammation, glucose tolerance, and bone turnover within hours of treatment in healthy individuals» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10025679/>
@@ -2186,7 +2241,6 @@ When rituximab binds to B-cells, it helps your immune system destroy the B-cell.
 ### [Safety Net](#safety-net)
 The website about the safety net program that was on UNOS was seriously messed up recently with an administrative change, but you can read about it here (if the archive works... can be slow) and some quotes are below
 
-* [1]&nbsp;<https://web.archive.org/web/20251016005146/https://unos.org/news/faq-safety-net-policies-for-multi-organ-transplantation/>
 
 « What is a safety net policy?
 
@@ -2198,12 +2252,19 @@ A safety net policy is for candidates who may not meet eligibility criteria for 
 * When the transplant program reports the candidate meets the criteria, they will remain at this classification for 30 days from the date of the qualifying test or treatment.
 * If the transplant program reports another qualifying test or treatment, the candidate will remain at this classification for another 30 days from the date of the most recent test or treatment.
 * If the transplant program reports that the candidate meets the criteria for 90 consecutive days, then the candidate will remain at this classification until they are removed from the kidney waiting list.
-» — [1]
+  » — [1]
+
+#### Refs
+* [1]&nbsp;<https://web.archive.org/web/20251016005146/https://unos.org/news/faq-safety-net-policies-for-multi-organ-transplantation/>
+
 
 ### [Scar Tissue](#scar-tissue)
 
 Scar tissue reaches approximately 50% of original skin strength at 6 weeks and up to 80% at 3 months, but it never regains the full elasticity or strength of uninjured skin. — [1]
 
+* _Category:_ Anatomy
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Biomechanics of Scar Tissue and Uninjured Skin» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3840475/>
 
 ### [Sepsis](#sepsis)
@@ -2212,6 +2273,9 @@ Scar tissue reaches approximately 50% of original skin strength at 6 weeks and u
 
 «Sepsis in the absence of fever: Determining the criteria for and feasibility of future therapeutic temperature management trials» — [1]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Sepsis in the absence of fever» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC12554110/>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/sepsis/symptoms-causes/syc-20351214>
 
@@ -2219,12 +2283,18 @@ Scar tissue reaches approximately 50% of original skin strength at 6 weeks and u
 
 At least need yearly skin checks, although someone heard it needs to be four times per year.
 
+* _Category:_ Condition
+
+#### Refs
 * [1] <https://www.ucsfhealth.org/education/organ-transplant-and-skin-cancer-risk>
 
 ### [Skin Changes](#skin-changes)
 
 Cirrhosis can cause nutrient deficiencies that make skin more susceptible to cuts and tears.  Especially 'paper skin' where whole swaths of skin come off are 'disturbing', especially when combined with poor blood clotting (see INR or PT) that can also accompany cirrhosis.
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Skin Changes in Cirrhosis» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9257870/>
 * [2]&nbsp;<https://www.mypbcteam.com/resources/thin-skin-and-easy-bruising-are-they-symptoms-of-pbc>
 
@@ -2264,6 +2334,7 @@ Also owns: <https://srtr.org>
 «StanfordKPD is a platform for kidney paired donation (KPD). It allows hospitals to store patient and donor information and find matches using an intelligent matching algorithm.» — [1]
 
 * _Alternate Names:_ Kidney Paired Donation
+* _Category:_ Treatment
 
 #### Refs
 
@@ -2276,6 +2347,7 @@ Also owns: <https://srtr.org>
 «Metabolic dysfunction-associated steatotic liver disease (MASLD), formerly called nonalcoholic fatty liver disease (NAFLD), is a liver condition that affects people with excess weight, obesity or other metabolic conditions, such as type 2 diabetes, high blood pressure or high cholesterol. In MASLD, too much fat builds up in the liver.»
 
 * _Alternate Names:_ MASLD; MASH; NAFLD; SLD; Fatty Liver Disease
+* _Category:_ Condition
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/15831-fatty-liver-disease>
@@ -2293,6 +2365,7 @@ Also owns: <https://srtr.org>
 «Y-90 therapy, also known as selective internal radiation therapy or SIRT, is a minimally invasive, image-guided approach treating malignant lesions in the liver. The procedure uses a catheter to deliver tiny radioactive beads into the blood vessels that lead directly to the tumor. This allows doctors to treat tumors that are not accessible using conventional surgery or radiation treatments. A Y-90 procedure typically takes about two hours, but requires an overnight stay for observation.» — [2]
 
 * _Alternate Names:_ Transarterial chemoembolization
+* _Category:_ Treatment
 
 #### Refs
 * [1] [RadiologyInfo.org](/source/radiologyinfoorg/) — <https://www.radiologyinfo.org/en/info/chemoembol>
@@ -2322,6 +2395,9 @@ Also owns: <https://srtr.org>
 
 «Tacrolimus is a potent immunosuppressant used in liver transplants that significantly increases the risk of skin cancer—often by 10- to 30-fold—due to suppressed immune surveillance. Risk is linked to cumulative exposure, with higher doses in the first year increasing cancer likelihood. Regular dermatological monitoring is vital» — [1]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(22)00129-0/fulltext>
 
 ### [Tacrolimus vs. CellCept](#tacrolimus-vs-cellcept)
@@ -2346,6 +2422,9 @@ Also owns: <https://srtr.org>
 
 Thoracentesis is a procedure that a provider uses to drain extra fluid from around the lungs (pleural space) with a needle. It’s used to test the fluid for infection or other illnesses and to relieve chest pressure that makes it tough to breathe. Thoracentesis is a short, low-risk procedure done while you’re awake.
 
+* _Category:_ Treatment
+
+#### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/24254-thoracentesis>
 
 ### [Thrombocytopenia](#thrombocytopenia)
@@ -2353,6 +2432,7 @@ Thoracentesis is a procedure that a provider uses to drain extra fluid from arou
 «Thrombocytopenia is low blood platelet count. Platelets, also called thrombocytes, are colorless blood cells that help blood clot. Platelets stop bleeding by clumping together and forming plugs in blood vessel injuries.» — [1]
 
 * _Alternate Names:_ Low blood platelet count
+* _Category:_ Condition
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/thrombocytopenia/symptoms-causes/syc-20378293>
@@ -2361,6 +2441,9 @@ Thoracentesis is a procedure that a provider uses to drain extra fluid from arou
 
 «Tinnitus is when you experience ringing or other noises in one or both of your ears.» — [1]
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/tinnitus/symptoms-causes/syc-20350156>
 
 
@@ -2373,6 +2456,7 @@ Transjugular intrahepatic portosystemic shunt (TIPS) is a procedure to create a 
 
 * _Alternate Names:_ Transjugular intrahepatic portosystemic shunt
 * _Topic Page:_ <a href="/topic/tips/">/topic/tips/</a>
+* _Category:_ Treatment
 
 #### Refs
 
@@ -2407,11 +2491,17 @@ Transjugular intrahepatic portosystemic shunt (TIPS) is a procedure to create a 
 
 Apparently the approach can also be used to check the Portal Vein blood pressure (HVPG: Hepatic venous pressure gradient) to confirm or refute (and quantify) portal vein hypertension.
 
+* _Category:_ Diagnostic
+
+#### Refs
 * [1] — <https://www.uclahealth.org/medical-services/radiology/interventional-radiology/treatments-procedures/transjugular-liver-biopsy>
 
 ### [Transplant Age](#transplant-age)
 «There is no strict, universal maximum age for a liver transplant, as candidacy is based on physiological, not chronological, age. » — AI Summary
 
+* _Category:_ Anatomy
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «The Elderly Liver Transplant Recipient: A Call for Caution» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC1421173/>
 
 ### [Transplant Blood Type Compatibility](#transplant-blood-type-compatibility)
@@ -2420,6 +2510,9 @@ Apparently the approach can also be used to check the Portal Vein blood pressure
 
 Blood types 'O' and 'B' are the rarer organs when Rh factor is removed (e.g. see [3] for Kidney wait time statistic).
 
+* _Category:_ Anatomy
+
+#### Refs
 * [1] <https://www.medscape.com/viewarticle/414309?form=fpf>
 * [2] [NIH](/source/nihgov/) «Liver Transplantation Across Rh Blood 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC1852383/>
 * [3] «Frequently Asked Questions For Waitlisted Patients» — <https://www.medstarhealth.org/-/media/project/mho/medstar/services/pdf/mgti-info-for-waitlisted-patients-revised-12-9-14.pdf>
@@ -2451,6 +2544,7 @@ The benefits of a transplant as a treatment for liver dysfunction depend on the 
 «Typically, people with MELD scores of 15 or higher are more likely to live longer 〚about a year longer if MELD < 20〛 if they receive new livers. This is known as life expectancy» — [3]
 
 * _Topic Page:_ <a href="/topic/transplant-survival-benefit/">/topic/transplant-survival-benefit/</a>
+* _Category:_ Treatment
 
 #### Refs
 
@@ -2464,6 +2558,7 @@ The benefits of a transplant as a treatment for liver dysfunction depend on the 
 «A tricuspid valve clip (commonly known as the TriClip TEER device) is a minimally invasive treatment for severe tricuspid regurgitation (leaky valve).» — [1]
 
 * _Alternate Names:_ Tricuspid valve clip
+* _Category:_ Treatment
 
 #### Refs
 * [1] [Yale Medicine](/source/yalemedicineorg/) — <https://www.yalemedicine.org/news/new-minimally-invasive-procedure-can-fix-your-hearts-tricuspid-valve>
@@ -2477,6 +2572,7 @@ It involves a dedicated late arterial phase, portal venous phase and delayed pha
 «Triphasic Computed Tomography (CT) has been used extensively as a non-invasive imaging technique for the assessment of focal liver lesions, especially in cirrhotic patients where the differentiation between benign and malignant lesions continues to be important.» — [1]
 
 * _Alternate Names:_ Triple-phase; 3P; 3-Phase
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -2500,6 +2596,7 @@ So if you have:
 «Albumin Creatinine Ratio = Albumin in mg/dL / Creatinine in g/dL» — [2]
 
 * _Alternate Names:_ Urine Albumine Creatinine Ratio
+* _Category:_ Diagnostic
 
 #### Refs
 
@@ -2509,6 +2606,9 @@ So if you have:
 
 ### [Umbilical Hernia](#umbilical-hernia)
 
+* _Category:_ Condition
+
+#### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/umbilical-hernia>
 
 
@@ -2530,6 +2630,7 @@ So if you have:
 «A ureteroscopy 〚URS〛 is a procedure in which a healthcare provider uses a tool to look inside your kidneys and ureters. Providers use ureteroscopy (yoo-ree-tuh-ROS-keh-pee) to evaluate and treat blockages and abnormalities in your urinary system.» — [1]
 
 * _Alternate Names:_ Ureteroscopy
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/16213-ureteroscopy>
@@ -2573,6 +2674,7 @@ Ursodiol is a bile thinner that helps your body recover from the removal of the 
 «AccuVein’s near-infrared (NIR) technology enables healthcare professionals to visualize the superficial vasculature in order to identify veins for optimal peripheral venous access or avoiding veins during aesthetic procedures» — [2]
 
 * _Alternate Names:_ Arterial Mapping; Vessel Mapping
+* _Category:_ Diagnostic
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) «Arterial & Venous Mapping» — <https://my.clevelandclinic.org/health/diagnostics/17607-arterial--venous-mapping>
@@ -2600,6 +2702,7 @@ Hepatitis B is not normally curable ([2]), but is manageable with drug treatment
 
 Hepatitis C is normally curable (95%+ success rate [2]).  It is also likely to be detected very early as part of the transplant procedure.
 
+* _Category:_ Condition
 
 #### Refs
 
