@@ -1,5 +1,4 @@
 
-
 ### [Acyclovir](#acyclovir)
 
 «Acyclovir is used to treat viral infections like chickenpox, herpes zoster (shingles) and genital herpes (a sexually transmitted disease). Acyclovir is in a class of medications called antivirals. It works by stopping the spread of the virus in the body.» — [2]
@@ -17,7 +16,6 @@
 
 
 
-
 ### [Aranesp](#aranesp)
 
 «Darbepoetin alfa 〚Aranesp〛 injection causes the bone marrow to produce red blood cells. If the body does not produce enough red blood cells, severe anemia can occur. This often occurs in people with chronic kidney failure whose kidneys are not working properly. Darbepoetin may be used for patients on kidney dialysis or for those not on dialysis. Anemia can also occur in people who are receiving chemotherapy to treat cancer. Darbepoetin alfa is used to treat severe anemia in these patients.» — [1]
@@ -29,7 +27,6 @@
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/darbepoetin-alfa-injection-route/description/drg-20068072>
-
 
 
 
@@ -46,7 +43,6 @@
 #### Refs
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/atovaquone-oral-route/description/drg-20062055>
-
 
 
 
@@ -71,7 +67,6 @@
 
 
 
-
 ### [Bactrim](#bactrim)
 
 «Bactrim and Bactrim DS are antibiotics used to treat ear infections, urinary tract infections, bronchitis, traveler's diarrhea, shigellosis, and Pneumocystis jiroveci pneumonia. Bactrim and Bactrim DS contain a combination of two antibiotics, sulfamethoxazole and trimethoprim, that treat different types of infection caused by bacteria. Bactrim DS (double strength) tablets are twice as strong as Bactrim tablets.» — [1]
@@ -89,7 +84,6 @@
 
 * [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/bactrim.html>
 * [2] <https://www.iapac.org/fact-sheet/trimethoprim-sulfamethoxazole-tmp-smx-bactrim-septra/>
-
 
 
 
@@ -117,7 +111,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 
 
-
 ### [Filgrastim](#filgrastim)
 
 «Filgrastim injection is used to treat neutropenia (low white blood cells) that is caused by cancer medicines. It is a synthetic (man-made) form of a substance that is naturally produced in your body called a colony stimulating factor. Filgrastim helps the bone marrow to make new white blood cells. » — [1]
@@ -136,7 +129,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 
 
-
 ### [Furosemide](#furosemide)
 
 «Furosemide belongs to a group of medicines called loop diuretics (also known as water pills). Furosemide is given to help treat fluid retention (edema) and swelling that is caused by congestive heart failure, liver disease, kidney disease, or other medical conditions. It works by acting on the kidneys to increase the flow of urine.» — [1]
@@ -149,7 +141,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 #### Refs
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/furosemide-oral-route/description/drg-20071281>
-
 
 
 
@@ -171,7 +162,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 
 
-
 ### [Jardiance](#jardiance)
 
 «Jardiance (empagliflozin) is an FDA-approved tablet used to help control blood sugar levels in type 2 diabetes and is also used to reduce the risk of cardiovascular problems in adults with heart failure or cardiovascular disease with type 2 diabetes. Jardiance lowers blood glucose levels (HbA1c) by helping the kidney increase the amount of glucose passing into the urine. Jardiance should be used together with diet and exercise when prescribed for type 2 diabetes.» — [1]
@@ -182,7 +172,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 #### Refs
 * [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/jardiance.html>
-
 
 
 
@@ -199,7 +188,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 
 
-
 ### [Lactulose](#lactulose)
 «Lactulose (sometimes called 'The L-Word') is a laxative with a secondary treatment for Hepatic Encephalopathy. Its chief mechanism of action is by decreasing the intestinal production and absorption of ammonia.» — [2]
 
@@ -212,7 +200,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 * [1] [NIH](/source/nihgov/) — <https://www.ncbi.nlm.nih.gov/books/NBK536930/>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/lactulose>
-
 
 
 
@@ -232,7 +219,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 
 
-
 ### [Livtencity](#livtencity)
 
 «Livtencity is an antiviral medicine used to treat illness caused by cytomegalovirus (CMV) in adults who have had a haematopoietic stem cell transplant or an organ transplant. It is used in patients whose CMV illness has not responded to at least one other treatment, including ganciclovir, valganciclovir, cidofovir or foscarnet.» — [1]
@@ -247,7 +233,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 * [1] <https://www.ema.europa.eu/en/medicines/human/EPAR/livtencity>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/maribavir-oral-route/description/drg-20526952>
 * [3] <https://pharsight.greyb.com/ingredient/maribavir-patent-expiration>
-
 
 
 
@@ -269,7 +254,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 
 
-
 ### [Naltrexone](#naltrexone)
 
 «Naltrexone is a prescription medication used to treat alcohol use disorder (AUD) and opioid use disorder (OUD) to reduce cravings and help control physiological dependence.» — [1]
@@ -282,7 +266,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 #### Refs
 
 * [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/naltrexone.html>
-
 
 
 
@@ -309,7 +292,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 
 
-
 ### [Oxycodone](#oxycodone)
 
 «Oxycodone is used to relieve severe pain. Oxycodone is in a class of medications called opiate (narcotic) analgesics. It works by changing the way the brain and nervous system respond to pain.» — [1]
@@ -323,7 +305,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a682132.html>
-
 
 
 
@@ -347,7 +328,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 
 
-
 ### [Retacrit](#retacrit)
 
 «This medication is used to treat anemia (low red blood cell count) in people with long-term serious kidney disease (chronic kidney failure), people receiving zidovudine to treat HIV, and people receiving chemotherapy for some types of cancer (cancer that does not involve the bone marrow or blood cells). It may also be used in anemic patients to reduce the need for blood transfusions before certain planned surgeries that have a high risk of blood loss (usually given with an anticoagulant/"blood thinner" medication such as warfarin to lower the risk of serious blood clots).» — [2]
@@ -361,7 +341,6 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 * [1]&nbsp;<https://retacrit.pfizerpro.com>
 * [2]&nbsp;<https://www.healio.com/clinical-guidance/drugs/retacrit>
-
 
 
 
@@ -384,7 +363,6 @@ When rituximab binds to B-cells, it helps your immune system destroy the B-cell.
 
 
 
-
 ### [Spironolactone](#spironolactone)
 
 «Spironolactone is a potassium-sparing diuretic (water pill). It prevents your body from absorbing too much salt and keeps your potassium levels from getting too low. This medicine is also used to treat or prevent hypokalemia (low potassium levels in the blood).» — [1]
@@ -399,7 +377,6 @@ When rituximab binds to B-cells, it helps your immune system destroy the B-cell.
 #### Refs
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/spironolactone-oral-route/description/drg-20071534>
-
 
 
 
@@ -424,7 +401,6 @@ When rituximab binds to B-cells, it helps your immune system destroy the B-cell.
 
 
 
-
 ### [Tramadol](#tramadol)
 
 «Tramadol is used to relieve moderate to moderately severe pain, including pain after surgery. It is also used to treat pain severe enough to require opioid treatment and when other pain medicines did not work well enough or cannot be tolerated. The extended-release capsules or tablets are used for chronic ongoing pain.» — [1]
@@ -440,7 +416,6 @@ When rituximab binds to B-cells, it helps your immune system destroy the B-cell.
 
 
 
-
 ### [Ursodiol](#ursodiol)
 Ursodiol is a bile thinner that helps your body recover from the removal of the gallbladder.
 
@@ -452,7 +427,6 @@ Ursodiol is a bile thinner that helps your body recover from the removal of the 
 #### Refs
 
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a699047.html>
-
 
 
 
@@ -478,7 +452,6 @@ Ursodiol is a bile thinner that helps your body recover from the removal of the 
 
 
 
-
 ### [Veltassa](#veltassa)
 
 «Veltassa (patiromer) belongs to a class of medications called potassium removing agents.
@@ -492,7 +465,6 @@ Veltassa is used in adults to treat hyperkalemia (high levels of potassium in yo
 
 #### Refs
 * [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/veltassa.html>
-
 
 
 
@@ -512,7 +484,6 @@ Veltassa is used in adults to treat hyperkalemia (high levels of potassium in yo
 
 
 
-
 ### [XIAFLEX](#xiaflex)
 
 «XIAFLEX is an FDA-approved nonsurgical injectable treatment for adults with Dupuytren’s contracture when a “cord” can be felt.» — [1]
@@ -525,7 +496,6 @@ Veltassa is used in adults to treat hyperkalemia (high levels of potassium in yo
 #### Refs
 
 * [1]&nbsp;<https://dupuytrens-contracture.xiaflex.com/patient/about-xiaflex/>
-
 
 
 

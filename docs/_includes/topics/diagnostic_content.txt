@@ -1,5 +1,4 @@
 
-
 ### [AFP](#afp)
 
 «An AFP tumor marker test is a blood test that measures the level of AFP (alpha-fetoprotein) in a sample of your blood. It's usually used to help diagnose certain types of cancer and to check how well treatment is working.» —  [1]
@@ -10,7 +9,6 @@
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/>
 * [2] [URochester](/source/rochesteredu/) — <https://www.urmc.rochester.edu/encyclopedia/content.aspx?contenttypeid=167&contentid=alpha_fetoprotein_tumor_marker>
-
 
 
 
@@ -31,7 +29,6 @@
 
 
 
-
 ### [ALT](#alt)
 
 «An alanine aminotransferase test, also called an ALT test, is a blood test to check the health of your liver. ALT is a substance found mostly in the liver. If your liver is OK, the ALT level usually stays low. But when liver cells are irritated or damaged, ALT can leak into the bloodstream. So the ALT level can go up.» — [1]
@@ -44,7 +41,6 @@
 
 
 
-
 ### [Angiogram](#angiogram)
 
 «An angiogram is a diagnostic procedure that uses imaging to show your provider how your blood flows through your blood vessels or heart. An injected contrast material makes it easy to see where blood is moving and where blockages are. Your provider can use X-rays or other types of imaging for your angiogram.» — [1]
@@ -53,7 +49,6 @@
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/4977-angiography>
-
 
 
 
@@ -72,7 +67,6 @@
 <span class='topic-arrow' >[&rarr;](/topic/asterixis/)</span>
 
 
-
 ### [BMP](#bmp)
 
 « A basic metabolic panel (BMP) is a blood test that measures eight different substances in your blood. The panel provides helpful information about your body’s chemical balance and metabolism (how your body transforms the food you eat into energy). » — [1]
@@ -83,7 +77,6 @@
 #### Refs
 
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/22020-basic-metabolic-panel-bmp>
-
 
 
 
@@ -113,7 +106,6 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 
 
-
 ### [BUN Test](#bun-test)
 
 * _Alternate Names:_ Blood-urea-nitrogen
@@ -125,14 +117,12 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 
 
-
 ### [Creatinine Test](#creatinine-test)
 
 * _Category:_ Diagnostic
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/creatinine-test/about/pac-20384646>
-
 
 
 
@@ -150,7 +140,6 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 
 
-
 ### [CT Scan](#ct-scan)
 
 «A CT (computed tomography) scan is an imaging test that helps healthcare providers detect diseases and injuries. It uses a series of X-rays and a computer to create detailed images of your bones and soft tissues. A CT scan is painless and noninvasive. You might go to a hospital or imaging center for your CT scan.» — [1]
@@ -165,7 +154,6 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 
 
-
 ### [DXA scan](#dxa-scan)
 
 «A DXA scan is an imaging test that measures the strength of your bones. It uses X-rays to measure your bone density. DXA is an abbreviation for dual-energy X-ray absorptiometry.» — [1]
@@ -176,7 +164,6 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/10683-dexa-dxa-scan-bone-density-test>
-
 
 
 
@@ -218,7 +205,6 @@ Or more simply, expressing in percent of 100:
 
 
 
-
 ### [ERCP](#ercp)
 
 «Endoscopic retrograde cholangiopancreatography (ERCP) is a procedure to diagnose and treat problems in the liver, gallbladder, bile ducts, and pancreas» — [1]
@@ -230,7 +216,6 @@ Or more simply, expressing in percent of 100:
 #### Refs
 * [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/endoscopic-retrograde-cholangiopancreatography-ercp>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/4951-ercp-endoscopic-retrograde-cholangiopancreatography>
-
 
 
 
@@ -248,7 +233,6 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 <span class='topic-arrow' >[&rarr;](/topic/fibroscan/)</span>
 
 
-
 ### [Fibroscan](#fibroscan)
 «FibroScan is a special ultrasound technology that measures liver stiffness (hardness) and fatty changes in your liver. These measurements help your healthcare provider learn more about your liver disease» — [1]
 
@@ -260,7 +244,6 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 * [3] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/fibrosscan-stiffness-results/>
 * [4] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/wp-content/uploads/2024/07/Liver-Stiffness-ranges-1.png>
 * [5] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/wp-content/uploads/2024/07/Liver-Steatosis-Ranges.png>
-
 
 
 
@@ -278,7 +261,6 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 
 
-
 ### [GGT](#ggt)
 
 «A gamma-glutamyl transferase (GGT) test measures the amount of GGT in your blood GGT is an enzyme. Enzymes are proteins that speed up certain chemical reactions in your body. Thousands of enzymes play an important role in all of your body functions. The GGT enzyme is found throughout your body, but it is mainly found in your liver.» — [1]
@@ -289,7 +271,6 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/gamma-glutamyl-transferase-ggt-test/>
-
 
 
 
@@ -305,7 +286,6 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 * [2] [MDCalc](/source/mdcalccom/) — <https://www.mdcalc.com/calc/10094/galad-model-hepatocellular-carcinoma-hcc>
 
 <span class='topic-arrow' >[&rarr;](/topic/he/)</span>
-
 
 
 ### [Hemaglobin A1C Test](#hemaglobin-a1c-test)
@@ -327,7 +307,6 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 
 
-
 ### [HIDA Scan](#hida-scan)
 
 «A hepatobiliary iminodiacetic acid (HIDA) scan is an imaging procedure that shows how well your liver, bile ducts and gallbladder are functioning. It can help diagnose certain conditions, such as cholecystitis, biliary leak and biliary atresia.» — [1]
@@ -343,7 +322,6 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 
 
-
 ### [INR](#inr)
 «An International Normalized Ratio (INR) test calculates how long it takes for blood to clot compared to a normal healthy person (with a value of ‘1’). Blood thinners and illness can cause blood to take several times longer than normal to clot.» — [3]
 
@@ -354,7 +332,6 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/prothrombin-time/about/pac-20384661>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/inr>
-
 
 
 
@@ -377,7 +354,6 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 
 
-
 ### [Kt/V](#ktv)
 The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo or peritoneal)
 
@@ -388,7 +364,6 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 * [2] [ScienceDirect](/source/sciencedirectcom/) — <https://www.sciencedirect.com/topics/medicine-and-dentistry/kt-v>
 * [3] [NIH](/source/nihgov/) «Association of Kt/V and creatinine clearance with outcomes in anuric peritoneal dialysis patients» — <https://pubmed.ncbi.nlm.nih.gov/18617306/>
 * [4]&nbsp; «Standardized Kt/V on Home Hemodialysis〚…〛» — <https://advancingdialysis.org/standardized-kt-v-home-hemodialysis-matter/>
-
 
 
 
@@ -415,7 +390,6 @@ Some of these tests measure how well the liver is performing its regular functio
 #### Refs
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/liver-function-tests/about/pac-20394595>
-
 
 
 
@@ -454,7 +428,6 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 
 
 
-
 ### [MELD 3](#meld-3)
 
 «The Model for End-Stage Liver Disease (MELD) score, introduced in 2002, has since been refined. MELD 3.0, launched in 2023 in the United States, improves mortality prediction by incorporating sex and albumin. … » — [1]
@@ -463,7 +436,6 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Validation of MELD 3.0 and ReMELD-Na scoring systems: a German clinical cohort study» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC12464064/>
-
 
 
 
@@ -498,7 +470,6 @@ Conditions that can cause an exception score:
 
 
 
-
 ### [PET](#pet)
 
 PET (positron emission tomography) scans produce pictures of the inside of the body
@@ -522,7 +493,6 @@ PET (positron emission tomography) scans produce pictures of the inside of the b
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/10123-pet-scan>
 
 <span class='topic-arrow' >[&rarr;](/topic/peth/)</span>
-
 
 
 ### [PEth](#peth)
@@ -551,7 +521,6 @@ Even though the PEth test is at the nanogram level, they do realize that there i
 
 
 
-
 ### [PT](#pt)
 Prothrombin Time (PT) is a measure of blood coagulation.
 
@@ -565,7 +534,6 @@ Prothrombin Time (PT) is a measure of blood coagulation.
 
 
 
-
 ### [Transjugular Liver Biopsy](#transjugular-liver-biopsy)
 
 «An interventional radiologist uses ultrasound and X-rays to puncture the jugular vein and advance a small sheath into the vein draining the liver (hepatic vein). Through the sheath, a biopsy needle is passed through the vein wall and into the surrounding liver tissue to obtain samples. By using this technique, any bleeding that occurs from the biopsy will bleed into the hepatic vein, meaning no loss of blood by the patient.» — [1]
@@ -576,7 +544,6 @@ Apparently the approach can also be used to check the Portal Vein blood pressure
 
 #### Refs
 * [1] — <https://www.uclahealth.org/medical-services/radiology/interventional-radiology/treatments-procedures/transjugular-liver-biopsy>
-
 
 
 
@@ -595,7 +562,6 @@ It involves a dedicated late arterial phase, portal venous phase and delayed pha
 
 * [1] «Diagnostic Accuracy of Triphasic CT Scan» — <https://jpmsonline.com/article/diagnostic-accuracy-of-triphasic-ct-scan-in-differentiating-malignant-from-benign-focal-liver-lesion-by-taking-histopathology-as-gold-standard-in-cirrhotic-patients-a-systematic-review-and-meta-analysis-867/>
 * [2] [Radiopaedia](/source/radiopaediaorg/) «CT triple-phase liver (protocol)» — <https://radiopaedia.org/articles/ct-triple-phase-liver-protocol?lang=us>
-
 
 
 
@@ -622,7 +588,6 @@ So if you have:
 
 
 
-
 ### [URS](#urs)
 
 «A ureteroscopy 〚URS〛 is a procedure in which a healthcare provider uses a tool to look inside your kidneys and ureters. Providers use ureteroscopy (yoo-ree-tuh-ROS-keh-pee) to evaluate and treat blockages and abnormalities in your urinary system.» — [1]
@@ -632,7 +597,6 @@ So if you have:
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/16213-ureteroscopy>
-
 
 
 

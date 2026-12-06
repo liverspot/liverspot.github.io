@@ -15,7 +15,7 @@ styles:
 /*=== Topic-section in table styling */
 /*================================== */
 
-{% assign toc_table_style = "topics/toc_table_style.txt" %}
+{% assign toc_table_style = "topics/topic_toc_table_style.txt" %}
 {% include  {{toc_table_style}} %}
 
 table tr:nth-child(1), /*Y*/
@@ -32,7 +32,7 @@ table tr:nth-child(1) /*Z*/
 
 
 
-{% assign toc_header_style = "topics/toc_header_style.txt" %}
+{% assign toc_header_style = "topics/topic_toc_header_style.txt" %}
 {% include  {{toc_header_style}} %}
 
 #zzz
@@ -56,7 +56,7 @@ The following entries contain information on topics that have been brought up du
 
 ## Index
 
-{% assign toc_table = "topics/toc_table.txt" %}
+{% assign toc_table = "topics/topic_toc_table.txt" %}
 {% include  {{toc_table}} %}
 
 ## Entries

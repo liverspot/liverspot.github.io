@@ -50,7 +50,7 @@ pattern1b = r"([^«]*)«([^»]+)»(.*)"
 
 # Identify Topic lines by the pattern:
 # ### Topic-Name
-pattern2 = r"\#\#\# (.*)"
+pattern2_subsection3 = r"\#\#\# (.*)"
 
 # Break apart Topic-Name if it matches
 # [Topic-Name](link)
@@ -147,7 +147,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
 
         for line in file:
             # Check for subsection match
-            match2 = re.match(pattern2, line)
+            match2 = re.match(pattern2_subsection3, line)
             if match2:
                 # New subsection — save old one if it exists
                 if subsection3:
@@ -174,6 +174,8 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
 
                 topics_entry = topics.get(subsection3_slug)
                 found_topics[subsection3]= {'key': subsection3, 'slug': subsection3_slug,'count': subsection3_count, 'prefix': subsection3_prefix, 'entry': topics_entry}
+                found_categories.setdefault('topic', []).extend([subsection3])
+
                 # topics[entry['identifier']]=entry['name']
 
                 print("Found Subsection:", found_topics[subsection3], file=sys.stderr)
@@ -310,44 +312,8 @@ outfile_header_style = f"{topics_file_includes_filepath}/toc_header_style.txt"
 table_header = """| Topic                                                                              | Alternate Name                                |
 |------------------------------------------------------------------------------------|-----------------------------------------------|"""
 
-with open(outfile_table, "w", encoding="utf-8") as outfile_table_file, \
-    open(outfile_table_style, "w", encoding="utf-8") as outfile_table_style_file, \
-        open(outfile_header_style, "w", encoding="utf-8") as outfile_header_style_file:
 
-
-        print(table_header,  file=outfile_table_file)
-
-        for key, value in found_topics.items():
-            #     result = " ".join(value.values())original.keys() & target_keys
-            relevant_values = [value[k] for k in relevant_keys if k in value]
-            # print(f"{key}: {"; ".join(relevant_values)}",  file=sys.stderr)
-            subsection3_prefix = value['prefix']
-            subsection3_count = value['count']
-            subsection3_slug = value['slug']
-            subsection3_key = value['key']
-            subsection3_entry = value['entry']
-
-            # print(f"{key}: {value} • {subsection3_prefix} • {"; ".join(relevant_values)}",  file=sys.stderr)
-            if current_prefix != subsection3_prefix:
-                current_prefix = subsection3_prefix
-                current_count = subsection3_count
-                current_slug = subsection3_slug
-                print(f"table tr:nth-child({current_count}), /*{current_prefix}*/",  file=outfile_table_style_file)
-                print(f"#{current_slug}, ",  file=outfile_header_style_file)
-                print(f"|[{subsection3_key} &darr;](#{subsection3_slug}) <a id=\"{subsection3_prefix}\"></a>|{"; ".join(relevant_values)}|",  file=outfile_table_file)
-            else:
-                print(f"|[{subsection3_key} &darr;](#{subsection3_slug})|{"; ".join(relevant_values)}|",  file=outfile_table_file)
-
-            if subsection3_entry:
-                print(f"{key}: {subsection3_slug} • {subsection3_entry}",  file=sys.stderr)
-                outfile_entry = f"{topics_includes_filepath}/{subsection3_slug}__entry.txt"
-                subsection3_text = value['text']
-                with open(outfile_entry, "w", encoding="utf-8") as outfile_entry_file:
-                    print(subsection3_text,  file=outfile_entry_file)
-
-
-content_spacer = """
-"""
+content_spacer = """"""
 
 
 # found_categories.setdefault(keyword, []).extend([subsection3])
