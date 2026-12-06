@@ -52,7 +52,7 @@ table tr:nth-child(1) /*Z*/
 
 The following entries are conditions that are associated with pre-transplant and post-transplant organ diseases. 
 
-There is a broader collection of information available at [Topics](/topics).
+There is a broader collection at [Topics](/topics).
 
 * *Index:*  &nbsp;&nbsp; [A-C](#a) &nbsp;•&nbsp; [D-F](#d) &nbsp;•&nbsp; [G-H](#g) &nbsp;•&nbsp; [I-L](#i) &nbsp;•&nbsp; [M-O](#m) &nbsp;•&nbsp; [P-S](#p) &nbsp;•&nbsp; [T-U](#t) &nbsp;•&nbsp; [V-Z](#v)
 

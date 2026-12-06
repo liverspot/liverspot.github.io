@@ -155,8 +155,12 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
             if match2:
                 # New subsection — save old one if it exists
                 if subsection3:
-                    found_topics[subsection3]['text']=subsection3_text
-                    # print("Saving Subsection:", found_topics[subsection3], file=sys.stderr)
+                    old_subsection = found_topics[subsection3]
+                    old_subsection['text']=subsection3_text
+                    if 'category' not in old_subsection:
+                        found_categories.setdefault('other', []).extend([subsection3])
+
+                # print("Saving Subsection:", found_topics[subsection3], file=sys.stderr)
 
                 subsection3 = match2.group(1)
                 subsection3_count += 1
