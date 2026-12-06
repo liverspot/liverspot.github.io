@@ -200,7 +200,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                         print("   * Found Brand Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
                     if keyword == "generic":
                         print("   * Found Generic Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
-                        found_categories.setdefault('drug', []).extend([subsection3])
+                        # found_categories.setdefault('drug', []).extend([subsection3])
                     if keyword == "category":
                         print("   * Found Category Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
                         topic = found_topics[subsection3]

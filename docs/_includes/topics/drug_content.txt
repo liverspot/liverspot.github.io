@@ -3,6 +3,8 @@
 
 «Acyclovir is used to treat viral infections like chickenpox, herpes zoster (shingles) and genital herpes (a sexually transmitted disease). Acyclovir is in a class of medications called antivirals. It works by stopping the spread of the virus in the body.» — [2]
 
+* _Category:_ [Drug](/drugs#acyclovir)
+
 #### Drug Names
 
 * _Generic:_ Acyclovir
@@ -20,6 +22,8 @@
 
 «Darbepoetin alfa 〚Aranesp〛 injection causes the bone marrow to produce red blood cells. If the body does not produce enough red blood cells, severe anemia can occur. This often occurs in people with chronic kidney failure whose kidneys are not working properly. Darbepoetin may be used for patients on kidney dialysis or for those not on dialysis. Anemia can also occur in people who are receiving chemotherapy to treat cancer. Darbepoetin alfa is used to treat severe anemia in these patients.» — [1]
 
+* _Category:_ [Drug](/drugs#aranesp)
+
 #### Drug Names
 
 * _Generic:_ Darbepoetin Alfa
@@ -34,6 +38,8 @@
 
 «Atovaquone is used to prevent and treat Pneumocystis jirovecii pneumonia (PCP) in patients who cannot tolerate other medicines (eg, trimethoprim-sulfamethoxazole). PCP is a very serious type of pneumonia that occurs usually in patients who have a weak immune system, including cancer patients, transplant patients, and patients with acquired immune deficiency syndrome (AIDS). » 
 
+
+* _Category:_ [Drug](/drugs#atovaquone)
 
 #### Drug Names
 
@@ -56,6 +62,10 @@
 * Adults with chronic immune thrombocytopenia (ITP) when other treatments have not worked well enough.
 * Children 1 year and older with persistent or chronic ITP when other treatments have not worked well enough» — [1]
 
+#### Additional Information
+
+* _Category:_ [Drug](/drugs#avatrombopag)
+
 #### Drug Names
 
 * _Generic:_ Avatrombopag
@@ -74,6 +84,8 @@
 «Trimethoprim/sulfamethoxazole (TMP/SMX) is a combination of two antibiotics: trimethoprim and sulfamethoxazole. It is also known as cotrimoxazole. Its brand names are Bactrim or Septra. TMP/SMX is sold under many other names in different parts of the world.» — [2]
 
 «Antibiotics fight infections caused by bacteria. TMP/SMX is also used to fight infections caused by protozoa and some opportunistic infections (OIs) in people with HIV.» — [2]
+
+* _Category:_ [Drug](/drugs#bactrim)
 
 #### Drug Names
 
@@ -96,6 +108,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 « Everolimus is also used together with other medicines to prevent the body from rejecting a transplanted organ (eg, kidney or liver) in patients who have received kidney or liver transplant » — [2]
 
+* _Category:_ [Drug](/drugs#everolimus)
+
 #### Drug Names
 
 * _Generic:_ Everolimus
@@ -117,6 +131,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 «NIVESTYM (filgrastim-aafi) is a biosimilar to Neupogen (filgrastim) and part of the largest oncology biosimilars portfolio, brought to you by Pfizer» — [Unknown]
 
+* _Category:_ [Drug](/drugs#filgrastim)
+
 #### Drug Names
 
 * _Generic:_ Filgrastim
@@ -133,6 +149,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 «Furosemide belongs to a group of medicines called loop diuretics (also known as water pills). Furosemide is given to help treat fluid retention (edema) and swelling that is caused by congestive heart failure, liver disease, kidney disease, or other medical conditions. It works by acting on the kidneys to increase the flow of urine.» — [1]
 
+* _Category:_ [Drug](/drugs#furosemide)
+
 #### Drug Names
 
 * _Generic:_ Furosemide
@@ -147,6 +165,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 ### [Gabapentin](#gabapentin)
 «Gabapentin works in the brain to prevent seizures and relieve pain for certain conditions in the nervous system. It can also be used for controlling the effects of neuropathy.» — [2]
+
+* _Category:_ [Drug](/drugs#gabapentin)
 
 #### Drug Names
 
@@ -166,6 +186,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 «Jardiance (empagliflozin) is an FDA-approved tablet used to help control blood sugar levels in type 2 diabetes and is also used to reduce the risk of cardiovascular problems in adults with heart failure or cardiovascular disease with type 2 diabetes. Jardiance lowers blood glucose levels (HbA1c) by helping the kidney increase the amount of glucose passing into the urine. Jardiance should be used together with diet and exercise when prescribed for type 2 diabetes.» — [1]
 
+* _Category:_ [Drug](/drugs#jardiance)
+
 #### Drug Names
 * _Generic:_ Empagliflozin
 * _Brand:_ Jardiance
@@ -177,6 +199,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 ### [Ketorolac](#ketorolac)
 «Ketorolac is used to relieve moderately severe pain, usually pain that occurs after an operation or other painful procedure. It belongs to the group of medicines called nonsteroidal anti-inflammatory drugs (NSAIDs).» — [1]
+
+* _Category:_ [Drug](/drugs#ketorolac)
 
 #### Drug Names
 * _Generic:_ Ketorolac
@@ -190,6 +214,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 ### [Lactulose](#lactulose)
 «Lactulose (sometimes called 'The L-Word') is a laxative with a secondary treatment for Hepatic Encephalopathy. Its chief mechanism of action is by decreasing the intestinal production and absorption of ammonia.» — [2]
+
+* _Category:_ [Drug](/drugs#lactulose)
 
 #### Drug Names
 
@@ -207,6 +233,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 «Letermovir is used to help prevent cytomegalovirus (CMV) infection and disease in certain people who have received a hematopoietic stem-cell transplant (HSCT; a procedure that replaces diseased bone marrow with healthy bone marrow) and are at increased risk of developing a CMV infection. Letermovir is also used to help prevent CMV infection and disease in certain people who have received a kidney transplant and are at increased risk of developing a CMV infection. Letermovir is in a class of medications called antivirals. It works by slowing the growth of CMV.»
 
+* _Category:_ [Drug](/drugs#letermovir)
+
 #### Drug Names
 
 * _Generic:_ Letermovir
@@ -223,6 +251,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 «Livtencity is an antiviral medicine used to treat illness caused by cytomegalovirus (CMV) in adults who have had a haematopoietic stem cell transplant or an organ transplant. It is used in patients whose CMV illness has not responded to at least one other treatment, including ganciclovir, valganciclovir, cidofovir or foscarnet.» — [1]
 
+* _Category:_ [Drug](/drugs#livtencity)
+
 #### Drug Names
 
 * _Generic:_ Maribavir
@@ -238,6 +268,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 ### [Mycophenolate Mofetil](#mycophenolate-mofetil)
 «Mycophenolate Mofetil is an immunosuppressant that prevents rejection of transplanted organs and augments Tacrolimus.» — [3]
+
+* _Category:_ [Drug](/drugs#mycophenolate-mofetil)
 
 #### Drug Names
 
@@ -258,6 +290,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 «Naltrexone is a prescription medication used to treat alcohol use disorder (AUD) and opioid use disorder (OUD) to reduce cravings and help control physiological dependence.» — [1]
 
+* _Category:_ [Drug](/drugs#naltrexone)
+
 #### Drug Names
 
 * _Generic:_ Naltrexone
@@ -276,6 +310,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 «People on chemotherapy for cancer, receiving a transplant or with AIDS are at risk of fungal infections. These infections can be life‐threatening, especially when they spread throughout the body. Nystatin is sometimes given as a routine preventive measure or as treatment in these patients. The review found that nystatin was no better than placebo (no treatment).» — [3]
 
 «Oral candidiasis (OC) is a prevalent opportunistic infection in patients with human immunodeficiency virus (HIV) infection. The increasing resistance to antifungal agents in HIV-positive individuals suffering from OC raised concerns. Thus, this study aimed to investigate the prevalence of drug-resistant OC in HIV-positive patients.» — [4]
+
+* _Category:_ [Drug](/drugs#nystatin)
 
 #### Drug Names
 
@@ -296,6 +332,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 «Oxycodone is used to relieve severe pain. Oxycodone is in a class of medications called opiate (narcotic) analgesics. It works by changing the way the brain and nervous system respond to pain.» — [1]
 
+* _Category:_ [Drug](/drugs#oxycodone)
+
 #### Drug Names
 
 * _Generic:_ Oxycodone
@@ -314,6 +352,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 «Total Clearance: It takes about 5 to 5.5 half-lives for a medication to be almost completely cleared from the body. This means prednisone is generally out of your system within 16.5 to 22 hours after your last dose» — [4]
 
+* _Category:_ [Drug](/drugs#prednisone)
+
 #### Drug Names
 
 * _Generic:_ Prednisone
@@ -331,6 +371,8 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 ### [Retacrit](#retacrit)
 
 «This medication is used to treat anemia (low red blood cell count) in people with long-term serious kidney disease (chronic kidney failure), people receiving zidovudine to treat HIV, and people receiving chemotherapy for some types of cancer (cancer that does not involve the bone marrow or blood cells). It may also be used in anemic patients to reduce the need for blood transfusions before certain planned surgeries that have a high risk of blood loss (usually given with an anticoagulant/"blood thinner" medication such as warfarin to lower the risk of serious blood clots).» — [2]
+
+* _Category:_ [Drug](/drugs#retacrit)
 
 #### Drug Names
 
@@ -352,13 +394,15 @@ In ITP, B-cells are responsible for producing antibodies (similar to rituximab) 
 
 When rituximab binds to B-cells, it helps your immune system destroy the B-cell. By decreasing these B-lymphocytes, the production of antibodies that attack platelets decreases or goes away altogether.» — [1]
 
-#### Refs
-
-* [1] <https://www.chemoexperts.com/rituximab-rituxan-itp.html>
+* _Category:_ [Drug](/drugs#rituximab)
 
 #### Drug Names
 * _Generic:_ Rituximab
 * _Brand:_ Rituxan®, Truxima®, Ruxience®, Riabni®
+
+#### Refs
+
+* [1] <https://www.chemoexperts.com/rituximab-rituxan-itp.html>
 
 
 
@@ -368,6 +412,8 @@ When rituximab binds to B-cells, it helps your immune system destroy the B-cell.
 «Spironolactone is a potassium-sparing diuretic (water pill). It prevents your body from absorbing too much salt and keeps your potassium levels from getting too low. This medicine is also used to treat or prevent hypokalemia (low potassium levels in the blood).» — [1]
 
 «Spironolactone is used in combination with other medicines to treat high blood pressure (hypertension) and heart failure. Lowering blood pressure can reduce the risk of strokes and heart attacks. Spironolactone is also used to lessen the need for hospitalization for heart failure.» — [1]
+
+* _Category:_ [Drug](/drugs#spironolactone)
 
 #### Drug Names
 
@@ -387,6 +433,8 @@ When rituximab binds to B-cells, it helps your immune system destroy the B-cell.
 
 «ENVARSUS XR is an extended-release tablet and is not the same as once-daily tacrolimus extended-release capsules (Astagraf XL®) or twice-daily tacrolimus immediate-release capsules (Prograf® or generic tacrolimus).» — [4]
 
+* _Category:_ [Drug](/drugs#tacrolimus)
+
 #### Drug Names
 
 * _Generic:_ Tacrolimus
@@ -405,6 +453,8 @@ When rituximab binds to B-cells, it helps your immune system destroy the B-cell.
 
 «Tramadol is used to relieve moderate to moderately severe pain, including pain after surgery. It is also used to treat pain severe enough to require opioid treatment and when other pain medicines did not work well enough or cannot be tolerated. The extended-release capsules or tablets are used for chronic ongoing pain.» — [1]
 
+* _Category:_ [Drug](/drugs#tramadol)
+
 #### Drug Names
 
 * _Generic:_ Tramadol
@@ -418,6 +468,8 @@ When rituximab binds to B-cells, it helps your immune system destroy the B-cell.
 
 ### [Ursodiol](#ursodiol)
 Ursodiol is a bile thinner that helps your body recover from the removal of the gallbladder.
+
+* _Category:_ [Drug](/drugs#ursodiol)
 
 #### Drug Names
 
@@ -440,6 +492,8 @@ Ursodiol is a bile thinner that helps your body recover from the removal of the 
 «CMV diseases, including CMV retinitis, can be opportunistic infections (OIs) of HIV. An OI is an infection that occurs more frequently or is more severe in people with weakened immune systems—such as people with HIV—than in people with healthy immune systems. To learn more about OIs, read the HIVinfo What is an Opportunistic Infection? fact sheet.» — [2]
 
 
+* _Category:_ [Drug](/drugs#valcyte)
+
 #### Drug Names
 
 * _Generic:_ Valganciclovir
@@ -458,6 +512,8 @@ Ursodiol is a bile thinner that helps your body recover from the removal of the 
 
 Veltassa is used in adults to treat hyperkalemia (high levels of potassium in your blood). It works by removing excess potassium from the body.» — [1]
 
+* _Category:_ [Drug](/drugs#veltassa)
+
 #### Drug Names
 
 * _Generic:_ Patiromer
@@ -471,6 +527,8 @@ Veltassa is used in adults to treat hyperkalemia (high levels of potassium in yo
 ### [Vivitrol](#vivitrol)
 
 «Vivitrol is a long-acting injectable form of naltrexone, which is a medication used to treat two substance use disorders - opioid use disorder and alcohol use disorder (alcoholism). Vivitrol is used as part of a treatment program. It helps prevent people with alcohol or opioid dependence from feeling like they need to use these substances.» — [2]
+
+* _Category:_ [Drug](/drugs#vivitrol)
 
 #### Drug Names
 
@@ -488,6 +546,8 @@ Veltassa is used in adults to treat hyperkalemia (high levels of potassium in yo
 
 «XIAFLEX is an FDA-approved nonsurgical injectable treatment for adults with Dupuytren’s contracture when a “cord” can be felt.» — [1]
 
+* _Category:_ [Drug](/drugs#xiaflex)
+
 #### Drug Names
 
 * _Generic:_ Collagenase Clostridium Histolyticum
@@ -503,6 +563,8 @@ Veltassa is used in adults to treat hyperkalemia (high levels of potassium in yo
 Rifaximin (tradename Xifaxan) treats traveler's diarrhea and irritable bowel syndrome by stopping the growth of the bacteria that cause diarrhea. Rifaximin treats hepatic encephalopathy by stopping the growth of bacteria that produce toxins and that may worsen liver disease.
 
 Xifaxan is now available as a generic (Rifaxamin) in Canada.  The patent protection in the US (Until 2029?) did not happen in Canada.
+
+* _Category:_ [Drug](/drugs#xifaxan)
 
 #### Drug Names
 
