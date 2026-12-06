@@ -603,7 +603,7 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 «Late acute rejection has been variably defined as ocurring more than one, three, or six months after transplantation. Therefore, it differs from early acute cellular rejection, which occurs less than three months after liver transplantation» — [1]
 
 * _Alternate Names:_ LAR
-* _Category:_ [Condition](/conditions#late-acute-rejection)
+* _Category:_ [Condition](/conditions#late-acute-rejection), [Transplant](/transplants#late-acute-rejection)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Late Acute Rejection In Liver Transplant: A Systematic Review» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4737366/>
@@ -681,7 +681,7 @@ You must avoid all of the following:
 
 «Persistent ascites (PA) after liver transplantation (LT), commonly defined as ascites lasting more than 4 wk after LT, can be expected in up to 7% of patients. » — [1]
 
-* _Category:_ [Condition](/conditions#persistent-ascites)
+* _Category:_ [Condition](/conditions#persistent-ascites), [Transplant](/transplants#persistent-ascites)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Approach to persistent ascites after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9521448/>
@@ -706,7 +706,7 @@ You must avoid all of the following:
 
 «Cancers in solid organ recipients may be classified as donor transmitted, donor derived, de novo or recurrent. The risk of donor-transmitted cancer is very low and can be reduced by careful screening of the donor but cannot be abolished and, in the United Kingdom series is less than 0.03%.» — [1]
 
-* _Category:_ [Condition](/conditions#post-transplant-cancer)
+* _Category:_ [Condition](/conditions#post-transplant-cancer), [Transplant](/transplants#post-transplant-cancer)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Donor transmitted and de novo cancer after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4033455/>
@@ -792,7 +792,7 @@ In order for a patient to be considered recompensated, all of the following crit
 
 At least need yearly skin checks, although someone heard it needs to be four times per year.
 
-* _Category:_ [Condition](/conditions#skin-cancer-risk)
+* _Category:_ [Condition](/conditions#skin-cancer-risk), [Transplant](/transplants#skin-cancer-risk)
 
 #### Refs
 * [1] <https://www.ucsfhealth.org/education/organ-transplant-and-skin-cancer-risk>

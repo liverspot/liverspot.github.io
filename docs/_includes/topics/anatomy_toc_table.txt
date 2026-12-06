@@ -3,10 +3,10 @@
 |[Albumin &darr;](#albumin) <a id="a"></a>||
 |[Ammonia Level &darr;](#ammonia-level)||
 |[Bilirubin &darr;](#bilirubin) <a id="b"></a>||
+|[Creatinine &darr;](#creatinine) <a id="c"></a>||
 |[Gallbladder &darr;](#gallbladder) <a id="g"></a>||
 |[GFR and Aging &darr;](#gfr-and-aging)|Glomerular Filtration Rate|
 |[HLA &darr;](#hla) <a id="h"></a>|Human Leukocyte Antigen|
 |[HPMV &darr;](#hpmv)|Human Metapneumovirus|
 |[Scar Tissue &darr;](#scar-tissue) <a id="s"></a>||
-|[Transplant Age &darr;](#transplant-age) <a id="t"></a>||
-|[Transplant Blood Type Compatibility &darr;](#transplant-blood-type-compatibility)||
+|[Transplant Blood Type Compatibility &darr;](#transplant-blood-type-compatibility) <a id="t"></a>||

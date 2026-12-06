@@ -1,26 +1,15 @@
 | Topic                                                                              | Alternate Name                                |
 |------------------------------------------------------------------------------------|-----------------------------------------------|
-|[Acuity Circles &darr;](#acuity-circles) <a id="a"></a>||
-|[Animals after transplant &darr;](#animals-after-transplant)||
-|[Bausch PAP &darr;](#bausch-pap) <a id="b"></a>|Patient Assistance Program|
-|[Behavior after Transplant &darr;](#behavior-after-transplant)||
 |[Camino Hospital IOP &darr;](#camino-hospital-iop) <a id="c"></a>|Intensive OutPatient|
 |[Corewell Health &darr;](#corewell-health)||
 |[CostPlus &darr;](#costplus)||
 |[CPMC &darr;](#cpmc)|California Pacific Medical Center|
-|[Creatinine &darr;](#creatinine)||
 |[CYP3A4 inhibitors &darr;](#cyp3a4-inhibitors)||
-|[Deceased Organ Donation &darr;](#deceased-organ-donation) <a id="d"></a>||
-|[Deceased-Donor Liver Size &darr;](#deceased-donor-liver-size)||
-|[Donor Info &darr;](#donor-info)||
-|[DSA &darr;](#dsa)|Donor Service Area|
-|[Duncan Mills &darr;](#duncan-mills)||
+|[Duncan Mills &darr;](#duncan-mills) <a id="d"></a>||
 |[Dupuytren's contracture &darr;](#dupuytrens-contracture)||
 |[El Camino Car &darr;](#el-camino-car) <a id="e"></a>||
 |[Erica Storm &darr;](#erica-storm)||
 |[Excess Protein &darr;](#excess-protein)||
-|[Expanded Criteria Donor &darr;](#expanded-criteria-donor)||
-|[Food Safety after Transplant &darr;](#food-safety-after-transplant) <a id="f"></a>||
 |[Gougol &darr;](#gougol) <a id="g"></a>||
 |[Gynecomastia &darr;](#gynecomastia)||
 |[Hyper &darr;](#hyper) <a id="h"></a>||
@@ -29,30 +18,18 @@
 |[Lactulose vs. Miralax &darr;](#lactulose-vs-miralax) <a id="l"></a>||
 |[LiverSpot.org &darr;](#liverspotorg)||
 |[Liver Circle &darr;](#liver-circle)||
-|[Liver Donor Age &darr;](#liver-donor-age)||
 |[Liver Pain &darr;](#liver-pain)||
 |[Liver Spots &darr;](#liver-spots)||
 |[Liver Transplant Patient Handbook &darr;](#liver-transplant-patient-handbook)||
 |[Medical Marijuana &darr;](#medical-marijuana) <a id="m"></a>||
 |[Nurse Treats &darr;](#nurse-treats) <a id="n"></a>||
-|[OPTN &darr;](#optn) <a id="o"></a>|Organ Procurement and Transplantation Network|
-|[Osmolite &darr;](#osmolite)||
+|[Osmolite &darr;](#osmolite) <a id="o"></a>||
 |[Pink Cloud &darr;](#pink-cloud) <a id="p"></a>||
-|[POG &darr;](#pog)|Panel-of-Gods|
 |[POLST &darr;](#polst)|Physician Orders for Life-Sustaining Treatment|
-|[Printed Liver &darr;](#printed-liver)||
 |[Recteq &darr;](#recteq) <a id="r"></a>||
 |[Reddit for Transplant Support Study &darr;](#reddit-for-transplant-support-study)||
-|[Safety Net &darr;](#safety-net) <a id="s"></a>||
-|[SRTR &darr;](#srtr)|Scientific Registry of Transplant Recipients|
-|[St. Mary's Reno &darr;](#st-marys-reno)||
+|[St. Mary's Reno &darr;](#st-marys-reno) <a id="s"></a>||
 |[Tacrolimus vs. CellCept &darr;](#tacrolimus-vs-cellcept) <a id="t"></a>||
 |[Tacrolimus-induced Ascites &darr;](#tacrolimus-induced-ascites)||
-|[Tattoos &darr;](#tattoos)||
 |[Topical Tacrolimus &darr;](#topical-tacrolimus)||
-|[Transplant Games &darr;](#transplant-games)||
-|[Transplant Gender Correlations &darr;](#transplant-gender-correlations)||
-|[Transplant House &darr;](#transplant-house)||
 |[Turmeric &darr;](#turmeric)||
-|[UNOS &darr;](#unos) <a id="u"></a>|United Network for Organ Sharing|
-|[UNOS Regions &darr;](#unos-regions)||

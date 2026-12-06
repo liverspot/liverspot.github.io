@@ -1,0 +1,12 @@
+table tr:nth-child(1), /*a*/
+table tr:nth-child(3), /*b*/
+table tr:nth-child(4), /*d*/
+table tr:nth-child(8), /*e*/
+table tr:nth-child(9), /*f*/
+table tr:nth-child(10), /*l*/
+table tr:nth-child(14), /*m*/
+table tr:nth-child(16), /*o*/
+table tr:nth-child(17), /*p*/
+table tr:nth-child(21), /*s*/
+table tr:nth-child(25), /*t*/
+table tr:nth-child(32), /*u*/

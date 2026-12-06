@@ -1,72 +1,4 @@
 
-### [Acuity Circles](#acuity-circles)
-
-«〚Acuity Circles〛 prioritize candidates of similar groupings of medical urgency within 150, 250 and 500 nautical miles from the donor hospital» — [1]
-
-« AC 〚Acuity Circles〛allocation will likely address disparities for pediatric liver transplant candidates and recipients by increasing transplants and decreasing waitlist mortality. It is more consistent with federally-mandated requirements for organ allocation.» — [3]
-
-An acuity circle provides a distance-based (radius-of-circle) prioritization from the donor to potential recipients.  
-
-* [1] [UNOS](/source/unosorg/) — <https://unos.org/news/pre-imp-notice-liver-intestinal-dist-acuity-circles-feb-4-2020/>
-* [2] [NIH](/source/nihgov/) «The Effect of Acuity Circles on Deceased Donor Transplant 〚…〛» — <https://pubmed.ncbi.nlm.nih.gov/34482614/>
-* [3] [NIH](/source/nihgov/) «Impact of Acuity Circles on Outcomes for Pediatric Liver Transplant Candidates» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC7319877/>
-
-
-
-### [Animals after transplant](#animals-after-transplant)
-
-«These animals are more likely to carry germs that can make people sick:
-* Reptiles and amphibians (lizards, snakes, turtles, frogs)
-* Backyard poultry (chickens, ducks, turkeys, geese)
-* Rodents (hamsters, guinea pigs, rats, mice, and other small rodents)
-* Exotic pets (monkeys and other wild animals)
-
-Even animals that look clean and healthy can carry harmful germs, and areas where animals live or roam can be contaminated – you don’t have to touch an animal to get sick.
-» — [2]
-
-«Currently 1 month since my kidney transplant and thankfully doing well. I'd like to know if anyone here are able to keep their pets after transplant? Also how long did you need to distance from your pets after transplant? My doctors don't really want me to keep my cats so I can't get a decent advice from them... it's just a non-negotiable from me to get rid of my cats.» — [5]
-
-#### Refs
-
-* [1] «Toxoplasmosis in Cats» — <https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/toxoplasmosis-cats>
-* [2] [CDC](/source/cdcgov/) «People at Increased Risk for Illness from Animals» — <https://www.cdc.gov/healthy-pets/risk-factors/index.html>
-* [3] [Reddit](/source/redditcom/) «I need advice on pets!» — <https://www.reddit.com/r/transplant/comments/1ww8ua1/>
-* [4] [Reddit](/source/redditcom/) «Adios, Mr Tortoise» — <https://www.reddit.com/r/transplant/comments/1vh75fh/>
-* [5] [Reddit](/source/redditcom/) «Question about having pets» — <https://www.reddit.com/r/transplant/comments/1nakbt7/>
-
-
-
-### [Bausch PAP](#bausch-pap)
-
-Bausch Health PAP Summary (2026)
-What it is: A program that provides Xifaxan at no cost for up to one year for eligible patients
-
-
-* _Alternate Names:_ Patient Assistance Program
-
-#### Refs
-
-* [1]&nbsp;<https://www.bauschhealthpap.com/globalassets/pi/xifaxan550-pi.pdf>
-
-
-
-### [Behavior after Transplant](#behavior-after-transplant)
-
-Flourishing after an organ transplant involves balancing between risk and meaningful existence.  You need to decide what to eat [3], whether to keep a pet [2], what hobbies to continue [1], and what safety measures to take with the many 'dangers' that will be around you ([4], [5], [6]).
-
-Generally, for the first six months your immune system is seriously compromised (weakened) to prevent rejection.  Up to about a year, you are still recovering and likely at higher immunosuppressant levels.  During these periods being very conservative can help avoid serious risks of complications and graft failure.
-
-After that first year you need to determine a balance that works for you, without knowing what the actual risks are… just that the risks are there, and you will get _much sicker_ than someone with a fully functional immune system. 
-
-* [1] [Reddit](/source/redditcom/) «For those who are into plants and gardening. What did you do post-transplant?» — <https://www.reddit.com/r/transplant/comments/1b46xn0/>
-* [2] [Animals after transplant](#animals-after-transplant)
-* [3] [Food Safety after Transplant](#food-safety-after-transplant)
-* [4] [AST](/source/myastorg/) «How Do I Stay Healthy After My Transplant?» — <https://www.myast.org/findyourvoice/how-do-i-stay-healthy-after-my-transplant>
-* [5] [Liver Transplant Patient Handbook](#liver-transplant-patient-handbook)
-* [6] [AST](/source/myastorg/) «Transplant 'Safety' Resources» — <https://www.myast.org/resources?keywords=safety>
-
-
-
 ### [Camino Hospital IOP](#camino-hospital-iop)
 
 «The Scrivner Center for Mental Health & Addiction Services’ evening outpatient Addiction Services Program offers expert care and support for adults seeking help for a substance-use disorder or chemical dependency.» — [1]
@@ -110,16 +42,6 @@ California Pacific Medical Center (CPMC)
 <span class='topic-arrow' >[&rarr;](/topic/creatinine/)</span>
 
 
-### [Creatinine](#creatinine)
-«Creatinine is the waste byproduct of the muscles processing energy from creatine. Properly functioning kidneys remove creatinine from the blood supply.» — [2]
-
-
-#### Refs
-* [1] [Mount Sinai](/source/mountsinaiorg/) — <https://www.mountsinai.org/health-library/tests/creatinine-blood-test>
-* [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/creatinine>
-
-
-
 ### [CYP3A4 inhibitors](#cyp3a4-inhibitors)
 
 «An increase in the serum concentration of tacrolimus can be caused by CYP3A4 inhibitors, such as grapefruit, pomelo, clementine, pomegranate, ginger and turmeric, 〚…〛» — [1]
@@ -127,47 +49,6 @@ California Pacific Medical Center (CPMC)
 #### Refs
 * [1] [NIH](/source/nihgov/) «Controversial Interactions of Tacrolimus with Dietary Supplements, Herbs and Food» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9611668/>
 * [2] <https://www.bocsci.com/resources/what-are-cyp3a4-inhibitors-and-examples.html>
-
-
-
-### [Deceased Organ Donation](#deceased-organ-donation)
-
-«Deceased organ donation occurs in two ways: Donation after Brain Death (DBD) and Donation after Circulatory Death (DCD, sometimes called cardiac death).» — [AI:Google 'Deceased Organ Donation Brain Circulatory']
-
-* [1] [NIH](/source/nihgov/) «Brain Death, Cardiac Death, And The Dead Donor Rule» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3372912/>
-* [2] [UNOS](/source/unosorg/) — <https://unos.org/news/understanding-donation-after-circulatory-death-dcd/>
-* [3]&nbsp;<https://giftoflifemichigan.org/blog/the-facts-brain-death-and-dcd>
-
-
-
-### [Deceased-Donor Liver Size](#deceased-donor-liver-size)
-
-* [1] [LWW](/source/lwwcom/) «Deceased-Donor Liver Size and the Sex-Based Disparity 〚…〛» — <https://journals.lww.com/transplantjournal/fulltext/2017/11000/deceased_donor_liver_size_and_the_sex_based.9.aspx>
-
-
-
-### [Donor Info](#donor-info)
-
-Donor and Recipient contact and letter writing resources.
-
-* [1]&nbsp;<https://giftofhope.org/wp-content/uploads/2024/10/Sample-letter_Recipient-to-Donor-Family.pdf>
-* [2] [NKF](/source/kidneyorg/) — <https://www.kidney.org/kidney-topics/writing-to-donor-families-and-living-donors-simple-guide-kidney-transplant-recipients>
-* [3]&nbsp;<https://patient.uwhealth.org/education/writing-your-donor-family>
-* [4]&nbsp;<https://caringconnectionsneds.org>
-* [5] [LCNW](/source/lcnworg/) «Why write?» — <https://lcnw.org/wp-content/uploads/2018/11/Recipient-to-Donor-Family-Writing-Instructions-WEB.pdf>
-* [6] [LCNW](/source/lcnworg/) «Donor Letter» — <https://lcnw.org/search/?q=letter>
-
-
-
-### [DSA](#dsa)
-A Donor Service Area (DSA) is a smaller portion of a UNOS Region in which organs can be transported successfully.
-
-
-* _Alternate Names:_ Donor Service Area
-
-#### Refs
-
-* [1] <https://www.organdonationalliance.org/glossary/dsa/>
 
 
 
@@ -201,30 +82,6 @@ A Donor Service Area (DSA) is a smaller portion of a UNOS Region in which organs
 ### [Excess Protein](#excess-protein)
 
 * <https://protealpes.com/en/whey-danger-rein-ce-que-dit-la-science/ >
-
-
-
-### [Expanded Criteria Donor](#expanded-criteria-donor)
-
-«Expanded Criteria Donor (ECD)
-
-A deceased donor over the age of 60 with mild liver abnormalities. The term "expanded" is used because an expansion of the donor pool is considered to increase transplantation. With an ECD liver, the waiting time may be shorter.» — [1]
-
-* [1] <https://stanfordhealthcare.org/medical-treatments/l/liver-transplant/types/expanded-criteria-donor.html>
-* [2] [ScienceDirect](/source/sciencedirectcom/) — <https://www.sciencedirect.com/science/article/pii/S1665268126000086>
-* [3] <https://www.ctrjournal.org/journal/view.html?uid=2381&vmd=Full>
-* [4] <https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ctrjournal.org/journal/download_pdf.php%3Fdoi%3D10.4285/ctr.26.0013&ved=2ahUKEwjZ54zj_tqVAxX1yeYEHdAHHnMQFnoECBsQAQ&usg=AOvVaw1qdO-4SoVmSVm5viaNiGr8>
-
-
-
-### [Food Safety after Transplant](#food-safety-after-transplant)
-
-«People who have an organ transplant take medications to prevent rejection. These medications also make the  body’s defenses weaker. This makes it easier to get infections, and the infections may be more severe for  transplant recipients» — [1]
-
-* [1] [AST](/source/myastorg/) «Food Safety After Transplant» — <https://www.myast.org/resources/food-safety-after-transplant>
-* [2] [AST](/source/myastorg/) — <https://www.myast.org/resources?keywords=Food>
-* [3] [JHM](/source/hopkinsmedicineorg/) «NUTRITION AND FOOD SAFETY» — <https://www.hopkinsmedicine.org/-/media/transplant/3_lung_guide_nutrition_and_preventing_infection.pdf>
-* [4] «Food Safety For Transplant Recipients» — <https://health.ucdavis.edu/transplant/PDFs/posttransplant/Food%20Safety%20For%20Transplant%20Recipients.pdf>
 
 
 
@@ -305,14 +162,6 @@ This is the world The Liver Circle, Inc. (TLC) is building.  We're more than an 
 
 
 
-### [Liver Donor Age](#liver-donor-age)
-
-«Conclusion: Age of liver grafts matters and older grafts have a shorter “life” expectancy compared to younger grafts. Patient survival seemed however non affected, confirming the benefit of an older graft when no other choice is available.» — [1]
-
-* [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(24)01032-3/fulltext>
-
-
-
 ### [Liver Pain](#liver-pain)
 * [1] <https://www.carygastro.com/blog/what-are-the-possible-causes-of-liver-pain>
 
@@ -363,17 +212,6 @@ Possible treats that the medical team might like and appreciate from patients in
 
 
 
-### [OPTN](#optn)
-«Organ Procurement and Transplantation Network (OPTN) is a unique public-private partnership that links all professionals involved in the U.S. donation and transplantation system. Also crucial to the system are individuals who sign organ donor cards, people who comment on policy proposals and countless volunteers who support donation and transplantation, among many others.» — [1]
-
-* _Alternate Names:_ Organ Procurement and Transplantation Network
-
-#### Refs
-* [1] [HRSA](/source/hrsagov/) — <https://www.hrsa.gov/optn>
-* [2] [HRSA](/source/hrsagov/) — <https://optn.transplant.hrsa.gov/about/>
-
-
-
 ### [Osmolite](#osmolite)
 
 * [1] <https://www.amazon.com/Osmolite-Unflavored-High-Protein-High-Calorie-Nutrition/dp/B002C5YLG0>
@@ -383,14 +221,6 @@ Possible treats that the medical team might like and appreciate from patients in
 ### [Pink Cloud](#pink-cloud)
 
 * [1] [Healthline](/source/healthlinecom/) — <https://www.healthline.com/health/pink-cloud>
-
-
-
-### [POG](#pog)
-
-The Panel-of-Gods (POG) or the Tansplant Review Board decides whether to accept a patient as a transplant recipient case.  It is composed of doctors and additional staff that do a detailed evaluation of the patient along many axes.
-
-* _Alternate Names:_ Panel-of-Gods
 
 
 
@@ -404,14 +234,6 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 
 #### Refs
 * [1] <https://capolst.org>
-
-
-
-### [Printed Liver](#printed-liver)
-
-Could 3D-printed livers make transplant lists a thing of the past?
-
-* [1] <https://www.colorado.edu/today/2026/03/17/could-3d-printed-livers-make-transplant-lists-thing-past>
 
 
 
@@ -429,46 +251,6 @@ Could 3D-printed livers make transplant lists a thing of the past?
 
 * [1] [LWW](/source/lwwcom/) — <https://journals.lww.com/transplantationdirect/fulltext/2026/03000/consulting_r_transplant__assessment_of_reddit_use.10.aspx>
 
-
-
-
-### [Safety Net](#safety-net)
-The website about the safety net program that was on UNOS was seriously messed up recently with an administrative change, but you can read about it here (if the archive works... can be slow) and some quotes are below
-
-
-« What is a safety net policy?
-
-A safety net policy is for candidates who may not meet eligibility criteria for a simultaneous organ transplant, or who were not listed for a multi-organ transplant. For candidates who need a heart or lung transplant and have some renal dysfunction, transplant programs may opt to proceed with a single organ transplant (in this case a heart or lung transplant) in order to allow the kidneys to recover. If the kidneys do not recover in a timely fashion, a candidate may be eligible to receive safety net priority for a kidney transplant.
-» — [1]
-
-«How long will the candidate remain at the safety net priority?
-
-* When the transplant program reports the candidate meets the criteria, they will remain at this classification for 30 days from the date of the qualifying test or treatment.
-* If the transplant program reports another qualifying test or treatment, the candidate will remain at this classification for another 30 days from the date of the most recent test or treatment.
-* If the transplant program reports that the candidate meets the criteria for 90 consecutive days, then the candidate will remain at this classification until they are removed from the kidney waiting list.
-  » — [1]
-
-#### Refs
-* [1]&nbsp;<https://web.archive.org/web/20251016005146/https://unos.org/news/faq-safety-net-policies-for-multi-organ-transplantation/>
-
-
-
-
-### [SRTR](#srtr)
-«The Scientific Registry of Transplant Recipients (SRTR) supports the transplant community with analyses, in an effort to better patient results and experience. Through the evaluation of national data collected by the Organ Procurement and Transplant Network (OPTN) on transplant programs and organ procurement organizations…» — [1,2]
-
-The SRTR website provides access to a very detailed group of reports and tools to review organ transplant data. This information can be used by patients, family members / caregivers, and living donors / potential living donors, as well as transplant professionals, industry professionals, government regulators, and others.
-
-* _Alternate Names:_ Scientific Registry of Transplant Recipients
-
-#### Refs
-* [1] [SRTR](/source/srtrhrsagov/) «Main SRTR Site» — <https://srtr.hrsa.gov>
-* [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/srtr>
-* [3] [SRTR](/source/srtrhrsagov/) «Utah Centers • Liver» — <https://srtr.hrsa.gov/transplant-center-search/center-search-results/?organ=liver&cityStateZip=utah>
-* [4] [SRTR](/source/srtrhrsagov/) «UTLD • Liver » — <https://srtr.hrsa.gov/interactive-report?center=UTLD&type=TX1&organ=LI>
-* [5] [SRTR](/source/srtrhrsagov/) «UTMC • Liver » — <https://srtr.hrsa.gov/interactive-report?center=UTMC&type=TX1&organ=LI>
-
-Also owns: <https://srtr.org>
 
 
 
@@ -491,66 +273,14 @@ Also owns: <https://srtr.org>
 
 
 
-### [Tattoos](#tattoos)
-
-«Getting a tattoo if you have a weakened immune system could put you at risk of complications, doctors have warned. The caution comes after a woman with cystic fibrosis and lung transplants developed thigh and knee pain after having body art inked on her leg.» — [1]
- 
-«Tattoos and piercings are common forms of expression that many individuals wish to get post-transplant, but there are mixed reviews on whether or not these are safe to receive post-transplant.» — [2]
-
-* [1]&nbsp;<https://www.theguardian.com/fashion/2018/jun/18/tattoo-health-warning-for-people-with-weakened-immune-systems>
-* [2]&nbsp;<https://www.transplantunwrapped.org/additional-topics-1/tattoos-and-piercings>
-
-
-
 ### [Topical Tacrolimus](#topical-tacrolimus)
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/tacrolimus-topical-route/description/drg-20068159>
 
 
 
-### [Transplant Games](#transplant-games)
-
-* <https://www.transplantgamesofamerica.org>
-
-
-
-### [Transplant Gender Correlations](#transplant-gender-correlations)
-
-* Gender gap study: — [1]
-
-#### Refs
-* [1] [NIH](/source/nihgov/) «Organ transplantation and gender differences: a paradigmatic example of intertwining between biological and sociocultural determinants» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4964018/>
-
-
-
-### [Transplant House](#transplant-house)
-
-«Transplant House of Seattle provides fully-furnished apartments for patients and their families who need to relocate for life-saving medical care and treatment. We provide a sense of comfort and community to those who have to uproot their lives during a time of stress and uncertainty.» — [1]
-
-* [1] <https://transplanthouse.org>
-
-<span class='topic-arrow' >[&rarr;](/topic/transplant-survival-benefit/)</span>
-
-
 ### [Turmeric](#turmeric)
 
 * [1] <https://www.ynhhs.org/articles/supplements-liver-damage >
-
-
-
-### [UNOS](#unos)
-«United Network for Organ Sharing (UNOS) manages the transplant system for the United States.» — [2]
-
-* _Alternate Names:_ United Network for Organ Sharing
-
-#### Refs
-* [1] [UNOS](/source/unosorg/) — <https://unos.org>
-* [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/unos>
-
-
-
-### [UNOS Regions](#unos-regions)
-
-* [1] [HRSA](/source/hrsagov/) — <https://www.hrsa.gov/optn/about/governance/regions>
 
 

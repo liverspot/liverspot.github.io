@@ -1,6 +1,7 @@
 #albumin, 
 #bilirubin, 
+#creatinine, 
 #gallbladder, 
 #hla, 
 #scar-tissue, 
-#transplant-age, 
+#transplant-blood-type-compatibility, 

@@ -1,6 +1,7 @@
 table tr:nth-child(1), /*a*/
 table tr:nth-child(3), /*b*/
-table tr:nth-child(4), /*g*/
-table tr:nth-child(6), /*h*/
-table tr:nth-child(8), /*s*/
-table tr:nth-child(9), /*t*/
+table tr:nth-child(4), /*c*/
+table tr:nth-child(5), /*g*/
+table tr:nth-child(7), /*h*/
+table tr:nth-child(9), /*s*/
+table tr:nth-child(10), /*t*/

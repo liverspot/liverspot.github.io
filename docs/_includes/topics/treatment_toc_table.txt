@@ -19,7 +19,6 @@
 |[LOLA &darr;](#lola)|L‐ornithine‐L‐aspartate|
 |[MRE &darr;](#mre) <a id="m"></a>|Magnetic resonance elastography|
 |[MRI &darr;](#mri)|Magnetic resonance imaging|
-|[Multiple Listing &darr;](#multiple-listing)||
 |[Paracentesis &darr;](#paracentesis) <a id="p"></a>||
 |[PCNL &darr;](#pcnl)|Percutaneous Nephrolithotomy|
 |[PTPVS &darr;](#ptpvs)|Percutaneous portal venoplasty and stenting|

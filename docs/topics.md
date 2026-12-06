@@ -50,7 +50,7 @@ table tr:nth-child(1) /*Z*/
 </style>
 
 
-The following entries contain information on topics that have been brought up during discussions related to organ disease and treatments.  There are also pages specifically for [Anatomies](/anatomies), [Conditions](/conditions), [Diagnostics](/diagnostics), [Drugs](/drugs), [Treatments](/treatments), and [Other](/others) topics from the full list below.
+The following entries contain information on topics that have been brought up during discussions related to organ disease and treatments.  There are also pages specifically for [Anatomies](/anatomies), [Conditions](/conditions), [Diagnostics](/diagnostics), [Drugs](/drugs), [Transplants](/transplants), [Treatments](/treatments), and [Other](/others) topics from the full list below.
 
 * *Index:*  &nbsp;&nbsp; [A-C](#a) &nbsp;•&nbsp; [D-F](#d) &nbsp;•&nbsp; [G-H](#g) &nbsp;•&nbsp; [I-L](#i) &nbsp;•&nbsp; [M-O](#m) &nbsp;•&nbsp; [P-S](#p) &nbsp;•&nbsp; [T-U](#t) &nbsp;•&nbsp; [V-Z](#v)
 
@@ -92,6 +92,9 @@ Acute cellular rejection
 
 An acuity circle provides a distance-based (radius-of-circle) prioritization from the donor to potential recipients.  
 
+* _Category:_ [Transplant](/transplants#acuity-circles)
+
+#### Refs
 * [1] [UNOS](/source/unosorg/) — <https://unos.org/news/pre-imp-notice-liver-intestinal-dist-acuity-circles-feb-4-2020/>
 * [2] [NIH](/source/nihgov/) «The Effect of Acuity Circles on Deceased Donor Transplant 〚…〛» — <https://pubmed.ncbi.nlm.nih.gov/34482614/>
 * [3] [NIH](/source/nihgov/) «Impact of Acuity Circles on Outcomes for Pediatric Liver Transplant Candidates» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC7319877/>
@@ -238,6 +241,8 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 
 «Currently 1 month since my kidney transplant and thankfully doing well. I'd like to know if anyone here are able to keep their pets after transplant? Also how long did you need to distance from your pets after transplant? My doctors don't really want me to keep my cats so I can't get a decent advice from them... it's just a non-negotiable from me to get rid of my cats.» — [5]
 
+* _Category:_ [Transplant](/transplants#animals-after-transplant)
+
 #### Refs
 
 * [1] «Toxoplasmosis in Cats» — <https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/toxoplasmosis-cats>
@@ -376,6 +381,7 @@ What it is: A program that provides Xifaxan at no cost for up to one year for el
 
 
 * _Alternate Names:_ Patient Assistance Program
+* _Category:_ [Finance](/finances#bausch-pap)
 
 #### Refs
 
@@ -389,6 +395,9 @@ Generally, for the first six months your immune system is seriously compromised 
 
 After that first year you need to determine a balance that works for you, without knowing what the actual risks are… just that the risks are there, and you will get _much sicker_ than someone with a fully functional immune system. 
 
+* _Category:_ [Transplant](/transplants#behavior-after-transplant)
+
+#### Refs
 * [1] [Reddit](/source/redditcom/) «For those who are into plants and gardening. What did you do post-transplant?» — <https://www.reddit.com/r/transplant/comments/1b46xn0/>
 * [2] [Animals after transplant](#animals-after-transplant)
 * [3] [Food Safety after Transplant](#food-safety-after-transplant)
@@ -607,6 +616,7 @@ California Pacific Medical Center (CPMC)
 «Creatinine is the waste byproduct of the muscles processing energy from creatine. Properly functioning kidneys remove creatinine from the blood supply.» — [2]
 
 * _Topic Page:_ <a href="/topic/creatinine/">/topic/creatinine/</a>
+* _Category:_ [Anatomy](/anatomies#creatinine)
 
 #### Refs
 * [1] [Mount Sinai](/source/mountsinaiorg/) — <https://www.mountsinai.org/health-library/tests/creatinine-blood-test>
@@ -655,12 +665,18 @@ California Pacific Medical Center (CPMC)
 
 «Deceased organ donation occurs in two ways: Donation after Brain Death (DBD) and Donation after Circulatory Death (DCD, sometimes called cardiac death).» — [AI:Google 'Deceased Organ Donation Brain Circulatory']
 
+* _Category:_ [Transplant](/transplants#deceased-organ-donation)
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Brain Death, Cardiac Death, And The Dead Donor Rule» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3372912/>
 * [2] [UNOS](/source/unosorg/) — <https://unos.org/news/understanding-donation-after-circulatory-death-dcd/>
 * [3]&nbsp;<https://giftoflifemichigan.org/blog/the-facts-brain-death-and-dcd>
 
 ### [Deceased-Donor Liver Size](#deceased-donor-liver-size)
 
+* _Category:_ [Transplant](/transplants#deceased-donor-liver-size)
+
+#### Refs
 * [1] [LWW](/source/lwwcom/) «Deceased-Donor Liver Size and the Sex-Based Disparity 〚…〛» — <https://journals.lww.com/transplantjournal/fulltext/2017/11000/deceased_donor_liver_size_and_the_sex_based.9.aspx>
 
 ### [Decompensated Cirrhosis](#decompensated-cirrhosis)
@@ -703,6 +719,9 @@ When these pouches become inflamed, the condition is called diverticulitis. Infl
 
 Donor and Recipient contact and letter writing resources.
 
+* _Category:_ [Transplant](/transplants#donor-info)
+
+#### Refs
 * [1]&nbsp;<https://giftofhope.org/wp-content/uploads/2024/10/Sample-letter_Recipient-to-Donor-Family.pdf>
 * [2] [NKF](/source/kidneyorg/) — <https://www.kidney.org/kidney-topics/writing-to-donor-families-and-living-donors-simple-guide-kidney-transplant-recipients>
 * [3]&nbsp;<https://patient.uwhealth.org/education/writing-your-donor-family>
@@ -735,6 +754,7 @@ A Donor Service Area (DSA) is a smaller portion of a UNOS Region in which organs
 
 
 * _Alternate Names:_ Donor Service Area
+* _Category:_ [Transplant](/transplants#dsa)
 
 #### Refs
 
@@ -933,6 +953,9 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 A deceased donor over the age of 60 with mild liver abnormalities. The term "expanded" is used because an expansion of the donor pool is considered to increase transplantation. With an ECD liver, the waiting time may be shorter.» — [1]
 
+* _Category:_ [Transplant](/transplants#expanded-criteria-donor)
+
+#### Refs
 * [1] <https://stanfordhealthcare.org/medical-treatments/l/liver-transplant/types/expanded-criteria-donor.html>
 * [2] [ScienceDirect](/source/sciencedirectcom/) — <https://www.sciencedirect.com/science/article/pii/S1665268126000086>
 * [3] <https://www.ctrjournal.org/journal/view.html?uid=2381&vmd=Full>
@@ -1007,6 +1030,9 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 «People who have an organ transplant take medications to prevent rejection. These medications also make the  body’s defenses weaker. This makes it easier to get infections, and the infections may be more severe for  transplant recipients» — [1]
 
+* _Category:_ [Transplant](/transplants#food-safety-after-transplant)
+
+#### Refs
 * [1] [AST](/source/myastorg/) «Food Safety After Transplant» — <https://www.myast.org/resources/food-safety-after-transplant>
 * [2] [AST](/source/myastorg/) — <https://www.myast.org/resources?keywords=Food>
 * [3] [JHM](/source/hopkinsmedicineorg/) «NUTRITION AND FOOD SAFETY» — <https://www.hopkinsmedicine.org/-/media/transplant/3_lung_guide_nutrition_and_preventing_infection.pdf>
@@ -1588,7 +1614,7 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 «Late acute rejection has been variably defined as ocurring more than one, three, or six months after transplantation. Therefore, it differs from early acute cellular rejection, which occurs less than three months after liver transplantation» — [1]
 
 * _Alternate Names:_ LAR
-* _Category:_ [Condition](/conditions#late-acute-rejection)
+* _Category:_ [Condition](/conditions#late-acute-rejection), [Transplant](/transplants#late-acute-rejection)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Late Acute Rejection In Liver Transplant: A Systematic Review» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4737366/>
@@ -1645,7 +1671,10 @@ This is the world The Liver Circle, Inc. (TLC) is building.  We're more than an 
 
 «Conclusion: Age of liver grafts matters and older grafts have a shorter “life” expectancy compared to younger grafts. Patient survival seemed however non affected, confirming the benefit of an older graft when no other choice is available.» — [1]
 
-* [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(24)01032-3/fulltext>
+* _Category:_ [Transplant](/transplants#liver-donor-age)
+
+#### Refs
+[1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(24)01032-3/fulltext>
 
 ### [Liver Function Tests](#liver-function-tests)
 
@@ -1703,7 +1732,7 @@ The transportation of a donated liver by placing it into a 'box' (machine) that 
 For deep information about the details of a liver transplant surgery,
 see this amazing (but very graphic) video [1] from UT Southwestern:
 
-* _Category:_ [Treatment](/treatments#liver-transplant-surgery)
+* _Category:_ [Treatment](/treatments#liver-transplant-surgery), [Transplant](/transplants#liver-transplant-surgery)
 
 #### Refs
 * [1] «Liver Transplant Surgery - UT Southwestern Medical Center» — <https://www.youtube.com/watch?v=u9TSMfvq4LY>
@@ -1714,7 +1743,7 @@ see this amazing (but very graphic) video [1] from UT Southwestern:
 
 The donor's remaining liver regrows and returns to its normal size, volume and capacity within a couple of months after the surgery. At the same time, the transplanted liver portion grows and restores normal liver function in the recipient.» — [1]
 
-* _Category:_ [Treatment](/treatments#living-donor-liver-transplant)
+* _Category:_ [Treatment](/treatments#living-donor-liver-transplant), [Transplant](/transplants#living-donor-liver-transplant)
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/living-donor-liver-transplant/pyc-20384846>
@@ -1813,7 +1842,7 @@ Conditions that can cause an exception score:
   » — [3]
 
 #### Additional Information
-* _Category:_ [Diagnostic](/diagnostics#meld-exception-score)
+* _Category:_ [Diagnostic](/diagnostics#meld-exception-score), [Transplant](/transplants#meld-exception-score)
 
 #### Refs
 * [1] [UNOS](/source/unosorg/) — <https://unos.org/policy/liver/exception-scores/>
@@ -1856,7 +1885,7 @@ Magnetic resonance imaging (MRI) is a type of diagnostic test that can create de
 Multiple listing involves registering at two or more transplant hospitals.
 In general, candidates listed at hospitals closest to the donor hospital will get more matching priority than other candidates who are in similar medical condition, but listed at transplant hospitals farther away.
 
-* _Category:_ [Treatment](/treatments#multiple-listing)
+* _Category:_ [Transplant](/transplants#multiple-listing)
 
 #### Refs
 * [1] [HRSA](/source/hrsagov/) — <https://www.hrsa.gov/optn/patients/organ-transplants/multiple-listing>
@@ -1982,6 +2011,7 @@ Possible treats that the medical team might like and appreciate from patients in
 «Organ Procurement and Transplantation Network (OPTN) is a unique public-private partnership that links all professionals involved in the U.S. donation and transplantation system. Also crucial to the system are individuals who sign organ donor cards, people who comment on policy proposals and countless volunteers who support donation and transplantation, among many others.» — [1]
 
 * _Alternate Names:_ Organ Procurement and Transplantation Network
+* _Category:_ [Transplant](/transplants#optn)
 
 #### Refs
 * [1] [HRSA](/source/hrsagov/) — <https://www.hrsa.gov/optn>
@@ -2036,7 +2066,7 @@ Possible treats that the medical team might like and appreciate from patients in
 
 «Persistent ascites (PA) after liver transplantation (LT), commonly defined as ascites lasting more than 4 wk after LT, can be expected in up to 7% of patients. » — [1]
 
-* _Category:_ [Condition](/conditions#persistent-ascites)
+* _Category:_ [Condition](/conditions#persistent-ascites), [Transplant](/transplants#persistent-ascites)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Approach to persistent ascites after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9521448/>
@@ -2099,6 +2129,7 @@ Even though the PEth test is at the nanogram level, they do realize that there i
 The Panel-of-Gods (POG) or the Tansplant Review Board decides whether to accept a patient as a transplant recipient case.  It is composed of doctors and additional staff that do a detailed evaluation of the patient along many axes.
 
 * _Alternate Names:_ Panel-of-Gods
+* _Category:_ [Transplant](/transplants#pog)
 
 ### [POLST](#polst)
 
@@ -2126,7 +2157,7 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 
 «Cancers in solid organ recipients may be classified as donor transmitted, donor derived, de novo or recurrent. The risk of donor-transmitted cancer is very low and can be reduced by careful screening of the donor but cannot be abolished and, in the United Kingdom series is less than 0.03%.» — [1]
 
-* _Category:_ [Condition](/conditions#post-transplant-cancer)
+* _Category:_ [Condition](/conditions#post-transplant-cancer), [Transplant](/transplants#post-transplant-cancer)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Donor transmitted and de novo cancer after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4033455/>
@@ -2169,6 +2200,9 @@ Relapse/recidivism of alcohol use after a liver transplant is surprisingly commo
 
 Could 3D-printed livers make transplant lists a thing of the past?
 
+* _Category:_ [Transplant](/transplants#printed-liver)
+
+#### Refs
 * [1] <https://www.colorado.edu/today/2026/03/17/could-3d-printed-livers-make-transplant-lists-thing-past>
 
 ### [PT](#pt)
@@ -2298,6 +2332,10 @@ A safety net policy is for candidates who may not meet eligibility criteria for 
 * If the transplant program reports that the candidate meets the criteria for 90 consecutive days, then the candidate will remain at this classification until they are removed from the kidney waiting list.
   » — [1]
 
+#### Additional Information
+
+* _Category:_ [Transplant](/transplants#safety-net)
+
 #### Refs
 * [1]&nbsp;<https://web.archive.org/web/20251016005146/https://unos.org/news/faq-safety-net-policies-for-multi-organ-transplantation/>
 
@@ -2327,7 +2365,7 @@ Scar tissue reaches approximately 50% of original skin strength at 6 weeks and u
 
 At least need yearly skin checks, although someone heard it needs to be four times per year.
 
-* _Category:_ [Condition](/conditions#skin-cancer-risk)
+* _Category:_ [Condition](/conditions#skin-cancer-risk), [Transplant](/transplants#skin-cancer-risk)
 
 #### Refs
 * [1] <https://www.ucsfhealth.org/education/organ-transplant-and-skin-cancer-risk>
@@ -2365,6 +2403,7 @@ Cirrhosis can cause nutrient deficiencies that make skin more susceptible to cut
 The SRTR website provides access to a very detailed group of reports and tools to review organ transplant data. This information can be used by patients, family members / caregivers, and living donors / potential living donors, as well as transplant professionals, industry professionals, government regulators, and others.
 
 * _Alternate Names:_ Scientific Registry of Transplant Recipients
+* _Category:_ [Transplant](/transplants#srtr)
 
 #### Refs
 * [1] [SRTR](/source/srtrhrsagov/) «Main SRTR Site» — <https://srtr.hrsa.gov>
@@ -2380,7 +2419,7 @@ Also owns: <https://srtr.org>
 «StanfordKPD is a platform for kidney paired donation (KPD). It allows hospitals to store patient and donor information and find matches using an intelligent matching algorithm.» — [1]
 
 * _Alternate Names:_ Kidney Paired Donation
-* _Category:_ [Treatment](/treatments#stanford-kpd)
+* _Category:_ [Treatment](/treatments#stanford-kpd), [Transplant](/transplants#stanford-kpd)
 
 #### Refs
 
@@ -2463,6 +2502,9 @@ Also owns: <https://srtr.org>
  
 «Tattoos and piercings are common forms of expression that many individuals wish to get post-transplant, but there are mixed reviews on whether or not these are safe to receive post-transplant.» — [2]
 
+* _Category:_ [Transplant](/transplants#tattoos)
+
+#### Refs
 * [1]&nbsp;<https://www.theguardian.com/fashion/2018/jun/18/tattoo-health-warning-for-people-with-weakened-immune-systems>
 * [2]&nbsp;<https://www.transplantunwrapped.org/additional-topics-1/tattoos-and-piercings>
 
@@ -2549,7 +2591,7 @@ Apparently the approach can also be used to check the Portal Vein blood pressure
 ### [Transplant Age](#transplant-age)
 «There is no strict, universal maximum age for a liver transplant, as candidacy is based on physiological, not chronological, age. » — AI Summary
 
-* _Category:_ [Anatomy](/anatomies#transplant-age)
+* _Category:_ [Transplant](/transplants#transplant-age)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «The Elderly Liver Transplant Recipient: A Call for Caution» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC1421173/>
@@ -2560,7 +2602,7 @@ Apparently the approach can also be used to check the Portal Vein blood pressure
 
 Blood types 'O' and 'B' are the rarer organs when Rh factor is removed (e.g. see [3] for Kidney wait time statistic).
 
-* _Category:_ [Anatomy](/anatomies#transplant-blood-type-compatibility)
+* _Category:_ [Anatomy](/anatomies#transplant-blood-type-compatibility), [Transplant](/transplants#transplant-blood-type-compatibility)
 
 #### Refs
 * [1] <https://www.medscape.com/viewarticle/414309?form=fpf>
@@ -2571,9 +2613,13 @@ Blood types 'O' and 'B' are the rarer organs when Rh factor is removed (e.g. see
 
 * <https://www.transplantgamesofamerica.org>
 
+* _Category:_ [Transplant](/transplants#transplant-games)
+
 ### [Transplant Gender Correlations](#transplant-gender-correlations)
 
 * Gender gap study: — [1]
+
+* _Category:_ [Transplant](/transplants#transplant-gender-correlations)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Organ transplantation and gender differences: a paradigmatic example of intertwining between biological and sociocultural determinants» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4964018/>
@@ -2582,6 +2628,9 @@ Blood types 'O' and 'B' are the rarer organs when Rh factor is removed (e.g. see
 
 «Transplant House of Seattle provides fully-furnished apartments for patients and their families who need to relocate for life-saving medical care and treatment. We provide a sense of comfort and community to those who have to uproot their lives during a time of stress and uncertainty.» — [1]
 
+* _Category:_ [Transplant](/transplants#transplant-house)
+
+#### Refs
 * [1] <https://transplanthouse.org>
 
 <span class='topic-arrow' >[&rarr;](/topic/transplant-survival-benefit/)</span>
@@ -2594,7 +2643,7 @@ The benefits of a transplant as a treatment for liver dysfunction depend on the 
 «Typically, people with MELD scores of 15 or higher are more likely to live longer 〚about a year longer if MELD < 20〛 if they receive new livers. This is known as life expectancy» — [3]
 
 * _Topic Page:_ <a href="/topic/transplant-survival-benefit/">/topic/transplant-survival-benefit/</a>
-* _Category:_ [Treatment](/treatments#transplant-survival-benefit)
+* _Category:_ [Treatment](/treatments#transplant-survival-benefit), [Transplant](/transplants#transplant-survival-benefit)
 
 #### Refs
 
@@ -2666,6 +2715,7 @@ So if you have:
 «United Network for Organ Sharing (UNOS) manages the transplant system for the United States.» — [2]
 
 * _Alternate Names:_ United Network for Organ Sharing
+* _Category:_ [Transplant](/transplants#unos)
 
 #### Refs
 * [1] [UNOS](/source/unosorg/) — <https://unos.org>
@@ -2673,6 +2723,9 @@ So if you have:
 
 ### [UNOS Regions](#unos-regions)
 
+* _Category:_ [Transplant](/transplants#unos-regions)
+
+#### Refs
 * [1] [HRSA](/source/hrsagov/) — <https://www.hrsa.gov/optn/about/governance/regions>
 
 ### [URS](#urs)

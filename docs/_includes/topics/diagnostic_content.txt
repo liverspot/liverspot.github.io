@@ -460,7 +460,7 @@ Conditions that can cause an exception score:
   » — [3]
 
 #### Additional Information
-* _Category:_ [Diagnostic](/diagnostics#meld-exception-score)
+* _Category:_ [Diagnostic](/diagnostics#meld-exception-score), [Transplant](/transplants#meld-exception-score)
 
 #### Refs
 * [1] [UNOS](/source/unosorg/) — <https://unos.org/policy/liver/exception-scores/>
