@@ -4,7 +4,7 @@
 «An AFP tumor marker test is a blood test that measures the level of AFP (alpha-fetoprotein) in a sample of your blood. It's usually used to help diagnose certain types of cancer and to check how well treatment is working.» —  [1]
 
 * _Alternate Names:_ Alpha-Fetoprotein
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#afp)
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/>
@@ -19,7 +19,7 @@
 «Alkaline phosphatase (ALP) is an enzyme primarily found in your liver and bones. When a bone is injured or fractured, bone-forming cells (osteoblasts) become highly active to repair the damage. Consequently, serum ALP levels typically begin to rise within 7 to 10 days of the injury, peaking within a month before gradually returning to normal» — [AI: Google Summary]
 
 * _Alternate Names:_ Alkaline phosphatase
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#alp)
 
 #### Refs
 
@@ -34,7 +34,7 @@
 «An alanine aminotransferase test, also called an ALT test, is a blood test to check the health of your liver. ALT is a substance found mostly in the liver. If your liver is OK, the ALT level usually stays low. But when liver cells are irritated or damaged, ALT can leak into the bloodstream. So the ALT level can go up.» — [1]
 
 * _Alternate Names:_ Alanine aminotransferase
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#alt)
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/alanine-aminotransferase-alt-test/about/pac-20582729>
@@ -45,7 +45,7 @@
 
 «An angiogram is a diagnostic procedure that uses imaging to show your provider how your blood flows through your blood vessels or heart. An injected contrast material makes it easy to see where blood is moving and where blockages are. Your provider can use X-rays or other types of imaging for your angiogram.» — [1]
 
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#angiogram)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/4977-angiography>
@@ -57,7 +57,7 @@
 «An aspartate aminotransferase test, also called an AST test, is a blood test. It's commonly used to check the health of the liver. AST is a substance found mostly in the liver. But it's also in the heart, kidneys, muscles and other organs. When tissues in these organs are damaged, AST can leak into the blood. So the AST level goes up.» — [1]
 
 * _Alternate Names:_ Aspartate aminotransferase
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#ast)
 
 #### Refs
 
@@ -72,7 +72,7 @@
 « A basic metabolic panel (BMP) is a blood test that measures eight different substances in your blood. The panel provides helpful information about your body’s chemical balance and metabolism (how your body transforms the food you eat into energy). » — [1]
 
 * _Alternate Names:_ Basic Metabolic Panel
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#bmp)
 
 #### Refs
 
@@ -96,7 +96,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 
 * _Alternate Names:_ Bubble Study
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#bubble-contrast-echocardiogram)
 
 #### Refs
 
@@ -109,7 +109,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 ### [BUN Test](#bun-test)
 
 * _Alternate Names:_ Blood-urea-nitrogen
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#bun-test)
 
 #### Refs
 
@@ -119,7 +119,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 ### [Creatinine Test](#creatinine-test)
 
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#creatinine-test)
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/creatinine-test/about/pac-20384646>
@@ -132,7 +132,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 
 * _Alternate Names:_ Computed Tomography Angiogram
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#cta)
 
 #### Refs
 
@@ -146,7 +146,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 
 * _Alternate Names:_ Computed Tomography Scan
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#ct-scan)
 
 #### Refs
 
@@ -160,7 +160,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 
 * _Alternate Names:_ Dual-Energy X-Ray Absorptiometry
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#dxa-scan)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/10683-dexa-dxa-scan-bone-density-test>
@@ -195,7 +195,7 @@ Or more simply, expressing in percent of 100:
 #### Additional Info
 
 * _Alternate Names:_ Estimated Glomerular Filtration Rate
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#egfr)
 
 #### Refs
 
@@ -211,7 +211,7 @@ Or more simply, expressing in percent of 100:
 
 
 * _Alternate Names:_ Endoscopic retrograde cholangiopancreatography
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#ercp)
 
 #### Refs
 * [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/endoscopic-retrograde-cholangiopancreatography-ercp>
@@ -225,7 +225,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 «We use FIB-4 as an initial assessment. In chronic HCV, when combined with APRI, it has excellent negative predictive value for excluding advanced fibrosis. The positive predictive value is less clear.  Those with FIB-4 >1.5 and/or APRI >0.5 often go on to liver elastography.» — [1]
 
 * _Alternate Names:_ Fibrosis-4
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#fib-4)
 
 #### Refs
 * [1] [MDCalc](/source/mdcalccom/) — <https://www.mdcalc.com/calc/2200/fibrosis-4-fib-4-index-liver-fibrosis>
@@ -236,7 +236,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 ### [Fibroscan](#fibroscan)
 «FibroScan is a special ultrasound technology that measures liver stiffness (hardness) and fatty changes in your liver. These measurements help your healthcare provider learn more about your liver disease» — [1]
 
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#fibroscan)
 
 #### Refs
 * [1]&nbsp;<https://www.mskcc.org/cancer-care/patient-education/understanding-your-fibroscan-results>
@@ -253,7 +253,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 
 * _Alternate Names:_ FNA
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#fine-needle-aspiration)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/17872-fine-needle-aspiration-fna>
@@ -267,7 +267,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 
 * _Alternate Names:_ Gamma-glutamyl Transferase
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#ggt)
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/gamma-glutamyl-transferase-ggt-test/>
@@ -279,7 +279,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 « The GALAD model has been demonstrated to have higher diagnostic accuracy for the detection of hepatocellular carcinoma (HCC) when compared to the use AFP, AFP-L3, and DCP markers alone or in combination. The performance of the GALAD score has also been reported to be superior to ultrasound for HCC detection» — [1]
 
 * _Alternate Names:_ Hepatocellular Carcinoma: Gender, Age, L3, AFP, DCP
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#hcc-galad-model)
 
 #### Refs
 * [1]&nbsp;<https://www.mayocliniclabs.com/test-catalog/overview/606585>
@@ -298,7 +298,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 
 * _Alternate Names:_ HbA1C; A1C
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#hemaglobin-a1c-test)
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/>
@@ -313,7 +313,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 
 * _Alternate Names:_ Hepatobiliary iminodiacetic acid
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#hida-scan)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/17099-hida-scan>
@@ -326,7 +326,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 «An International Normalized Ratio (INR) test calculates how long it takes for blood to clot compared to a normal healthy person (with a value of ‘1’). Blood thinners and illness can cause blood to take several times longer than normal to clot.» — [3]
 
 * _Alternate Names:_ International Normalized Ratio
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#inr)
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/>
@@ -346,7 +346,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 » — [1]
 
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#kidney-biopsy)
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/kidney-biopsy/about/pac-20394494>
@@ -357,7 +357,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 ### [Kt/V](#ktv)
 The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo or peritoneal)
 
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#ktv)
 
 #### Refs
 * [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Kt/V>
@@ -385,7 +385,7 @@ Some of these tests measure how well the liver is performing its regular functio
 [Albumin](#albumin) and [Bilirubin](#bilirubin) are also part of the [MELD](#meld) liver transplant prioritization score.
 
 #### Additional Information
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#liver-function-tests)
 
 #### Refs
 
@@ -413,7 +413,7 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 
 #### Additional Information
 * _Alternate Names:_ Model for end-stage liver disease
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#meld)
 
 #### Refs
 
@@ -432,7 +432,7 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 
 «The Model for End-Stage Liver Disease (MELD) score, introduced in 2002, has since been refined. MELD 3.0, launched in 2023 in the United States, improves mortality prediction by incorporating sex and albumin. … » — [1]
 
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#meld-3)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Validation of MELD 3.0 and ReMELD-Na scoring systems: a German clinical cohort study» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC12464064/>
@@ -460,7 +460,7 @@ Conditions that can cause an exception score:
   » — [3]
 
 #### Additional Information
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#meld-exception-score)
 
 #### Refs
 * [1] [UNOS](/source/unosorg/) — <https://unos.org/policy/liver/exception-scores/>
@@ -485,7 +485,7 @@ PET (positron emission tomography) scans produce pictures of the inside of the b
 «Positron emission tomography (PET) scans detect early signs of cancer, heart disease and brain conditions. It involves an injection of a safe radioactive tracer that helps detect diseased cells.» — [2]
 
 * _Alternate Names:_ Positron emission tomography
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#pet)
 
 #### Refs
 
@@ -512,7 +512,7 @@ Even though the PEth test is at the nanogram level, they do realize that there i
 #### Additional Information
 
 * _Alternate Names:_ Phosphatidylethanol
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#peth)
 
 #### Refs
 
@@ -525,7 +525,7 @@ Even though the PEth test is at the nanogram level, they do realize that there i
 Prothrombin Time (PT) is a measure of blood coagulation.
 
 * _Alternate Names:_ Prothrombin Time
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#pt)
 
 #### Refs
 
@@ -540,7 +540,7 @@ Prothrombin Time (PT) is a measure of blood coagulation.
 
 Apparently the approach can also be used to check the Portal Vein blood pressure (HVPG: Hepatic venous pressure gradient) to confirm or refute (and quantify) portal vein hypertension.
 
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#transjugular-liver-biopsy)
 
 #### Refs
 * [1] — <https://www.uclahealth.org/medical-services/radiology/interventional-radiology/treatments-procedures/transjugular-liver-biopsy>
@@ -556,7 +556,7 @@ It involves a dedicated late arterial phase, portal venous phase and delayed pha
 «Triphasic Computed Tomography (CT) has been used extensively as a non-invasive imaging technique for the assessment of focal liver lesions, especially in cirrhotic patients where the differentiation between benign and malignant lesions continues to be important.» — [1]
 
 * _Alternate Names:_ Triple-phase; 3P; 3-Phase
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#triphasic-ct-scan)
 
 #### Refs
 
@@ -578,7 +578,7 @@ So if you have:
 «Albumin Creatinine Ratio = Albumin in mg/dL / Creatinine in g/dL» — [2]
 
 * _Alternate Names:_ Urine Albumine Creatinine Ratio
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#uacr)
 
 #### Refs
 
@@ -593,7 +593,7 @@ So if you have:
 «A ureteroscopy 〚URS〛 is a procedure in which a healthcare provider uses a tool to look inside your kidneys and ureters. Providers use ureteroscopy (yoo-ree-tuh-ROS-keh-pee) to evaluate and treat blockages and abnormalities in your urinary system.» — [1]
 
 * _Alternate Names:_ Ureteroscopy
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#urs)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/16213-ureteroscopy>
@@ -607,7 +607,7 @@ So if you have:
 «AccuVein’s near-infrared (NIR) technology enables healthcare professionals to visualize the superficial vasculature in order to identify veins for optimal peripheral venous access or avoiding veins during aesthetic procedures» — [2]
 
 * _Alternate Names:_ Arterial Mapping; Vessel Mapping
-* _Category:_ Diagnostic
+* _Category:_ [Diagnostic](/diagnostics#vein-mapping)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) «Arterial & Venous Mapping» — <https://my.clevelandclinic.org/health/diagnostics/17607-arterial--venous-mapping>

@@ -42,11 +42,11 @@ topics_includes_filepath = "./docs/_includes/topics"
 
 # Identify citation lines by the pattern:
 # * [#] … <url>
-pattern1 = r"\*\s+\[(\d+)\]([^\<]+)<([^\>]+)>"
+pattern1_citation = r"\*\s+\[(\d+)\]([^\<]+)<([^\>]+)>"
 
 # Break apart the '…' if it matches
 # … «citation-description» …
-pattern1b = r"([^«]*)«([^»]+)»(.*)"
+pattern1b_citationtext = r"([^«]*)«([^»]+)»(.*)"
 
 # Identify Topic lines by the pattern:
 # ### Topic-Name
@@ -54,18 +54,22 @@ pattern2_subsection3 = r"\#\#\# (.*)"
 
 # Break apart Topic-Name if it matches
 # [Topic-Name](link)
-pattern2b = r"\[([^\[]*)\]\(([^\)]*)\)"
+pattern2b_topiclink = r"\[([^\[]*)\]\(([^\)]*)\)"
 
 #* _Alternate Names:_
 #* _Generic:_ Tacrolimus
 
-pattern3 = r"\*\s+\_([^\_]+)\_\s*"
+pattern3_keywordbullet = r"\*\s+\_([^\_]+)\_\s*"
 
 # Sources found for documentation
 found_sources = {}
 found_topics = {}
 found_drugs = {}
 found_categories = {}
+
+category_key_map = {
+    'anatomy' : 'anatomies'
+}
 
 def make_anchor_name(name: str) -> str:
     # 1. Convert to lowercase and strip leading/trailing whitespace
@@ -160,7 +164,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
 
                 # found_topics[subsection3]={}
                 subsection3_url = ""
-                match2b = re.match(pattern2b, subsection3)
+                match2b = re.match(pattern2b_topiclink, subsection3)
                 if match2b:
                     subsection3, subsection3_url = match2b.groups()
 
@@ -182,7 +186,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                 continue
 
             # Check for additional information
-            match3 = re.match(pattern3, line)
+            match3 = re.match(pattern3_keywordbullet, line)
             if match3:
                 keyword = make_anchor_name(match3.group(1))
                 text_after : str = line[match3.end():]
@@ -190,10 +194,6 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                     topic_entry = found_topics[subsection3]
                     topic_entry[keyword]=text_after.strip()
 
-                    if keyword == "topic-page":
-                       print("   * Found Subsection Info:", subsection3, keyword, text_after.strip(),  file=sys.stderr)
-                    else:
-                        subsection3_text += line
 
                     text_after_split = [item.strip() for item in text_after.split(",")]
                     if keyword == "brand":
@@ -204,9 +204,34 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                     if keyword == "category":
                         print("   * Found Category Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
                         topic = found_topics[subsection3]
-                        topic['category']=text_after_split
+                        slug = topic['slug']
+                        categories_keys = []
+                        categories_text = ""
+                        #print(f"### [{subsection3}]({subsection3_url})")
+
                         for category in text_after_split:
-                            found_categories.setdefault(category.lower(), []).extend([subsection3])
+                            match2b = re.match(pattern2b_topiclink, category)
+                            if match2b:
+                                category, category_url = match2b.groups()
+                            category_key = category.lower()
+                            categories_keys.extend([category])
+                            found_categories.setdefault(category_key, []).extend([subsection3])
+                            if categories_text:
+                                categories_text += ", "
+                            category_page = category_key_map.get(category_key, category_key+"s")
+                            categories_text += f"[{category_key.title()}](/{category_page}#{slug})"
+
+                        topic['category']=categories_keys
+                        # Rewrite line
+
+
+                        line = "* _Category:_ "+categories_text+"\n"   #\*\s+\_([^\_]+)\_\s*
+
+                    if keyword == "topic-page":
+                        print("   * Found Subsection Info:", subsection3, keyword, text_after.strip(),  file=sys.stderr)
+                        # //Skipping from line update
+                    else:
+                        subsection3_text += line
 
 
                 # print("   * Found Subsection Entry:", subsection3, topic_entry,  file=sys.stderr)
@@ -221,7 +246,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                 subsection3_text += line
 
             # Check for citation match
-            match1 = re.match(pattern1, line)
+            match1 = re.match(pattern1_citation, line)
             if match1:
                 number, text, url = match1.groups()
                 parsed_url = urlsplit(url)
@@ -249,7 +274,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                 #     source_tag = "".join(hostname_parts[-3:])
 
                 # Check for a description within the line (anywhere in line, although it should be in the text section)
-                match1b = re.match(pattern1b, line)
+                match1b = re.match(pattern1b_citationtext, line)
                 if match1b:
                     prefix, description, suffix = match1b.groups()
                     if description:
