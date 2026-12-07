@@ -50,7 +50,9 @@ table tr:nth-child(1) /*Z*/
 </style>
 
 
-The following entries contain information on topics that have been brought up during discussions related to organ disease and treatments.  There are also pages specifically for [Anatomies](/anatomies), [Conditions](/conditions), [Diagnostics](/diagnostics), [Drugs](/drugs), [Finances](/finances), [Transplants](/transplants), [Treatments](/treatments), and [Other](/others) topics from the full list below.
+The following entries contain information on topics related to organ disease and treatments.  
+
+There are also subcollections specifically for [Anatomies](/anatomies), [Conditions](/conditions), [Diagnostics](/diagnostics), [Drugs](/drugs), [Finances](/finances), [Transplants](/transplants), [Treatments](/treatments), and [Other](/others) topics.
 
 * *Index:*  &nbsp;&nbsp; [A-C](#a) &nbsp;•&nbsp; [D-F](#d) &nbsp;•&nbsp; [G-H](#g) &nbsp;•&nbsp; [I-L](#i) &nbsp;•&nbsp; [M-O](#m) &nbsp;•&nbsp; [P-S](#p) &nbsp;•&nbsp; [T-U](#t) &nbsp;•&nbsp; [V-Z](#v)
 

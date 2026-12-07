@@ -50,9 +50,9 @@ table tr:nth-child(1) /*Z*/
 </style>
 
 
-The following entries are topics related to pre-transplant and post-transplant organ diseases that are not classified as [Anatomies](/anatomies), [Conditions](/conditions), [Diagnostics](/diagnostics), [Drugs](/drugs), [Finances](/finances), [Transplants](/transplants), or  [Treatments](/treatments).
+The following entries are topics related to pre-transplant and post-transplant organ diseases that are not classified in any other category.
 
-There is a broader collection at [Topics](/topics).
+There are also subcollections specifically for [Anatomies](/anatomies), [Conditions](/conditions), [Diagnostics](/diagnostics), [Drugs](/drugs), [Finances](/finances), [Transplants](/transplants), [Treatments](/treatments), and [Other](/others) topics from the [Full List](/topics).
 
 * *Index:*  &nbsp;&nbsp; [A-C](#a) &nbsp;•&nbsp; [D-F](#d) &nbsp;•&nbsp; [G-H](#g) &nbsp;•&nbsp; [I-L](#i) &nbsp;•&nbsp; [M-O](#m) &nbsp;•&nbsp; [P-S](#p) &nbsp;•&nbsp; [T-U](#t) &nbsp;•&nbsp; [V-Z](#v)
 
