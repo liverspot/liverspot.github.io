@@ -1702,7 +1702,7 @@ Some of these tests measure how well the liver is performing its regular functio
 ### [Liver In A Box](#liver-in-a-box)
 The transportation of a donated liver by placing it into a 'box' (machine) that provide 'normothermic' (standard temperature) perfusion.
 
-* _Category:_ [Treatment](/treatments#liver-in-a-box), [∀](/topics#liver-in-a-box)
+* _Category:_ [Transplant](/transplants#liver-in-a-box), [∀](/topics#liver-in-a-box)
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/medical-professionals/transplant-medicine/news/liver-in-a-box-offers-potential-for-providing-liver-transplant-to-more-patients/mac-20533186>

@@ -7,7 +7,7 @@ table tr:nth-child(7), /*h*/
 table tr:nth-child(9), /*i*/
 table tr:nth-child(13), /*j*/
 table tr:nth-child(14), /*l*/
-table tr:nth-child(18), /*m*/
-table tr:nth-child(20), /*p*/
-table tr:nth-child(23), /*s*/
-table tr:nth-child(24), /*t*/
+table tr:nth-child(17), /*m*/
+table tr:nth-child(19), /*p*/
+table tr:nth-child(22), /*s*/
+table tr:nth-child(23), /*t*/
