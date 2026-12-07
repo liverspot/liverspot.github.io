@@ -2,7 +2,7 @@
 ### [Albumin](#albumin)
 «Albumin is responsible for transporting vitamins, enzymes and hormones throughout your body. Albumin makes up 50% of the proteins found in your plasma. When your albumin levels are low, hormones and other important compounds aren’t able to get to where they need to go in your body to fulfill their duties.» — [2]
 
-* _Category:_ [Anatomy](/anatomies#albumin)
+* _Category:_ [Anatomy](/anatomies#albumin), [∀](/topics#albumin)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22529-hypoalbuminemia>
@@ -14,7 +14,7 @@
 
 «A blood ammonia level of 200 micromol /L is associated with coma and convulsions.» — [1]
 
-* _Category:_ [Anatomy](/anatomies#ammonia-level)
+* _Category:_ [Anatomy](/anatomies#ammonia-level), [∀](/topics#ammonia-level)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/articles/22686-ammonia-levels>
@@ -24,7 +24,7 @@
 ### [Bilirubin](#bilirubin)
 «Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
 
-* _Category:_ [Anatomy](/anatomies#bilirubin)
+* _Category:_ [Anatomy](/anatomies#bilirubin), [∀](/topics#bilirubin)
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/bilirubin-blood-test/>
@@ -35,7 +35,7 @@
 ### [Creatinine](#creatinine)
 «Creatinine is the waste byproduct of the muscles processing energy from creatine. Properly functioning kidneys remove creatinine from the blood supply.» — [2]
 
-* _Category:_ [Anatomy](/anatomies#creatinine)
+* _Category:_ [Anatomy](/anatomies#creatinine), [∀](/topics#creatinine)
 
 #### Refs
 * [1] [Mount Sinai](/source/mountsinaiorg/) — <https://www.mountsinai.org/health-library/tests/creatinine-blood-test>
@@ -47,7 +47,7 @@
 
 « gallbladder attached to the donor liver will be detached to ensure that it does not cause problems with your new liver, and your gallbladder will also be removed. » — [1]
 
-* _Category:_ [Anatomy](/anatomies#gallbladder)
+* _Category:_ [Anatomy](/anatomies#gallbladder), [∀](/topics#gallbladder)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «A “reappearance” of gallbladder in a liver transplant recipient» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6230845/>
@@ -61,7 +61,7 @@
 
 
 * _Alternate Names:_ Glomerular Filtration Rate
-* _Category:_ [Anatomy](/anatomies#gfr-and-aging)
+* _Category:_ [Anatomy](/anatomies#gfr-and-aging), [∀](/topics#gfr-and-aging)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Ageing and the Glomerular Filtration Rate» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC2744545/>
@@ -75,7 +75,7 @@
 
 
 * _Alternate Names:_ Human Leukocyte Antigen
-* _Category:_ [Anatomy](/anatomies#hla)
+* _Category:_ [Anatomy](/anatomies#hla), [∀](/topics#hla)
 
 #### Refs
 * [1] [ScienceDirect](/source/sciencedirectcom/) — <https://www.sciencedirect.com/topics/medicine-and-dentistry/hla-antigen>
@@ -87,7 +87,7 @@
 ### [HPMV](#hpmv)
 
 * _Alternate Names:_ Human Metapneumovirus
-* _Category:_ [Anatomy](/anatomies#hpmv)
+* _Category:_ [Anatomy](/anatomies#hpmv), [∀](/topics#hpmv)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22443-human-metapneumovirus-hmpv>
@@ -98,7 +98,7 @@
 
 Scar tissue reaches approximately 50% of original skin strength at 6 weeks and up to 80% at 3 months, but it never regains the full elasticity or strength of uninjured skin. — [1]
 
-* _Category:_ [Anatomy](/anatomies#scar-tissue)
+* _Category:_ [Anatomy](/anatomies#scar-tissue), [∀](/topics#scar-tissue)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Biomechanics of Scar Tissue and Uninjured Skin» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3840475/>
@@ -111,7 +111,7 @@ Scar tissue reaches approximately 50% of original skin strength at 6 weeks and u
 
 Blood types 'O' and 'B' are the rarer organs when Rh factor is removed (e.g. see [3] for Kidney wait time statistic).
 
-* _Category:_ [Anatomy](/anatomies#transplant-blood-type-compatibility), [Transplant](/transplants#transplant-blood-type-compatibility)
+* _Category:_ [Anatomy](/anatomies#transplant-blood-type-compatibility), [Transplant](/transplants#transplant-blood-type-compatibility), [∀](/topics#transplant-blood-type-compatibility)
 
 #### Refs
 * [1] <https://www.medscape.com/viewarticle/414309?form=fpf>

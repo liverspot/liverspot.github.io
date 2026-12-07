@@ -218,6 +218,8 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                             if match2b:
                                 category, category_url = match2b.groups()
                             category_key = category.lower()
+                            if category_key == '∀':
+                                continue
                             categories_keys.extend([category])
                             found_categories.setdefault(category_key, []).extend([subsection3])
                             if categories_text:
@@ -229,7 +231,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                         # Rewrite line
 
 
-                        line = "* _Category:_ "+categories_text+"\n"   #\*\s+\_([^\_]+)\_\s*
+                        line = "* _Category:_ "+categories_text+f", [∀](/topics#{slug})\n"   #\*\s+\_([^\_]+)\_\s*
 
                     if keyword == "topic-page":
                         print("   * Found Subsection Info:", subsection3, keyword, text_after.strip(),  file=sys.stderr)
