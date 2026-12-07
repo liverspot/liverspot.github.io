@@ -9,7 +9,7 @@ Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (
 
 * _Alternate Names:_ Hepatic Encephalopathy; Portosystemic Encephalopathy
 * _Mentioned By:_ [Asterixis](#asterixis)
-* _Category:_ Condition
+* _Category:_ [Condition](/conditions#he), [∀](/topics#he)
 
 
 #### Refs

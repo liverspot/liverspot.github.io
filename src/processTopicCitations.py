@@ -236,6 +236,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                     if keyword == "topic-page":
                         print("   * Found Subsection Info:", subsection3, keyword, text_after.strip(),  file=sys.stderr)
                         # //Skipping from line update
+                        subsection3_text += line
                     else:
                         subsection3_text += line
 
@@ -398,6 +399,12 @@ for key in sorted(found_categories):
                         print(f"### [{subsection3_key}](#{subsection3_slug})",  file=outfile_content_file)
                         # print(f"<h3>{subsection3_key}</h3>", file=outfile_drug_content_file)
                         print(subsection3_text,  file=outfile_content_file)
+
+                        if 'topic-page' in topic_entry:
+                            # print(f"{key}: {subsection3_slug} • {subsection3_entry}",  file=sys.stderr)
+                            outfile_entry = f"{topics_includes_filepath}/{subsection3_slug}__entry.txt"
+                            with open(outfile_entry, "w", encoding="utf-8") as outfile_entry_file:
+                                print(subsection3_text,  file=outfile_entry_file)
 
 
 

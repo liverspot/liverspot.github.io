@@ -255,6 +255,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 ### [Asterixis](#asterixis)
 «Asterixis is an inability to maintain sustained posture, commonly causing hands to flap when the wrist is extended. It is a symptom of hepatic encephalopathy and is why a doctor may ask a patient to hold out their hands.» — [3]
 
+* _Topic Page:_ <a href="/topic/asterixis/">/topic/asterixis/</a>
 * _Related To:_ [HE](#he)
 * _Category:_ [Condition](/conditions#asterixis), [∀](/topics#asterixis)
 
@@ -519,6 +520,7 @@ Cholangiocarcinoma, also known as bile duct cancer, occurs mostly in people olde
 
 «Liver cirrhosis (LC) is defined as an advanced stage of liver fibrosis with distortion of the hepatic vasculature and architecture. Histologically, regenerative nodules with fibrous tissues form in response to chronic injury and lead to LC[4,5]. Consequently, disruption of the liver architecture due to liver fibrosis and/or cirrhosis causes hemodynamic instability and portal hypertension. The development of portal hypertension is a hallmark of LC.» — [6]
 
+* _Topic Page:_ <a href="/topic/cirrhosis/">/topic/cirrhosis/</a>
 * _Category:_ [Condition](/conditions#cirrhosis), [∀](/topics#cirrhosis)
 
 #### Refs
@@ -619,6 +621,7 @@ California Pacific Medical Center (CPMC)
 ### [Creatinine](#creatinine)
 «Creatinine is the waste byproduct of the muscles processing energy from creatine. Properly functioning kidneys remove creatinine from the blood supply.» — [2]
 
+* _Topic Page:_ <a href="/topic/creatinine/">/topic/creatinine/</a>
 * _Category:_ [Anatomy](/anatomies#creatinine), [∀](/topics#creatinine)
 
 #### Refs
@@ -715,6 +718,7 @@ Liver damage and severe scarring can progress to the point where the liver can n
 ### [Dialysis](#dialysis)
 «Dialysis functions as a very effective but partial replacement for the processes of the kidneys. The main capability is the removal of waste products (e.g. see Creatinine above) from the blood supply. A secondary capability is the removal of water from the blood supply, and through that, from areas water is over-accumulating.» — [3]
 
+* _Topic Page:_ <a href="/topic/dialysis/">/topic/dialysis/</a>
 * _Category:_ [Treatment](/treatments#dialysis), [∀](/topics#dialysis)
 
 #### Refs
@@ -1044,6 +1048,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 ### [Fibroscan](#fibroscan)
 «FibroScan is a special ultrasound technology that measures liver stiffness (hardness) and fatty changes in your liver. These measurements help your healthcare provider learn more about your liver disease» — [1]
 
+* _Topic Page:_ <a href="/topic/fibroscan/">/topic/fibroscan/</a>
 * _Category:_ [Diagnostic](/diagnostics#fibroscan), [∀](/topics#fibroscan)
 
 #### Refs
@@ -1248,6 +1253,7 @@ Professional Education
 
 «Local ablation for hepatocellular carcinoma (HCC), a non-surgical option that directly targets and destroys tumor cells, has advanced significantly since the 1990s. Therapies with different energy sources, such as radiofrequency ablation, microwave ablation, and cryoablation, employ different mechanisms to induce tumor necrosis. The precision, safety, and effectiveness of these therapies have increased with advances in guiding technologies and device improvements. Consequently, local ablation has become the firstline treatment for early-stage HCC. » — [1]
 
+* _Topic Page:_ <a href="/topic/hcc-ablation/">/topic/hcc-ablation/</a>
 * _Category:_ [Treatment](/treatments#hcc-ablation), [∀](/topics#hcc-ablation)
 
 
@@ -1282,6 +1288,7 @@ Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (
 «Can your brain recover from hepatic encephalopathy? With timely treatment, recovery is possible, but how much your brain recovers can vary. … » — [2]
 
 * _Alternate Names:_ Hepatic Encephalopathy; Portosystemic Encephalopathy
+* _Topic Page:_ <a href="/topic/he/">/topic/he/</a>
 * _Mentioned By:_ [Asterixis](#asterixis)
 * _Category:_ [Condition](/conditions#he), [∀](/topics#he)
 
@@ -1550,6 +1557,7 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 
 ### [Immunosuppression](#immunosuppression)
 
+* _Topic Page:_ <a href="/topic/immunosuppression/">/topic/immunosuppression/</a>
 * _Category:_ [Treatment](/treatments#immunosuppression), [∀](/topics#immunosuppression)
 
 #### Refs
@@ -1990,6 +1998,7 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 
 #### Additional Information
 * _Alternate Names:_ Model for end-stage liver disease
+* _Topic Page:_ <a href="/topic/meld/">/topic/meld/</a>
 * _Category:_ [Diagnostic](/diagnostics#meld), [∀](/topics#meld)
 
 #### Refs
@@ -2345,6 +2354,7 @@ Even though the PEth test is at the nanogram level, they do realize that there i
 #### Additional Information
 
 * _Alternate Names:_ Phosphatidylethanol
+* _Topic Page:_ <a href="/topic/peth/">/topic/peth/</a>
 * _Category:_ [Diagnostic](/diagnostics#peth), [∀](/topics#peth)
 
 #### Refs
@@ -2849,6 +2859,7 @@ Transjugular intrahepatic portosystemic shunt (TIPS) is a procedure to create a 
 «TIPS procedures typically take one to two hours. Your team will move you to a recovery room after the procedure. They’ll check on you as you wake up from anesthesia» — [1]
 
 * _Alternate Names:_ Transjugular intrahepatic portosystemic shunt
+* _Topic Page:_ <a href="/topic/tips/">/topic/tips/</a>
 * _Category:_ [Treatment](/treatments#tips), [∀](/topics#tips)
 
 #### Refs
@@ -2963,6 +2974,7 @@ The benefits of a transplant as a treatment for liver dysfunction depend on the 
 
 «Typically, people with MELD scores of 15 or higher are more likely to live longer 〚about a year longer if MELD < 20〛 if they receive new livers. This is known as life expectancy» — [3]
 
+* _Topic Page:_ <a href="/topic/transplant-survival-benefit/">/topic/transplant-survival-benefit/</a>
 * _Category:_ [Treatment](/treatments#transplant-survival-benefit), [Transplant](/transplants#transplant-survival-benefit), [∀](/topics#transplant-survival-benefit)
 
 #### Refs

@@ -37,6 +37,7 @@ The techniques employed are typically adapted depending on specific portosystemi
 ### [Dialysis](#dialysis)
 «Dialysis functions as a very effective but partial replacement for the processes of the kidneys. The main capability is the removal of waste products (e.g. see Creatinine above) from the blood supply. A secondary capability is the removal of water from the blood supply, and through that, from areas water is over-accumulating.» — [3]
 
+* _Topic Page:_ <a href="/topic/dialysis/">/topic/dialysis/</a>
 * _Category:_ [Treatment](/treatments#dialysis), [∀](/topics#dialysis)
 
 #### Refs
@@ -86,6 +87,7 @@ The techniques employed are typically adapted depending on specific portosystemi
 
 «Local ablation for hepatocellular carcinoma (HCC), a non-surgical option that directly targets and destroys tumor cells, has advanced significantly since the 1990s. Therapies with different energy sources, such as radiofrequency ablation, microwave ablation, and cryoablation, employ different mechanisms to induce tumor necrosis. The precision, safety, and effectiveness of these therapies have increased with advances in guiding technologies and device improvements. Consequently, local ablation has become the firstline treatment for early-stage HCC. » — [1]
 
+* _Topic Page:_ <a href="/topic/hcc-ablation/">/topic/hcc-ablation/</a>
 * _Category:_ [Treatment](/treatments#hcc-ablation), [∀](/topics#hcc-ablation)
 
 
@@ -124,6 +126,7 @@ The techniques employed are typically adapted depending on specific portosystemi
 
 ### [Immunosuppression](#immunosuppression)
 
+* _Topic Page:_ <a href="/topic/immunosuppression/">/topic/immunosuppression/</a>
 * _Category:_ [Treatment](/treatments#immunosuppression), [∀](/topics#immunosuppression)
 
 #### Refs
@@ -347,6 +350,7 @@ Transjugular intrahepatic portosystemic shunt (TIPS) is a procedure to create a 
 «TIPS procedures typically take one to two hours. Your team will move you to a recovery room after the procedure. They’ll check on you as you wake up from anesthesia» — [1]
 
 * _Alternate Names:_ Transjugular intrahepatic portosystemic shunt
+* _Topic Page:_ <a href="/topic/tips/">/topic/tips/</a>
 * _Category:_ [Treatment](/treatments#tips), [∀](/topics#tips)
 
 #### Refs
@@ -369,6 +373,7 @@ The benefits of a transplant as a treatment for liver dysfunction depend on the 
 
 «Typically, people with MELD scores of 15 or higher are more likely to live longer 〚about a year longer if MELD < 20〛 if they receive new livers. This is known as life expectancy» — [3]
 
+* _Topic Page:_ <a href="/topic/transplant-survival-benefit/">/topic/transplant-survival-benefit/</a>
 * _Category:_ [Treatment](/treatments#transplant-survival-benefit), [Transplant](/transplants#transplant-survival-benefit), [∀](/topics#transplant-survival-benefit)
 
 #### Refs

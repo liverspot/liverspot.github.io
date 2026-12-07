@@ -236,6 +236,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 ### [Fibroscan](#fibroscan)
 «FibroScan is a special ultrasound technology that measures liver stiffness (hardness) and fatty changes in your liver. These measurements help your healthcare provider learn more about your liver disease» — [1]
 
+* _Topic Page:_ <a href="/topic/fibroscan/">/topic/fibroscan/</a>
 * _Category:_ [Diagnostic](/diagnostics#fibroscan), [∀](/topics#fibroscan)
 
 #### Refs
@@ -413,6 +414,7 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 
 #### Additional Information
 * _Alternate Names:_ Model for end-stage liver disease
+* _Topic Page:_ <a href="/topic/meld/">/topic/meld/</a>
 * _Category:_ [Diagnostic](/diagnostics#meld), [∀](/topics#meld)
 
 #### Refs
@@ -512,6 +514,7 @@ Even though the PEth test is at the nanogram level, they do realize that there i
 #### Additional Information
 
 * _Alternate Names:_ Phosphatidylethanol
+* _Topic Page:_ <a href="/topic/peth/">/topic/peth/</a>
 * _Category:_ [Diagnostic](/diagnostics#peth), [∀](/topics#peth)
 
 #### Refs

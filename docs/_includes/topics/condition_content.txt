@@ -79,6 +79,7 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 ### [Asterixis](#asterixis)
 «Asterixis is an inability to maintain sustained posture, commonly causing hands to flap when the wrist is extended. It is a symptom of hepatic encephalopathy and is why a doctor may ask a patient to hold out their hands.» — [3]
 
+* _Topic Page:_ <a href="/topic/asterixis/">/topic/asterixis/</a>
 * _Related To:_ [HE](#he)
 * _Category:_ [Condition](/conditions#asterixis), [∀](/topics#asterixis)
 
@@ -144,6 +145,7 @@ Cholangiocarcinoma, also known as bile duct cancer, occurs mostly in people olde
 
 «Liver cirrhosis (LC) is defined as an advanced stage of liver fibrosis with distortion of the hepatic vasculature and architecture. Histologically, regenerative nodules with fibrous tissues form in response to chronic injury and lead to LC[4,5]. Consequently, disruption of the liver architecture due to liver fibrosis and/or cirrhosis causes hemodynamic instability and portal hypertension. The development of portal hypertension is a hallmark of LC.» — [6]
 
+* _Topic Page:_ <a href="/topic/cirrhosis/">/topic/cirrhosis/</a>
 * _Category:_ [Condition](/conditions#cirrhosis), [∀](/topics#cirrhosis)
 
 #### Refs
@@ -376,6 +378,7 @@ Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (
 «Can your brain recover from hepatic encephalopathy? With timely treatment, recovery is possible, but how much your brain recovers can vary. … » — [2]
 
 * _Alternate Names:_ Hepatic Encephalopathy; Portosystemic Encephalopathy
+* _Topic Page:_ <a href="/topic/he/">/topic/he/</a>
 * _Mentioned By:_ [Asterixis](#asterixis)
 * _Category:_ [Condition](/conditions#he), [∀](/topics#he)
 
