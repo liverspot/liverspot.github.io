@@ -1,3 +1,4 @@
 | Topic                                                                              | Alternate Name                                |
 |------------------------------------------------------------------------------------|-----------------------------------------------|
 |[Bausch PAP &darr;](#bausch-pap) <a id="b"></a>|Patient Assistance Program|
+|[CostPlus &darr;](#costplus) <a id="c"></a>||

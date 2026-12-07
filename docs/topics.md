@@ -50,7 +50,7 @@ table tr:nth-child(1) /*Z*/
 </style>
 
 
-The following entries contain information on topics that have been brought up during discussions related to organ disease and treatments.  There are also pages specifically for [Anatomies](/anatomies), [Conditions](/conditions), [Diagnostics](/diagnostics), [Drugs](/drugs), [Transplants](/transplants), [Treatments](/treatments), and [Other](/others) topics from the full list below.
+The following entries contain information on topics that have been brought up during discussions related to organ disease and treatments.  There are also pages specifically for [Anatomies](/anatomies), [Conditions](/conditions), [Diagnostics](/diagnostics), [Drugs](/drugs), [Finances](/finances), [Transplants](/transplants), [Treatments](/treatments), and [Other](/others) topics from the full list below.
 
 * *Index:*  &nbsp;&nbsp; [A-C](#a) &nbsp;•&nbsp; [D-F](#d) &nbsp;•&nbsp; [G-H](#g) &nbsp;•&nbsp; [I-L](#i) &nbsp;•&nbsp; [M-O](#m) &nbsp;•&nbsp; [P-S](#p) &nbsp;•&nbsp; [T-U](#t) &nbsp;•&nbsp; [V-Z](#v)
 
@@ -600,6 +600,9 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 
 « We started Mark Cuban Cost Plus Drug Company because every American should have access to safe, affordable medicines. If you don’t have insurance or have a high deductible plan, you know that even the most basic medications can cost a fortune. Many people are spending crazy amounts of money each month just to stay healthy. No American should have to suffer—or worse—because they can’t afford basic prescription medications» — [1]
 
+* _Category:_ [Finance](/finances#costplus), [∀](/topics#costplus)
+
+#### Refs
 * [1]&nbsp;<https://www.costplusdrugs.com/>
 
 ### [CPMC](#cpmc)

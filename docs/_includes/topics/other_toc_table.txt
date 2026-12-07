@@ -2,7 +2,6 @@
 |------------------------------------------------------------------------------------|-----------------------------------------------|
 |[Camino Hospital IOP &darr;](#camino-hospital-iop) <a id="c"></a>|Intensive OutPatient|
 |[Corewell Health &darr;](#corewell-health)||
-|[CostPlus &darr;](#costplus)||
 |[CPMC &darr;](#cpmc)|California Pacific Medical Center|
 |[CYP3A4 inhibitors &darr;](#cyp3a4-inhibitors)||
 |[Duncan Mills &darr;](#duncan-mills) <a id="d"></a>||
