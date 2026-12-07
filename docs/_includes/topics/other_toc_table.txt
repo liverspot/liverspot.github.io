@@ -19,14 +19,12 @@
 |[Liver Circle &darr;](#liver-circle)||
 |[Liver Pain &darr;](#liver-pain)||
 |[Liver Spots &darr;](#liver-spots)||
-|[Liver Transplant Patient Handbook &darr;](#liver-transplant-patient-handbook)||
 |[Medical Marijuana &darr;](#medical-marijuana) <a id="m"></a>||
 |[Nurse Treats &darr;](#nurse-treats) <a id="n"></a>||
 |[Osmolite &darr;](#osmolite) <a id="o"></a>||
 |[Pink Cloud &darr;](#pink-cloud) <a id="p"></a>||
 |[POLST &darr;](#polst)|Physician Orders for Life-Sustaining Treatment|
 |[Recteq &darr;](#recteq) <a id="r"></a>||
-|[Reddit for Transplant Support Study &darr;](#reddit-for-transplant-support-study)||
 |[St. Mary's Reno &darr;](#st-marys-reno) <a id="s"></a>||
 |[Tacrolimus vs. CellCept &darr;](#tacrolimus-vs-cellcept) <a id="t"></a>||
 |[Tacrolimus-induced Ascites &darr;](#tacrolimus-induced-ascites)||

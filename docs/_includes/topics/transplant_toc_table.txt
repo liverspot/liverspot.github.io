@@ -12,6 +12,7 @@
 |[Late Acute Rejection &darr;](#late-acute-rejection) <a id="l"></a>|LAR|
 |[Liver Donor Age &darr;](#liver-donor-age)||
 |[Liver In A Box &darr;](#liver-in-a-box)||
+|[Liver Transplant Patient Handbook &darr;](#liver-transplant-patient-handbook)||
 |[Liver Transplant Surgery &darr;](#liver-transplant-surgery)||
 |[Living Donor Liver Transplant &darr;](#living-donor-liver-transplant)||
 |[MELD Exception Score &darr;](#meld-exception-score) <a id="m"></a>||
@@ -21,6 +22,7 @@
 |[POG &darr;](#pog)|Panel-of-Gods|
 |[Post-transplant cancer &darr;](#post-transplant-cancer)||
 |[Printed Liver &darr;](#printed-liver)||
+|[Reddit for Transplant Support Study &darr;](#reddit-for-transplant-support-study) <a id="r"></a>||
 |[Safety Net &darr;](#safety-net) <a id="s"></a>||
 |[Skin Cancer Risk &darr;](#skin-cancer-risk)||
 |[SRTR &darr;](#srtr)|Scientific Registry of Transplant Recipients|

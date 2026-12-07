@@ -1725,6 +1725,9 @@ The transportation of a donated liver by placing it into a 'box' (machine) that 
 
 ### [Liver Transplant Patient Handbook](#liver-transplant-patient-handbook)
 
+* _Category:_ [Transplant](/transplants#liver-transplant-patient-handbook), [∀](/topics#liver-transplant-patient-handbook)
+
+#### Refs
 * [1] <https://www.ucsfbenioffchildrens.org/-/media/project/ucsf/ucsf-bch/pdf/liver-transplant-manual.pdf>
 * [2] «Your Liver Transplant Guide» — <https://healthonline.washington.edu/sites/default/files/record_pdfs/Your-Liver-Transplant-Guide_ENTIRE_11-2025.pdf>
 * [3] «Northwestern Medicine Organ Transplant Center • Liver Transplantation • A Patient Handbook» —  <https://sf-transplant-nation.org/wp-content/uploads/2022/07/NMH-Transplant-patient-handbook.pdf>
@@ -2281,6 +2284,9 @@ In order for a patient to be considered recompensated, all of the following crit
 
 « Solid organ transplants are life-changing experiences that impact recipients, donors, care partners, medical teams, communities, and popular media. Social media is an influential part of modern life and provides a platform for healthcare experiences. This study assessed perspectives on solid organ transplantation by exploring the transplant community’s utilization of the social media site Reddit.» — [1]
 
+* _Category:_ [Transplant](/transplants#reddit-for-transplant-support-study), [∀](/topics#reddit-for-transplant-support-study)
+
+#### Refs
 * [1] [LWW](/source/lwwcom/) — <https://journals.lww.com/transplantationdirect/fulltext/2026/03000/consulting_r_transplant__assessment_of_reddit_use.10.aspx>
 
 

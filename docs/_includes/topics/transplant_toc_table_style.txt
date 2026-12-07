@@ -4,9 +4,10 @@ table tr:nth-child(4), /*d*/
 table tr:nth-child(8), /*e*/
 table tr:nth-child(9), /*f*/
 table tr:nth-child(10), /*l*/
-table tr:nth-child(15), /*m*/
-table tr:nth-child(17), /*o*/
-table tr:nth-child(18), /*p*/
-table tr:nth-child(22), /*s*/
-table tr:nth-child(26), /*t*/
-table tr:nth-child(33), /*u*/
+table tr:nth-child(16), /*m*/
+table tr:nth-child(18), /*o*/
+table tr:nth-child(19), /*p*/
+table tr:nth-child(23), /*r*/
+table tr:nth-child(24), /*s*/
+table tr:nth-child(28), /*t*/
+table tr:nth-child(35), /*u*/
