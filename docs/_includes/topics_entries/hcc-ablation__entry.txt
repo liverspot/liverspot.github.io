@@ -1,6 +1,7 @@
 
 «Local ablation for hepatocellular carcinoma (HCC), a non-surgical option that directly targets and destroys tumor cells, has advanced significantly since the 1990s. Therapies with different energy sources, such as radiofrequency ablation, microwave ablation, and cryoablation, employ different mechanisms to induce tumor necrosis. The precision, safety, and effectiveness of these therapies have increased with advances in guiding technologies and device improvements. Consequently, local ablation has become the firstline treatment for early-stage HCC. » — [1]
 
+* _Topic Page:_ <a href="/topic/hcc-ablation/">/topic/hcc-ablation/</a>
 * _Category:_ [Treatment](/treatments#hcc-ablation), [∀](/topics#hcc-ablation)
 
 

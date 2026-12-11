@@ -1,5 +1,6 @@
 «FibroScan is a special ultrasound technology that measures liver stiffness (hardness) and fatty changes in your liver. These measurements help your healthcare provider learn more about your liver disease» — [1]
 
+* _Topic Page:_ <a href="/topic/fibroscan/">/topic/fibroscan/</a>
 * _Category:_ [Diagnostic](/diagnostics#fibroscan), [∀](/topics#fibroscan)
 
 #### Refs

@@ -36,8 +36,8 @@ topics_file_filepath = "./docs/topics.md"
 citation_filepath = "./docs/_data/citations.yml"
 sources_filepath = "./docs/_sources"
 topics_filepath = "./docs/_topics"
-topics_file_includes_filepath = "./docs/_includes/topics"
-topics_includes_filepath = "./docs/_includes/topics"
+topics_lists_includes_filepath = "./docs/_includes/topics"
+topics_entries_includes_filepath = "./docs/_includes/topics_entries"
 
 
 # Identify citation lines by the pattern:
@@ -194,6 +194,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
             if match3:
                 keyword = make_anchor_name(match3.group(1))
                 text_after : str = line[match3.end():]
+                print("   * Found KeywordBullet Info:", subsection3, keyword, text_after,  file=sys.stderr)
                 if subsection3:
                     topic_entry = found_topics[subsection3]
                     topic_entry[keyword]=text_after.strip()
@@ -234,7 +235,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                         line = "* _Category:_ "+categories_text+f", [∀](/topics#{slug})\n"   #\*\s+\_([^\_]+)\_\s*
 
                     if keyword == "topic-page":
-                        print("   * Found Subsection Info:", subsection3, keyword, text_after.strip(),  file=sys.stderr)
+                        print("   * Found Topic-Page Info:", subsection3, keyword, text_after.strip(),  file=sys.stderr)
                         # //Skipping from line update
                         subsection3_text += line
                     else:
@@ -337,9 +338,6 @@ relevant_keys = ['generic','brand','alternate-names']
 current_prefix = ''
 current_count = ''
 
-outfile_table = f"{topics_file_includes_filepath}/toc_table.txt"
-outfile_table_style = f"{topics_file_includes_filepath}/toc_table_style.txt"
-outfile_header_style = f"{topics_file_includes_filepath}/toc_header_style.txt"
 
 table_header = """| Topic                                                                              | Alternate Name                                |
 |------------------------------------------------------------------------------------|-----------------------------------------------|"""
@@ -350,10 +348,10 @@ content_spacer = """"""
 
 # found_categories.setdefault(keyword, []).extend([subsection3])
 for key in sorted(found_categories):
-    outfile_table_name = f"{topics_file_includes_filepath}/{key}_toc_table.txt"
-    outfile_table_style_name = f"{topics_file_includes_filepath}/{key}_toc_table_style.txt"
-    outfile_header_style_name = f"{topics_file_includes_filepath}/{key}_toc_header_style.txt"
-    outfile_content_name = f"{topics_file_includes_filepath}/{key}_content.txt"
+    outfile_table_name = f"{topics_lists_includes_filepath}/{key}_toc_table.txt"
+    outfile_table_style_name = f"{topics_lists_includes_filepath}/{key}_toc_table_style.txt"
+    outfile_header_style_name = f"{topics_lists_includes_filepath}/{key}_toc_header_style.txt"
+    outfile_content_name = f"{topics_lists_includes_filepath}/{key}_content.txt"
     print(f"Category: {outfile_content_name}",  file=sys.stderr)
 
     current_prefix = ''
@@ -367,10 +365,8 @@ for key in sorted(found_categories):
 
                     for subsection in found_categories[key]:
                         value = found_topics[subsection]
-        # print(f"Category Entry: {key}: {subsection} {value}",  file=sys.stderr)
 
-
-                        print(f"Entry: {subsection}: {value} ",  file=sys.stderr)
+                        print(f"Entry: {key}#{key_count} • {subsection}: {value} ",  file=sys.stderr)
                         key_count += 1
 
 
@@ -400,57 +396,9 @@ for key in sorted(found_categories):
                         # print(f"<h3>{subsection3_key}</h3>", file=outfile_drug_content_file)
                         print(subsection3_text,  file=outfile_content_file)
 
-                        if 'topic-page' in topic_entry:
-                            # print(f"{key}: {subsection3_slug} • {subsection3_entry}",  file=sys.stderr)
-                            outfile_entry = f"{topics_includes_filepath}/{subsection3_slug}__entry.txt"
+                        if 'topic-page' in value:
+                            print(f"TopicPage: {key}#{key_count} • {subsection}:  {subsection3_slug} ",  file=sys.stderr)
+                            outfile_entry = f"{topics_entries_includes_filepath}/{subsection3_slug}__entry.txt"
                             with open(outfile_entry, "w", encoding="utf-8") as outfile_entry_file:
                                 print(subsection3_text,  file=outfile_entry_file)
 
-
-
-                # table tr:nth-child(1), /*A*/
-# table tr:nth-child(21), /*B*/
-# table tr:nth-child(30), /*C*/
-# table tr:nth-child(42), /*D*/
-# table tr:nth-child(54), /*E*/
-# table tr:nth-child(68), /*F*/
-# table tr:nth-child(76), /*G*/
-# table tr:nth-child(83), /*H*/
-# table tr:nth-child(101), /*I*/
-# table tr:nth-child(109), /*J*/
-# table tr:nth-child(112), /*K*/
-# table tr:nth-child(116), /*L*/
-# table tr:nth-child(131), /*M*/
-# table tr:nth-child(140), /*N*/
-# table tr:nth-child(146), /*O*/
-# table tr:nth-child(149), /*P*/
-# table tr:nth-child(165), /*R*/
-# table tr:nth-child(170), /*S*/
-# table tr:nth-child(180), /*T*/
-# table tr:nth-child(202), /*U*/
-# table tr:nth-child(208), /*V*/
-# table tr:nth-child(213), /*X*/
-
-
-#acr,
-#bactrim,
-#camino-hospital-iop,
-#deceased-organ-donation,
-#edema,
-#fib-4,
-#gabapentin,
-#hcc-ablation,
-#icu,
-#j-tube,
-#ketorolac,
-#lactulose,
-#medical-marijuana,
-#naltrexone,
-#optn,
-#paracentesis,
-#recompensated,
-#safety-net,
-#tace,
-#uacr,
-#valcyte,
-#xiaflex,
