@@ -1539,6 +1539,7 @@ An Intensive Outpatient Program (IOP) is a hospital program that meets several t
 * Zyrtec, Cetirizine Hydrochloride (different names-same drug).
 » — [3]
 
+#### Additional Information
 * _Category:_ [Condition](/conditions#itching), [∀](/topics#itching)
 
 #### Refs
