@@ -86,6 +86,7 @@ Acute cellular rejection
 
 * [1] [NIH](/source/nihgov/) «Acute and Chronic Rejection After Liver Transplantation: What A Clinician Needs to Know» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC5715482/>
 
+
 ### [Acuity Circles](#acuity-circles)
 
 «〚Acuity Circles〛 prioritize candidates of similar groupings of medical urgency within 150, 250 and 500 nautical miles from the donor hospital» — [1]
@@ -100,6 +101,7 @@ An acuity circle provides a distance-based (radius-of-circle) prioritization fro
 * [1] [UNOS](/source/unosorg/) — <https://unos.org/news/pre-imp-notice-liver-intestinal-dist-acuity-circles-feb-4-2020/>
 * [2] [NIH](/source/nihgov/) «The Effect of Acuity Circles on Deceased Donor Transplant 〚…〛» — <https://pubmed.ncbi.nlm.nih.gov/34482614/>
 * [3] [NIH](/source/nihgov/) «Impact of Acuity Circles on Outcomes for Pediatric Liver Transplant Candidates» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC7319877/>
+
 
 ### [Acyclovir](#acyclovir)
 
@@ -118,6 +120,7 @@ An acuity circle provides a distance-based (radius-of-circle) prioritization fro
 * [2] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a681045.html>
 * [3] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/acyclovir-oral-route-intravenous-route/description/drg-20068393>
 
+
 ### [AFP](#afp)
 
 «An AFP tumor marker test is a blood test that measures the level of AFP (alpha-fetoprotein) in a sample of your blood. It's usually used to help diagnose certain types of cancer and to check how well treatment is working.» —  [1]
@@ -128,6 +131,7 @@ An acuity circle provides a distance-based (radius-of-circle) prioritization fro
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/>
 * [2] [URochester](/source/rochesteredu/) — <https://www.urmc.rochester.edu/encyclopedia/content.aspx?contenttypeid=167&contentid=alpha_fetoprotein_tumor_marker>
+
 
 ### [AIH](#aih)
 
@@ -142,6 +146,7 @@ An acuity circle provides a distance-based (radius-of-circle) prioritization fro
 
 Interestingly, the treatment for AIH is similar to the treatment for a post-transplant hepatic replacement procedure: in both cases the body needs to be prevented from attacking the liver but still function effectively against pathogens.
 
+
 ### [Albumin](#albumin)
 «Albumin is responsible for transporting vitamins, enzymes and hormones throughout your body. Albumin makes up 50% of the proteins found in your plasma. When your albumin levels are low, hormones and other important compounds aren’t able to get to where they need to go in your body to fulfill their duties.» — [2]
 
@@ -150,6 +155,7 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22529-hypoalbuminemia>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/albumin>
+
 
 ### [Alcohol-Induced Hepatitis](#alcohol-induced-hepatitis)
 
@@ -167,6 +173,7 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 * [3] [NHS](/source/nhsuk/) — <https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/>
 * [4] «Use of MELD scores in alcoholic hepatitis» — <https://www.thelancet.com/journals/langas/article/PIIS2468-1253(20)30194-1/abstract>
 
+
 ### [ALP](#alp)
 
 «Alkaline phosphatase (ALP) is an enzyme that’s found throughout your body. ALP blood tests measure the level of ALP in your blood that comes from your liver and bones, and it’s one of the tests included in a comprehensive metabolic panel. High levels of ALP in your blood may indicate liver disease or certain bone disorders» — [1]
@@ -181,6 +188,7 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/22029-alkaline-phosphatase-alp>
 * [2] <https://labtestsonline.org.uk/tests/alkaline-phosphatase-alp-test>
 
+
 ### [Alpha-1-antitrypsin deficiency](#alpha-1-antitrypsin-deficiency)
 
 «Alpha-1-antitrypsin deficiency (AATD) is a condition that's passed through families, called inherited. It can cause damage to the lungs, liver, skin and blood vessels. Not everyone who has AATD develops symptoms or health concerns. People in the same family may have different symptoms.» — [1]
@@ -193,6 +201,7 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21175-alpha-1-antitrypsin-deficiency>
 * [3] <https://alpha1.org/what-is-alpha1/>
 
+
 ### [ALT](#alt)
 
 «An alanine aminotransferase test, also called an ALT test, is a blood test to check the health of your liver. ALT is a substance found mostly in the liver. If your liver is OK, the ALT level usually stays low. But when liver cells are irritated or damaged, ALT can leak into the bloodstream. So the ALT level can go up.» — [1]
@@ -203,6 +212,7 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/alanine-aminotransferase-alt-test/about/pac-20582729>
 
+
 ### [Ammonia Level](#ammonia-level)
 
 «A blood ammonia level of 200 micromol /L is associated with coma and convulsions.» — [1]
@@ -211,6 +221,7 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/articles/22686-ammonia-levels>
+
 
 ### [Angiogram](#angiogram)
 
@@ -221,12 +232,14 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/4977-angiography>
 
+
 ### [Angioplasty](#angioplasty)
 
 * _Category:_ [Treatment](/treatments#angioplasty), [∀](/topics#angioplasty)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/22060-angioplasty>
+
 
 ### [Animals after transplant](#animals-after-transplant)
 
@@ -251,6 +264,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 * [4] [Reddit](/source/redditcom/) «Adios, Mr Tortoise» — <https://www.reddit.com/r/transplant/comments/1vh75fh/>
 * [5] [Reddit](/source/redditcom/) «Question about having pets» — <https://www.reddit.com/r/transplant/comments/1nakbt7/>
 
+
 ### [Aranesp](#aranesp)
 
 «Darbepoetin alfa 〚Aranesp〛 injection causes the bone marrow to produce red blood cells. If the body does not produce enough red blood cells, severe anemia can occur. This often occurs in people with chronic kidney failure whose kidneys are not working properly. Darbepoetin may be used for patients on kidney dialysis or for those not on dialysis. Anemia can also occur in people who are receiving chemotherapy to treat cancer. Darbepoetin alfa is used to treat severe anemia in these patients.» — [1]
@@ -265,6 +279,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/darbepoetin-alfa-injection-route/description/drg-20068072>
 
+
 ### [Ascites](#ascites)
 «Ascites is the accumulation of water in the abdomen, commonly due to leakage from the liver’s portal vein. Ascites adds significant body weight as the water accumulates, making movement more difficult. It also pushes on internal organs, and this compression can affect ability to breath, eat, and other body activities.» — [3]
 
@@ -274,6 +289,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 * [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Ascites>
 * [2] [British Liver Trust](/source/britishlivertrustorguk/) — <https://britishlivertrust.org.uk/what-is-ascites/>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/ascites>
+
 
 ### [AST](#ast)
 
@@ -289,6 +305,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 
 <span class='topic-arrow' >[&rarr;](/topic/asterixis/)</span>
 
+
 ### [Asterixis](#asterixis)
 «Asterixis is an inability to maintain sustained posture, commonly causing hands to flap when the wrist is extended. It is a symptom of hepatic encephalopathy and is why a doctor may ask a patient to hold out their hands.» — [3]
 
@@ -300,6 +317,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 * [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Asterixis>
 * [2]&nbsp;<https://www.osmosis.org/answers/asterixis>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/asterixis>
+
 
 ### [Atovaquone](#atovaquone)
 
@@ -317,6 +335,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/atovaquone-oral-route/description/drg-20062055>
 
+
 ### [Atrophy](#atrophy)
 
 «Muscle loss during hospitalization is a major clinical concern, as it has been associated with reduced physical function, quality of life, and increased mortality. This review outlines the key causes of muscle wasting and highlights practical strategies to support muscle mass preservation during hospitalization.» — [1]
@@ -331,6 +350,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 * [1] [LWW](/source/lwwcom/) «
   Muscle preservation during hospitalization〚…〛» — <https://journals.lww.com/co-clinicalnutrition/fulltext/2025/11000/muscle_preservation_during_hospitalization__energy.3.aspx>
 * [2] [NIH](/source/nihgov/) «Hospitalization and Change in Body Composition and Strength 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3059115/>
+
 
 ### [Avatrombopag](#avatrombopag)
 
@@ -353,6 +373,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 
 * [1] <https://doptelet.com/support-and-resources/itp-patient-resources/>
 
+
 ### [Bactrim](#bactrim)
 
 «Bactrim and Bactrim DS are antibiotics used to treat ear infections, urinary tract infections, bronchitis, traveler's diarrhea, shigellosis, and Pneumocystis jiroveci pneumonia. Bactrim and Bactrim DS contain a combination of two antibiotics, sulfamethoxazole and trimethoprim, that treat different types of infection caused by bacteria. Bactrim DS (double strength) tablets are twice as strong as Bactrim tablets.» — [1]
@@ -373,6 +394,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 * [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/bactrim.html>
 * [2] <https://www.iapac.org/fact-sheet/trimethoprim-sulfamethoxazole-tmp-smx-bactrim-septra/>
 
+
 ### [Bausch PAP](#bausch-pap)
 
 Bausch Health PAP Summary (2026)
@@ -385,6 +407,7 @@ What it is: A program that provides Xifaxan at no cost for up to one year for el
 #### Refs
 
 * [1]&nbsp;<https://www.bauschhealthpap.com/globalassets/pi/xifaxan550-pi.pdf>
+
 
 ### [Behavior after Transplant](#behavior-after-transplant)
 
@@ -404,6 +427,7 @@ After that first year you need to determine a balance that works for you, withou
 * [5] [Liver Transplant Patient Handbook](#liver-transplant-patient-handbook)
 * [6] [AST](/source/myastorg/) «Transplant 'Safety' Resources» — <https://www.myast.org/resources?keywords=safety>
 
+
 ### [Bilirubin](#bilirubin)
 «Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
 
@@ -412,6 +436,7 @@ After that first year you need to determine a balance that works for you, withou
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/bilirubin-blood-test/>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/bilirubin>
+
 
 ### [BK Virus](#bk-virus)
 «The BK virus is a virus that most people get in childhood. Symptoms can feel like a common cold. Once you get a BK virus infection, the virus stays in your system for good but in an inactive state.
@@ -427,6 +452,7 @@ The 'BK' are initials for a patient and do not stand for any drug or condition.
 * [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/BK_virus>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/bk-virus>
 
+
 ### [BMP](#bmp)
 
 « A basic metabolic panel (BMP) is a blood test that measures eight different substances in your blood. The panel provides helpful information about your body’s chemical balance and metabolism (how your body transforms the food you eat into energy). » — [1]
@@ -437,6 +463,7 @@ The 'BK' are initials for a patient and do not stand for any drug or condition.
 #### Refs
 
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/22020-basic-metabolic-panel-bmp>
+
 
 ### [BRTO](#brto)
 
@@ -462,6 +489,7 @@ The techniques employed are typically adapted depending on specific portosystemi
 * [5] [NIH](/source/nihgov/) «Balloon-occluded Retrograde Transvenous Obliteration (BRTO): Preprocedural Evaluation and Imaging» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3312157/>
 * [6] «Retrograde Balloon Occlusion Variceal Ablation» — <https://radiologykey.com/retrograde-balloon-occlusion-variceal-ablation/
 
+
 ### [Bubble contrast echocardiogram](#bubble-contrast-echocardiogram)
 
 «What is a bubble contrast echocardiogram?
@@ -486,6 +514,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 * [2] <https://www.harvardhealth.org/heart-health/what-is-a-bubble-study>
 * [3] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/bubble-study>
 
+
 ### [BUN Test](#bun-test)
 
 * _Alternate Names:_ Blood-urea-nitrogen
@@ -494,6 +523,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 #### Refs
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/blood-urea-nitrogen/about/pac-20384821>
+
 
 ### [Camino Hospital IOP](#camino-hospital-iop)
 
@@ -507,6 +537,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 #### Refs
 
 * [1]&nbsp;<https://www.elcaminohealth.org/services/mental-health/specialty-programs/addiction-services>
+
 
 ### [Cholangiocarcinoma](#cholangiocarcinoma)
 
@@ -524,6 +555,7 @@ Cholangiocarcinoma, also known as bile duct cancer, occurs mostly in people olde
 
 <span class='topic-arrow' >[&rarr;](/topic/cirrhosis/)</span>
 
+
 ### [Cirrhosis](#cirrhosis)
 «Cirrhosis is a condition in which your liver is scarred and permanently damaged. Scar tissue replaces healthy liver tissue and prevents your liver from working normally. As cirrhosis gets worse, your liver begins to fail.» — [5]
 
@@ -540,6 +572,7 @@ Cholangiocarcinoma, also known as bile duct cancer, occurs mostly in people olde
 * [5] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/cirrhosis>
 * [6] [NIH](/source/nihgov/) «Staging of liver fibrosis or cirrhosis 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4381184/>
 * [7] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/15572-cirrhosis-of-the-liver>
+
 
 ### [CMV](#cmv)
 
@@ -577,6 +610,7 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 * [5] [NIH](/source/nihgov/) «Cytomegalovirus (CMV) Infection and Latency» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8001800/>
 * [6] [CDC](/source/cdcgov/) — <https://www.cdc.gov/cytomegalovirus/about/index.html>
 
+
 ### [Compensated Cirrhosis](#compensated-cirrhosis)
 
 « Compensated liver cirrhosis (CLC) is defined as cirrhosis with one or more decompensating events, such as ascites, variceal haemorrhage, or hepatic encephalopathy. Patients with CLC are largely asymptomatic with preserved hepatic function.» — [1]
@@ -590,6 +624,7 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 * [1] [NIH](/source/nihgov/) «Compensated liver cirrhosis: Natural course and disease-modifying strategies» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10523240/>
 * [2] [ALF](/source/liverfoundationorg/) — <https://liverfoundation.org/about-your-liver/how-liver-diseases-progress/cirrhosis-severe-scarring/#:~:text=decompensated.%20Someone%20with-,compensated%20cirrhosis,-doesn’t%20necessarily%20look>
 
+
 ### [Corewell Health](#corewell-health)
 
 3535 W. 13 Mile Road Suite 644, Royal Oak, MI 48073
@@ -601,6 +636,7 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 * <https://corewellhealth.org/care-and-specialties/transplant>
 * <https://corewellhealth.org/locations/LOC0000193218/corewell-health-william-beaumont-university-hospital>
 
+
 ### [CostPlus](#costplus)
 
 « We started Mark Cuban Cost Plus Drug Company because every American should have access to safe, affordable medicines. If you don’t have insurance or have a high deductible plan, you know that even the most basic medications can cost a fortune. Many people are spending crazy amounts of money each month just to stay healthy. No American should have to suffer—or worse—because they can’t afford basic prescription medications» — [1]
@@ -609,6 +645,7 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 
 #### Refs
 * [1]&nbsp;<https://www.costplusdrugs.com/>
+
 
 ### [CPMC](#cpmc)
 
@@ -622,6 +659,7 @@ California Pacific Medical Center (CPMC)
 
 <span class='topic-arrow' >[&rarr;](/topic/creatinine/)</span>
 
+
 ### [Creatinine](#creatinine)
 «Creatinine is the waste byproduct of the muscles processing energy from creatine. Properly functioning kidneys remove creatinine from the blood supply.» — [2]
 
@@ -632,12 +670,14 @@ California Pacific Medical Center (CPMC)
 * [1] [Mount Sinai](/source/mountsinaiorg/) — <https://www.mountsinai.org/health-library/tests/creatinine-blood-test>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/creatinine>
 
+
 ### [Creatinine Test](#creatinine-test)
 
 * _Category:_ [Diagnostic](/diagnostics#creatinine-test), [∀](/topics#creatinine-test)
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/creatinine-test/about/pac-20384646>
+
 
 ### [CTA](#cta)
 
@@ -651,6 +691,7 @@ California Pacific Medical Center (CPMC)
 
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/ct-angiogram>
 
+
 ### [CT Scan](#ct-scan)
 
 «A CT (computed tomography) scan is an imaging test that helps healthcare providers detect diseases and injuries. It uses a series of X-rays and a computer to create detailed images of your bones and soft tissues. A CT scan is painless and noninvasive. You might go to a hospital or imaging center for your CT scan.» — [1]
@@ -663,6 +704,7 @@ California Pacific Medical Center (CPMC)
 
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/4808-ct-computed-tomography-scan>
 
+
 ### [CYP3A4 inhibitors](#cyp3a4-inhibitors)
 
 «An increase in the serum concentration of tacrolimus can be caused by CYP3A4 inhibitors, such as grapefruit, pomelo, clementine, pomegranate, ginger and turmeric, 〚…〛» — [1]
@@ -672,6 +714,7 @@ California Pacific Medical Center (CPMC)
 #### Refs
 * [1] [NIH](/source/nihgov/) «Controversial Interactions of Tacrolimus with Dietary Supplements, Herbs and Food» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9611668/>
 * [2] <https://www.bocsci.com/resources/what-are-cyp3a4-inhibitors-and-examples.html>
+
 
 ### [Deceased Organ Donation](#deceased-organ-donation)
 
@@ -684,12 +727,14 @@ California Pacific Medical Center (CPMC)
 * [2] [UNOS](/source/unosorg/) — <https://unos.org/news/understanding-donation-after-circulatory-death-dcd/>
 * [3]&nbsp;<https://giftoflifemichigan.org/blog/the-facts-brain-death-and-dcd>
 
+
 ### [Deceased-Donor Liver Size](#deceased-donor-liver-size)
 
 * _Category:_ [Transplant](/transplants#deceased-donor-liver-size), [∀](/topics#deceased-donor-liver-size)
 
 #### Refs
 * [1] [LWW](/source/lwwcom/) «Deceased-Donor Liver Size and the Sex-Based Disparity 〚…〛» — <https://journals.lww.com/transplantjournal/fulltext/2017/11000/deceased_donor_liver_size_and_the_sex_based.9.aspx>
+
 
 ### [Decompensated Cirrhosis](#decompensated-cirrhosis)
 «Decompensated cirrhosis is defined as an acute deterioration in liver function in a patient with cirrhosis and is characterized by jaundice, ascites, hepatic encephalopathy, hepatorenal syndrome or variceal haemorrhage.
@@ -706,6 +751,7 @@ Liver damage and severe scarring can progress to the point where the liver can n
 
 <span class='topic-arrow' >[&rarr;](/topic/dialysis/)</span>
 
+
 ### [Dialysis](#dialysis)
 «Dialysis functions as a very effective but partial replacement for the processes of the kidneys. The main capability is the removal of waste products (e.g. see Creatinine above) from the blood supply. A secondary capability is the removal of water from the blood supply, and through that, from areas water is over-accumulating.» — [3]
 
@@ -717,6 +763,7 @@ Liver damage and severe scarring can progress to the point where the liver can n
 * [2] [NKF](/source/kidneyorg/) — <https://www.kidney.org/atoz/content/dialysisinfo>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/dialysis>
 
+
 ### [Diverticulitis](#diverticulitis)
 
 «Diverticula are common, especially after age 50. They are usually found in the lower part of the colon. Most often, they don't cause problems. The presence of diverticula is called diverticulosis. Diverticulosis isn't a disease condition.
@@ -726,6 +773,7 @@ When these pouches become inflamed, the condition is called diverticulitis. Infl
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/diverticulitis/symptoms-causes/syc-20371758>
+
 
 ### [Donor Info](#donor-info)
 
@@ -741,6 +789,7 @@ Donor and Recipient contact and letter writing resources.
 * [5] [LCNW](/source/lcnworg/) «Why write?» — <https://lcnw.org/wp-content/uploads/2018/11/Recipient-to-Donor-Family-Writing-Instructions-WEB.pdf>
 * [6] [LCNW](/source/lcnworg/) «Donor Letter» — <https://lcnw.org/search/?q=letter>
 
+
 ### [DRESS](#dress)
 
 «Drug Reaction with Eosinophilia and Systemic Symptoms (DRESS) Syndrome» — [1]
@@ -751,6 +800,7 @@ Donor and Recipient contact and letter writing resources.
 #### Refs
 * [1] <https://dermskinhealth.com/mohs-surgery-on-lower-leg/>
 
+
 ### [Drug Regimen](#drug-regimen)
 «A drug regimen describes the specific instructions and schedule for administering one or more drugs to a patient. It includes factors such as drug dosage, frequency, route of administration, and duration of treatment.» — [2]
 
@@ -760,6 +810,7 @@ Donor and Recipient contact and letter writing resources.
 * [1]&nbsp;<https://www.jove.com/science-education/14419/drug-dosage-regimen-overview>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/drug-regimen>
 * [3] [DAIR](/source/dairbookcom/) «Post Transplant Drug Regimen» — <https://www.dairbook.com/stories/mark-20240229a>
+
 
 ### [DSA](#dsa)
 A Donor Service Area (DSA) is a smaller portion of a UNOS Region in which organs can be transported successfully.
@@ -772,6 +823,7 @@ A Donor Service Area (DSA) is a smaller portion of a UNOS Region in which organs
 
 * [1] <https://www.organdonationalliance.org/glossary/dsa/>
 
+
 ### [Duncan Mills](#duncan-mills)
 
 * _Category:_ [Other](/others#duncan-mills), [∀](/topics#duncan-mills)
@@ -780,12 +832,14 @@ A Donor Service Area (DSA) is a smaller portion of a UNOS Region in which organs
 * <https://duncansmillsvillage.com>
 * <https://duncansmillsvillage.com/directions/>
 
+
 ### [Dupuytren's contracture](#dupuytrens-contracture)
 
 * _Category:_ [Condition](/conditions#dupuytrens-contracture), [∀](/topics#dupuytrens-contracture)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Dupuytren's contracture, chronic liver disease and IgA immune complexes» — <https://pubmed.ncbi.nlm.nih.gov/6672504/>
+
 
 ### [DXA scan](#dxa-scan)
 
@@ -798,6 +852,7 @@ A Donor Service Area (DSA) is a smaller portion of a UNOS Region in which organs
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/10683-dexa-dxa-scan-bone-density-test>
 
+
 ### [Dysphagia](#dysphagia)
 Dysphagia is an inability to swallow properly. Food and liquids orally taken can be aspirated (inhaled) and cause pneumonia and other illness.
 
@@ -805,6 +860,7 @@ Dysphagia is an inability to swallow properly. Food and liquids orally taken can
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/dysphagia/symptoms-causes/syc-20372028>
+
 
 ### [Edema](#edema)
 Edema (or Oedema) is swelling caused by too much fluid trapped in the body's tissues. Edema can affect any part of the body. But it's more likely to show up in the legs and feet.
@@ -816,6 +872,7 @@ Edema (or Oedema) is swelling caused by too much fluid trapped in the body's tis
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/edema/symptoms-causes/syc-20366493>
 * [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Edema>
+
 
 ### [eGFR](#egfr)
 
@@ -852,6 +909,7 @@ Or more simply, expressing in percent of 100:
 * [1] [NIH](/source/nihgov/) «eGFR Equations for Adults» — <https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults>
 * [2] [NKF](/source/kidneyorg/) — <https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr>
 
+
 ### [El Camino Car](#el-camino-car)
 
 * _Category:_ [Other](/others#el-camino-car), [∀](/topics#el-camino-car)
@@ -859,6 +917,7 @@ Or more simply, expressing in percent of 100:
 #### Refs
 * <https://www.beverlyhillscarclub.com/1969-chevrolet-el-camino-c-4561.htm>
 * <https://bringatrailer.com/wp-content/uploads/2020/10/1969_chevrolet_el_camino_1610759018e4004ffa83572fda1IMG_3657.jpg?w=1790>
+
 
 ### [Encephalitis](#encephalitis)
 «Encephalitis is swelling of the brain. Frequently also used as an easier to pronounce version of encephalopathy by laymen, myself included.» — [4]
@@ -871,6 +930,7 @@ Or more simply, expressing in percent of 100:
 * [3] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Encephalitis>
 * [4] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/encephalitis>
 
+
 ### [Encephalopathy](#encephalopathy)
 «Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (about the brain) and ‘pathos’ (disease). Depending on severity encephalopathy can show up as symptoms from headaches to coma. Hepatic encephalopathy (HE) is caused by liver problems and accumulated toxins in the blood.» — [3]
 
@@ -880,6 +940,7 @@ Or more simply, expressing in percent of 100:
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/encephalopathy>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21220-hepatic-encephalopathy>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/encephalopathy>
+
 
 ### [Epstein-Barr Virus](#epstein-barr-virus)
 
@@ -894,6 +955,7 @@ Or more simply, expressing in percent of 100:
 * [2] [ScienceDirect](/source/sciencedirectcom/) «Epstein-Barr virus infection in liver transplantation patients 〚…〛» — <https://www.sciencedirect.com/science/article/abs/pii/004681779390264H>
 	
 
+
 ### [ERCP](#ercp)
 
 «Endoscopic retrograde cholangiopancreatography (ERCP) is a procedure to diagnose and treat problems in the liver, gallbladder, bile ducts, and pancreas» — [1]
@@ -906,12 +968,14 @@ Or more simply, expressing in percent of 100:
 * [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/endoscopic-retrograde-cholangiopancreatography-ercp>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/4951-ercp-endoscopic-retrograde-cholangiopancreatography>
 
+
 ### [Erica Storm](#erica-storm)
 
 * _Category:_ [Other](/others#erica-storm), [∀](/topics#erica-storm)
 
 #### Refs
 * <https://www.linkedin.com/in/erica-storm-787597159/>
+
 
 ### [ESLD](#esld)
 End-Stage Liver Disease (ESLD) is when the liver is damaged beyond repair due to chronic liver disease or acute liver failure.
@@ -923,6 +987,7 @@ End-Stage Liver Disease (ESLD) is when the liver is damaged beyond repair due to
 #### Refs
 * [1] [NHS](/source/nhsuk/) — <https://www.nhsbt.nhs.uk/organ-transplantation/liver/is-a-liver-transplant-right-for-you/end-stage-liver-disease/>
 
+
 ### [Esophageal Varices](#esophageal-varices)
 Esophageal varices are enlarged veins in the esophagus, the tube that connects the throat and stomach. Esophageal varices most often happen in people with serious liver diseases.
 
@@ -930,6 +995,7 @@ Esophageal varices are enlarged veins in the esophagus, the tube that connects t
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/esophageal-varices/symptoms-causes/syc-20351538>
+
 
 ### [ESWL](#eswl)
 
@@ -940,6 +1006,7 @@ Esophageal varices are enlarged veins in the esophagus, the tube that connects t
 
 #### Refs
 * [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/conditions-and-diseases/kidney-stones/extracorporeal-shock-wave-lithotripsy-eswl>
+
 
 ### [Everolimus](#everolimus)
 
@@ -965,12 +1032,14 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 * [4] «ELIMINATE • Tacrolimus Minimization and Everolimus Monotherapy for Renal Function Preservation in Liver Transplant Recipients» — <https://www.patlynk.com/trial/NCT06280950>
 * [5] [NIH](/source/nihgov/) «Everolimus With Reduced Tacrolimus Improves Renal Function in De Novo Liver Transplant Recipients: A Randomized Controlled Trial» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3533764/>
 
+
 ### [Excess Protein](#excess-protein)
 
 * _Category:_ [Other](/others#excess-protein), [∀](/topics#excess-protein)
 
 #### Refs
 * <https://protealpes.com/en/whey-danger-rein-ce-que-dit-la-science/ >
+
 
 ### [Expanded Criteria Donor](#expanded-criteria-donor)
 
@@ -986,6 +1055,7 @@ A deceased donor over the age of 60 with mild liver abnormalities. The term "exp
 * [3] <https://www.ctrjournal.org/journal/view.html?uid=2381&vmd=Full>
 * [4] <https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ctrjournal.org/journal/download_pdf.php%3Fdoi%3D10.4285/ctr.26.0013&ved=2ahUKEwjZ54zj_tqVAxX1yeYEHdAHHnMQFnoECBsQAQ&usg=AOvVaw1qdO-4SoVmSVm5viaNiGr8>
 
+
 ### [FIB-4](#fib-4)
 Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarring in HCV and HBV patients, to assess need for biopsy.
 
@@ -999,6 +1069,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 <span class='topic-arrow' >[&rarr;](/topic/fibroscan/)</span>
 
+
 ### [Fibroscan](#fibroscan)
 «FibroScan is a special ultrasound technology that measures liver stiffness (hardness) and fatty changes in your liver. These measurements help your healthcare provider learn more about your liver disease» — [1]
 
@@ -1011,6 +1082,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 * [3] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/fibrosscan-stiffness-results/>
 * [4] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/wp-content/uploads/2024/07/Liver-Stiffness-ranges-1.png>
 * [5] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/wp-content/uploads/2024/07/Liver-Steatosis-Ranges.png>
+
 
 ### [Filgrastim](#filgrastim)
 
@@ -1030,6 +1102,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/filgrastim-injection-route/description/drg-20071547>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/filgrastim-aafi-intravenous-route-subcutaneous-route/description/drg-20443903>
 
+
 ### [Fine-Needle Aspiration](#fine-needle-aspiration)
 
 «Fine-needle aspiration (FNA) is a procedure healthcare providers use to get a cell sample from a suspicious lump or an abnormal area of your body. It’s also called a fine-needle biopsy. FNA involves using a thin needle and a syringe to pull out cells, tissue and fluids.» — [1]
@@ -1041,6 +1114,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/17872-fine-needle-aspiration-fna>
 
+
 ### [Fistula](#fistula)
 «An Arteriovenous (AV) fistula is a direct connection between an artery and a vein. Normal blood flow goes from arteries through capillaries and then into veins. The fistula’s direct connection causes much more blood flow into a vein. Surgically creating a fistula in a chronic hemodialysis patient enables more effective and safer treatment compared to using a central venous catheter.» — [3]
 
@@ -1050,6 +1124,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 * [1] [Yale Medicine](/source/yalemedicineorg/) — <https://www.yalemedicine.org/conditions/preparing-dialysis-av-fistula>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/arteriovenous-fistula/symptoms-causes/syc-20369567>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/fistula>
+
 
 ### [Food Safety after Transplant](#food-safety-after-transplant)
 
@@ -1062,6 +1137,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 * [2] [AST](/source/myastorg/) — <https://www.myast.org/resources?keywords=Food>
 * [3] [JHM](/source/hopkinsmedicineorg/) «NUTRITION AND FOOD SAFETY» — <https://www.hopkinsmedicine.org/-/media/transplant/3_lung_guide_nutrition_and_preventing_infection.pdf>
 * [4] «Food Safety For Transplant Recipients» — <https://health.ucdavis.edu/transplant/PDFs/posttransplant/Food%20Safety%20For%20Transplant%20Recipients.pdf>
+
 
 ### [Foot Drop](#foot-drop)
 
@@ -1078,6 +1154,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/symptoms/17814-foot-drop>
 * [3] [NIH](/source/nihgov/) «Foot Drop Syndrome» — <https://www.ninds.nih.gov/health-information/disorders/foot-drop-syndrome>
 
+
 ### [Furosemide](#furosemide)
 
 «Furosemide belongs to a group of medicines called loop diuretics (also known as water pills). Furosemide is given to help treat fluid retention (edema) and swelling that is caused by congestive heart failure, liver disease, kidney disease, or other medical conditions. It works by acting on the kidneys to increase the flow of urine.» — [1]
@@ -1092,6 +1169,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 #### Refs
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/furosemide-oral-route/description/drg-20071281>
+
 
 ### [Gabapentin](#gabapentin)
 «Gabapentin works in the brain to prevent seizures and relieve pain for certain conditions in the nervous system. It can also be used for controlling the effects of neuropathy.» — [2]
@@ -1110,6 +1188,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/gabapentin-oral-route/description/drg-20064011>
 * [3] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/drugs/21561-gabapentin>
 
+
 ### [Gallbladder](#gallbladder)
 
 « gallbladder attached to the donor liver will be detached to ensure that it does not cause problems with your new liver, and your gallbladder will also be removed. » — [1]
@@ -1120,6 +1199,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 * [1] [NIH](/source/nihgov/) «A “reappearance” of gallbladder in a liver transplant recipient» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6230845/>
 * [2]&nbsp;<https://www.dukehealth.org/treatments/transplant-program/liver-transplant/liver-transplant-surgery>
 
+
 ### [Gallbladder Cancer](#gallbladder-cancer)
 
 Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gallbladder cancer] is recognized as a specific MELD exception condition, often receiving a score equal to the median MELD at transplant (MMaT) minus 3 points, subject to National Liver Review Board (NLRB) approval. 
@@ -1128,6 +1208,7 @@ Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gall
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Current status of liver transplantation for cholangiocarcinoma» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8790328/>
+
 
 ### [GFR and Aging](#gfr-and-aging)
 
@@ -1140,6 +1221,7 @@ Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gall
 #### Refs
 * [1] [NIH](/source/nihgov/) «Ageing and the Glomerular Filtration Rate» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC2744545/>
 
+
 ### [GGT](#ggt)
 
 «A gamma-glutamyl transferase (GGT) test measures the amount of GGT in your blood GGT is an enzyme. Enzymes are proteins that speed up certain chemical reactions in your body. Thousands of enzymes play an important role in all of your body functions. The GGT enzyme is found throughout your body, but it is mainly found in your liver.» — [1]
@@ -1150,6 +1232,7 @@ Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gall
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/gamma-glutamyl-transferase-ggt-test/>
+
 
 ### [Gougol](#gougol)
 
@@ -1168,6 +1251,7 @@ Professional Education
 #### Refs
 * [1] [Stanford Medicine](/source/medstanfordedu/) — <https://med.stanford.edu/profiles/amir-gougol>
 
+
 ### [Gynecomastia](#gynecomastia)
 
 «Gynecomastia (guy-nuh-koh-MAS-tee-uh) is an increase in the amount of breast gland tissue in boys or men. An imbalance of the hormones estrogen and testosterone causes it. Gynecomastia can affect one or both breasts, sometimes unevenly.» — [1]
@@ -1178,6 +1262,7 @@ Professional Education
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/gynecomastia/symptoms-causes/syc-20351793>
 
 <span class='topic-arrow' >[&rarr;](/topic/hcc-ablation/)</span>
+
 
 ### [HCC Ablation](#hcc-ablation)
 
@@ -1191,6 +1276,7 @@ Professional Education
 * [1] [JLC](/source/e-jlcorg/) «Local ablation for hepatocellular carcinoma: 2024 expert consensus-based practical recommendation of the Korean Liver Cancer Association» — <https://www.e-jlc.org/journal/view.php?number=576>
 * [2] [JLC](/source/e-jlcorg/) — <https://www.e-jlc.org/upload//thumbnails/jlc-2024-08-04f1.jpg>
 
+
 ### [HCC GALAD model](#hcc-galad-model)
 
 « The GALAD model has been demonstrated to have higher diagnostic accuracy for the detection of hepatocellular carcinoma (HCC) when compared to the use AFP, AFP-L3, and DCP markers alone or in combination. The performance of the GALAD score has also been reported to be superior to ultrasound for HCC detection» — [1]
@@ -1203,6 +1289,7 @@ Professional Education
 * [2] [MDCalc](/source/mdcalccom/) — <https://www.mdcalc.com/calc/10094/galad-model-hepatocellular-carcinoma-hcc>
 
 <span class='topic-arrow' >[&rarr;](/topic/he/)</span>
+
 
 ### [HE](#he)
 
@@ -1224,6 +1311,7 @@ Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/encephalopathy>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21220-hepatic-encephalopathy>
 
+
 ### [Hemaglobin A1C Test](#hemaglobin-a1c-test)
 
 «A hemoglobin A1C (HbA1C) test is a blood test that shows your average level of blood glucose, also called blood sugar, over the past two to three months.» — [1]
@@ -1240,6 +1328,7 @@ Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) «A1C Test» — <https://my.clevelandclinic.org/health/diagnostics/9731-a1c>
 
+
 ### [Hemochromatosis](#hemochromatosis)
 
 Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much iron from the food you eat. Excess iron is stored in your organs, especially your liver, heart and pancreas. Too much iron can lead to life-threatening conditions, such as liver disease, heart problems and diabetes.
@@ -1248,6 +1337,7 @@ Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much ir
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hemochromatosis/symptoms-causes/syc-20351443>
+
 
 ### [Hemodialysis](#hemodialysis)
 
@@ -1258,6 +1348,7 @@ Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much ir
 #### Refs
 * [1] [NIH](/source/nihgov/) — <https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/hemodialysis>
+
 
 ### [Hepatic hydrothorax](#hepatic-hydrothorax)
 
@@ -1271,6 +1362,7 @@ Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much ir
 * [1] [NIH](/source/nihgov/) «Pleural effusion in liver disease» — <https://pubmed.ncbi.nlm.nih.gov/21213201/>
 * [2] «Pleural effusion» — <https://cirrhosiscare.ca/pleural-effusion/>
 
+
 ### [Hepatitis](#hepatitis)
 «Hepatitis means inflammation of the liver. Usually the term is short for one of the five [Viral Hepatitis](#viral-hepatitis) strains: Hepatitis A, B, C, D and E.» — [1]
 
@@ -1278,6 +1370,7 @@ Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much ir
 
 #### Refs
 * [1] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/hepatitis>
+
 
 ### [Hepatopulmonary Syndrome](#hepatopulmonary-syndrome)
 
@@ -1307,6 +1400,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 * [4] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/24190-hepatopulmonary-syndrome>
 * [5] [ScienceDirect](/source/sciencedirectcom/) «Hepatopulmonary syndrome» — <https://www.sciencedirect.com/science/article/pii/S2589555922000994>
 
+
 ### [HIDA Scan](#hida-scan)
 
 «A hepatobiliary iminodiacetic acid (HIDA) scan is an imaging procedure that shows how well your liver, bile ducts and gallbladder are functioning. It can help diagnose certain conditions, such as cholecystitis, biliary leak and biliary atresia.» — [1]
@@ -1318,6 +1412,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/17099-hida-scan>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/hida-scan/about/pac-20384701>
+
 
 ### [HLA](#hla)
 
@@ -1332,6 +1427,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 * [2] [NIH](/source/nihgov/) «Donor specific anti-HLA antibodies in hematopoietic stem cell transplantation 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10920073/>
 * [3]&nbsp;<https://mlabs.umich.edu/tests/hla-donor-specific-antibody>
 
+
 ### [HPMV](#hpmv)
 
 * _Alternate Names:_ Human Metapneumovirus
@@ -1339,6 +1435,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22443-human-metapneumovirus-hmpv>
+
 
 ### [Hyper](#hyper)
 
@@ -1349,6 +1446,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 #### Refs
 * [1] [RxList](/source/rxlistcom/) — <https://www.rxlist.com/hyper-/definition.htm>
 
+
 ### [Hyperbilirubinemia](#hyperbilirubinemia)
 
 «Hyperbilirubinemia is a condition in which there is a build up of bilirubin in the blood, causing yellow discoloration of the eyes and skin, called jaundice. 〚…〛» — [1]
@@ -1357,6 +1455,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 #### Refs
 * [1] [CHOP](/source/chopedu/) — <https://www.chop.edu/conditions-diseases/hyperbilirubinemia-and-jaundice>
+
 
 ### [Hypo](#hypo)
 
@@ -1367,6 +1466,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 #### Refs
 * [1] [RxList](/source/rxlistcom/) — <https://www.rxlist.com/hypo-/definition.htm>
 
+
 ### [Hypoalbuminemia](#hypoalbuminemia)
 
 «Hypoalbuminemia, or low albumin levels in your blood, affects your body’s ability to manage body fluids. Albumin is a protein that keeps fluid inside your blood vessels. It also transports vitamins, enzymes and hormones throughout your body. Hypoalbuminemia happens when your body doesn’t produce enough albumin, or you lose unusually large amounts of it when you pee or poop. This condition is often a symptom of health issues like heart failure and kidney disease» — [1]
@@ -1375,6 +1475,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22529-hypoalbuminemia>
+
 
 ### [Hypomagnesium](#hypomagnesium)
 
@@ -1399,6 +1500,7 @@ Your provider will also prescribe a treatment plan to manage the underlying caus
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/23264-hypomagnesemia>
 * [3]&nbsp;<https://www.chp.edu/our-services/transplant/liver/education/medications/tacrolimus-prograf#:~:text=Tacrolimus%20Drug%20Interactions>
 
+
 ### [Hyponatremia](#hyponatremia)
 
 «Hyponatremia (hi-poh-nay-tree-me-uh) is when the level of sodium in your blood is lower than normal.
@@ -1415,6 +1517,7 @@ In hyponatremia, one or more factors cause the sodium in the body to be diluted.
 * [1] [NKF](/source/kidneyorg/) — <https://www.kidney.org/kidney-topics/hyponatremia-low-sodium-level-blood>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hyponatremia/symptoms-causes/syc-20373711>
 
+
 ### [ICU](#icu)
 
 «The intensive care unit (ICU) is a unit in hospitals that provides round-the-clock monitoring and treatment for people with serious illnesses or injuries.» — [1]
@@ -1425,6 +1528,7 @@ In hyponatremia, one or more factors cause the sodium in the body to be diluted.
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/articles/icu-intensive-care-unit>
 
+
 ### [ICU Delirium](#icu-delirium)
 
 Delirium that occurs either concurrently to being in the ICU or actually caused by aspects of being in the ICU of a hospital.
@@ -1433,6 +1537,7 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/podcasts/respiratory-inspirations/understanding-delirium-in-patients-in-the-intensive-care-unit>
+
 
 ### [Immunosuppressant](#immunosuppressant)
 «Immunosuppressants are drugs or medicines that lower the body's ability to reject a transplanted organ. Another term for these drugs is anti-rejection drugs.» — [5]
@@ -1448,6 +1553,7 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 
 <span class='topic-arrow' >[&rarr;](/topic/immunosuppression/)</span>
 
+
 ### [Immunosuppression](#immunosuppression)
 
 * _Topic Page:_ <a href="/topic/immunosuppression/">/topic/immunosuppression/</a>
@@ -1455,6 +1561,7 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 
 #### Refs
 * [1] [AASLD](/source/aasldorg/) — <https://www.aasld.org/liver-fellow-network/core-series/clinical-pearls/beginners-guide-liver-transplant-immunosuppression>
+
 
 ### [INR](#inr)
 «An International Normalized Ratio (INR) test calculates how long it takes for blood to clot compared to a normal healthy person (with a value of ‘1’). Blood thinners and illness can cause blood to take several times longer than normal to clot.» — [3]
@@ -1467,6 +1574,7 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/prothrombin-time/about/pac-20384661>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/inr>
 
+
 ### [Intravenous Immunoglobulin](#intravenous-immunoglobulin)
 
 «Intravenous immunoglobulin (IVIG) is a dose of donated immune system antibodies. Your provider will infuse IVIG through a vein in your arm. You may need IVIG if a health condition or treatment weakens your natural immune system. It’s safe, effective and low-risk. Side effects are rare and usually mild.» — [1]
@@ -1477,6 +1585,7 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/ivig-intravenous-immunoglobulin>
+
 
 ### [IOP](#iop)
 
@@ -1493,6 +1602,7 @@ An Intensive Outpatient Program (IOP) is a hospital program that meets several t
 #### Virtual IOP
 
 * [3] <https://www.hazeldenbettyford.org/research-studies/addiction-research/virtual-intensive-outpatient-outcomes>
+
 
 ### [Itching](#itching)
 «Itching is a common symptom from liver damage. Possible helpful treatments include: Cholestyramime Powder,  Hydroxyzine, and Sarna lotion .» — [2]
@@ -1537,6 +1647,7 @@ An Intensive Outpatient Program (IOP) is a hospital program that meets several t
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/itching>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/stories/jacobus-20171029a>
 
+
 ### [J-Tube](#j-tube)
 A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to your duodenum (small intestine). It is used to deliver food and medicines to people who are incapable of orally consuming them.
 
@@ -1547,6 +1658,7 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 * [1]&nbsp;<https://starship.org.nz/guidelines/gastrostomy-transgastric-jejunal-jejunal-tube-care/>
 * [2] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/ency/patientinstructions/000181.htm>
 * [3] [CHOP](/source/chopedu/) — <https://www.chop.edu/treatments/jejunostomy-tubes>
+
 
 ### [Jardiance](#jardiance)
 
@@ -1561,6 +1673,7 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 #### Refs
 * [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/jardiance.html>
 
+
 ### [Jaundice](#jaundice)
 
 «Jaundice is a yellow color of the skin, mucus membranes, or eyes. The yellow coloring comes from bilirubin, a byproduct of old red blood cells. Jaundice can be a symptom of several health problems.»
@@ -1569,6 +1682,7 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/ency/article/000210.htm>
+
 
 ### [Ketorolac](#ketorolac)
 «Ketorolac is used to relieve moderately severe pain, usually pain that occurs after an operation or other painful procedure. It belongs to the group of medicines called nonsteroidal anti-inflammatory drugs (NSAIDs).» — [1]
@@ -1582,6 +1696,7 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 #### Refs
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/ketorolac-oral-route-injection-route/description/drg-20066882>
+
 
 ### [Kidney Biopsy](#kidney-biopsy)
 
@@ -1600,6 +1715,7 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/kidney-biopsy/about/pac-20394494>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/procedures/21160-kidney-biopsy>
 
+
 ### [Kidney Failure](#kidney-failure)
 
 «Your kidneys' primary function is to filter and excrete waste products. To find out how well your kidneys are doing, we measure the quantity of waste that circulates in your blood» — [1]
@@ -1608,6 +1724,7 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 
 #### Refs
 * [1] «The Kidney Failure Risk Equation» — <https://kidneyfailurerisk.com>
+
 
 ### [Kt/V](#ktv)
 The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo or peritoneal)
@@ -1619,6 +1736,7 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 * [2] [ScienceDirect](/source/sciencedirectcom/) — <https://www.sciencedirect.com/topics/medicine-and-dentistry/kt-v>
 * [3] [NIH](/source/nihgov/) «Association of Kt/V and creatinine clearance with outcomes in anuric peritoneal dialysis patients» — <https://pubmed.ncbi.nlm.nih.gov/18617306/>
 * [4]&nbsp; «Standardized Kt/V on Home Hemodialysis〚…〛» — <https://advancingdialysis.org/standardized-kt-v-home-hemodialysis-matter/>
+
 
 ### [Lactulose](#lactulose)
 «Lactulose (sometimes called 'The L-Word') is a laxative with a secondary treatment for Hepatic Encephalopathy. Its chief mechanism of action is by decreasing the intestinal production and absorption of ammonia.» — [2]
@@ -1635,6 +1753,7 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 * [1] [NIH](/source/nihgov/) — <https://www.ncbi.nlm.nih.gov/books/NBK536930/>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/lactulose>
 
+
 ### [Lactulose vs. Miralax](#lactulose-vs-miralax)
 
 «Hepatic encephalopathy (HE) is a complex neuropsychiatric syndrome associated with liver failure and/or portal systemic shunting. Polyethylene glycol (PEG) electrolyte solution is a commonly used for catharsis of gut, which has been demonstrated to relieve HE in a number of randomized controlled trials. The aim of this paper was to evaluate the comparative efficacy and safety of PEG with lactulose for current HE treatment» — [1]
@@ -1643,6 +1762,7 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Comparative Effectiveness and Safety of Polyethylene Glycol Electrolyte Solution Versus Lactulose for Treatment of Hepatic Encephalopathy» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8647701/>
+
 
 ### [Late Acute Rejection](#late-acute-rejection)
 
@@ -1656,6 +1776,7 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Late Acute Rejection In Liver Transplant: A Systematic Review» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4737366/>
 * [2] [LWW](/source/lwwcom/) «Late Acute Rejection After Liver Transplant Is Associated With Increased Risk Of Death» — <https://journals.lww.com/transplantjournal/fulltext/10.1097/01.tp.0000701028.35205.be~late-acute-rejection-after-liver-transplant-is-associated>
+
 
 ### [Letermovir](#letermovir)
 
@@ -1672,6 +1793,7 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 
 * [1]&nbsp;<https://www.merckconnect.com/prevymis/>
 * [2] [MedlinePlus](/source/medlineplusgov/) «Letermovir» — <https://medlineplus.gov/druginfo/meds/a618006.html>
+
 
 ### [Livtencity](#livtencity)
 
@@ -1690,6 +1812,7 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/maribavir-oral-route/description/drg-20526952>
 * [3] <https://pharsight.greyb.com/ingredient/maribavir-patent-expiration>
 
+
 ### [LiverSpot.org](#liverspotorg)
 
 <span style="float:right; padding-left:6px"><img src="/images/image_5980_w160h160.png" height="64" width="64"></span>
@@ -1699,6 +1822,7 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 
 #### Refs
 * [1] <https://liverspot.org>
+
 
 ### [Liver Circle](#liver-circle)
 «Imagine a world where a liver disease diagnosis isn't a dead end, but a new beginning. Where the fear of a "transplant" is replaced by the power of knowledge and a supportive community.
@@ -1710,6 +1834,7 @@ This is the world The Liver Circle, Inc. (TLC) is building.  We're more than an 
 #### Refs
 * [1] <https://www.thelivercircle.org>
 
+
 ### [Liver Donor Age](#liver-donor-age)
 
 «Conclusion: Age of liver grafts matters and older grafts have a shorter “life” expectancy compared to younger grafts. Patient survival seemed however non affected, confirming the benefit of an older graft when no other choice is available.» — [1]
@@ -1718,6 +1843,7 @@ This is the world The Liver Circle, Inc. (TLC) is building.  We're more than an 
 
 #### Refs
 [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(24)01032-3/fulltext>
+
 
 ### [Liver Function Tests](#liver-function-tests)
 
@@ -1742,6 +1868,7 @@ Some of these tests measure how well the liver is performing its regular functio
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/liver-function-tests/about/pac-20394595>
 
+
 ### [Liver In A Box](#liver-in-a-box)
 The transportation of a donated liver by placing it into a 'box' (machine) that provide 'normothermic' (standard temperature) perfusion.
 
@@ -1751,12 +1878,14 @@ The transportation of a donated liver by placing it into a 'box' (machine) that 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/medical-professionals/transplant-medicine/news/liver-in-a-box-offers-potential-for-providing-liver-transplant-to-more-patients/mac-20533186>
 * [2] [OHSU](/source/ohsuedu/) — <https://news.ohsu.edu/2023/08/16/liver-in-a-box-helps-save-more-lives-can-improve-transplant-outcomes>
 
+
 ### [Liver Pain](#liver-pain)
  
 * _Category:_ [Anatomy](/anatomies#liver-pain), [∀](/topics#liver-pain)
 
 #### Refs
 [1] <https://www.carygastro.com/blog/what-are-the-possible-causes-of-liver-pain>
+
 
 ### [Liver Spots](#liver-spots)
 
@@ -1766,6 +1895,7 @@ The transportation of a donated liver by placing it into a 'box' (machine) that 
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21723-liver-spots>
+
 
 ### [Liver Transplant Patient Handbook](#liver-transplant-patient-handbook)
 
@@ -1777,6 +1907,7 @@ The transportation of a donated liver by placing it into a 'box' (machine) that 
 * [3] «Northwestern Medicine Organ Transplant Center • Liver Transplantation • A Patient Handbook» —  <https://sf-transplant-nation.org/wp-content/uploads/2022/07/NMH-Transplant-patient-handbook.pdf>
 * [4] «Providing support for the transplant patient» — <https://hartfordhospital.org/file%20library/services/transplant%20services/transplant-support-guide.pdf>
 
+
 ### [Liver Transplant Surgery](#liver-transplant-surgery)
 
 For deep information about the details of a liver transplant surgery,
@@ -1786,6 +1917,7 @@ see this amazing (but very graphic) video [1] from UT Southwestern:
 
 #### Refs
 * [1] «Liver Transplant Surgery - UT Southwestern Medical Center» — <https://www.youtube.com/watch?v=u9TSMfvq4LY>
+
 
 ### [Living Donor Liver Transplant](#living-donor-liver-transplant)
 
@@ -1799,6 +1931,7 @@ The donor's remaining liver regrows and returns to its normal size, volume and c
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/living-donor-liver-transplant/pyc-20384846>
 * [2] [NIH](/source/nihgov/) «Liver transplant recipient survival benefit with living donation in the MELD allocation era» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3184197/>
 * [3] [NIH](/source/nihgov/) «Donor Morbidity After Living Donation for Liver Transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3731061/>
+
 
 ### [LOLA](#lola)
 
@@ -1820,6 +1953,7 @@ LOLA is not FDA approved for HE at all, although it wouldn't really be possible 
 * [5] [NIH](/source/nihgov/) «Novel Drugs for the Management of Hepatic Encephalopathy〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9257922/>
 * [6] [Reddit](/source/redditcom/) «To the mod who locked the thread on LOLA» — <https://www.reddit.com/r/Cirrhosis/comments/1oox3h7/>
 
+
 ### [Medical Marijuana](#medical-marijuana)
 
 * _Category:_ [Other](/others#medical-marijuana), [∀](/topics#medical-marijuana)
@@ -1831,6 +1965,7 @@ LOLA is not FDA approved for HE at all, although it wouldn't really be possible 
 
 
 <span class='topic-arrow' >[&rarr;](/topic/meld/)</span>
+
 
 ### [MELD](#meld)
 
@@ -1866,6 +2001,7 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 * [7] [UPMC](/source/upmccom/) «Understanding Your MELD Score for Liver Transplant» — <https://www.upmc.com/services/transplant/patients/resources/meld-score>
 * [8] [NIH](/source/nihgov/) «MELD 3.0 adequately predicts mortality and renal replacement therapy» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10339256/>
 
+
 ### [MELD 3](#meld-3)
 
 «The Model for End-Stage Liver Disease (MELD) score, introduced in 2002, has since been refined. MELD 3.0, launched in 2023 in the United States, improves mortality prediction by incorporating sex and albumin. … » — [1]
@@ -1874,6 +2010,7 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Validation of MELD 3.0 and ReMELD-Na scoring systems: a German clinical cohort study» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC12464064/>
+
 
 ### [MELD Exception Score](#meld-exception-score)
 A MELD Exception Score is a modifier to the calculated MELD score. Some transplant candidates have a medical condition, such as cancer or rare forms of chronic liver disease, where MELD or PELD will not accurately predict their short-term transplant need. If so, they may qualify for an exception score — a separately assigned score to be used instead of their calculated MELD or PELD in matching the person for available organ offers. The goal of exception scores is to make access to transplant more equitable among patients with similar levels of medical urgency.
@@ -1903,6 +2040,7 @@ Conditions that can cause an exception score:
 * [2] [UNOS](/source/unosorg/) — <https://unos.org/wp-content/uploads/HCC-FAQ-update-Feb-018.pdf>
 * [3] [AASLD](/source/aasldorg/) «Why do we use the model for end-stage liver disease (MELD) score?: Part 2» — <https://www.aasld.org/liver-fellow-network/core-series/why-series/why-do-we-use-model-end-stage-liver-disease-meld-0>
 
+
 ### [MRE](#mre)
 Magnetic resonance elastography (MRE) is a technology that combines MRI imaging with low-frequency vibrations to create a visual map (elastogram) that shows stiffness of body tissues.
 
@@ -1911,6 +2049,7 @@ Magnetic resonance elastography (MRE) is a technology that combines MRI imaging 
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/magnetic-resonance-elastography/about/pac-20385177>
+
 
 ### [MRI](#mri)
 Magnetic resonance imaging (MRI) is a type of diagnostic test that can create detailed images of nearly every structure and organ inside the body. MRI uses magnets and radio waves to produce images on a computer.
@@ -1922,6 +2061,7 @@ Magnetic resonance imaging (MRI) is a type of diagnostic test that can create de
 * [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/magnetic-resonance-imaging-mri>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/mri/about/pac-20384768>
 
+
 ### [Multifocal Cancer](#multifocal-cancer)
 
 «Multifocal lung cancer is a complex condition where more than one spot of lung cancer is present. Each of these spots could represent an individual cancer that is independent of the other spots in the lungs. Or, alternatively, the spots could mean a singular lung cancer has spread. The detection of multifocal lung cancer has increased with the use of low-dose CT scans for lung cancer screening and CT scans ordered for other conditions.» — [1]
@@ -1932,6 +2072,7 @@ Magnetic resonance imaging (MRI) is a type of diagnostic test that can create de
 * [1] [Mayo Clinic](/source/mayoclinicorg/) «Multifocal Lung Cancer Specialty Group» — <https://www.mayoclinic.org/departments-centers/multifocal-lung-cancer-specialty-group/overview/ovc-20474869>
 * [2] [NIH](/source/nihgov/) «Multifocal hepatocellular carcinoma: intrahepatic metastasis or multicentric carcinogenesis?» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4293477/>
 
+
 ### [Multiple Listing](#multiple-listing)
 
 Multiple listing involves registering at two or more transplant hospitals.
@@ -1941,6 +2082,7 @@ In general, candidates listed at hospitals closest to the donor hospital will ge
 
 #### Refs
 * [1] [HRSA](/source/hrsagov/) — <https://www.hrsa.gov/optn/patients/organ-transplants/multiple-listing>
+
 
 ### [Mycophenolate Mofetil](#mycophenolate-mofetil)
 «Mycophenolate Mofetil is an immunosuppressant that prevents rejection of transplanted organs and augments Tacrolimus.» — [3]
@@ -1960,6 +2102,7 @@ In general, candidates listed at hospitals closest to the donor hospital will ge
 * [4] [MedlinePlus](/source/medlineplusgov/) «Mycophenolate» — <https://medlineplus.gov/druginfo/meds/a601081.html>
 * [5] «CELLCEPT (mycophenolate mofetil) GUIDE FOR PATIENTS: information about risks to the unborn baby» — <https://www.medicines.org.uk/emc/rmm/392/Document>
 
+
 ### [Naltrexone](#naltrexone)
 
 «Naltrexone is a prescription medication used to treat alcohol use disorder (AUD) and opioid use disorder (OUD) to reduce cravings and help control physiological dependence.» — [1]
@@ -1975,6 +2118,7 @@ In general, candidates listed at hospitals closest to the donor hospital will ge
 
 * [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/naltrexone.html>
 
+
 ### [NASH](#nash)
 «Nonalcoholic steatohepatitis (NASH) is the most severe form of nonalcoholic fatty liver disease (NAFLD), a condition in which the liver builds up excessive fat deposits.» — [2]
 
@@ -1985,6 +2129,7 @@ In general, candidates listed at hospitals closest to the donor hospital will ge
 * [1]&nbsp;<https://www.pfizer.com/disease-and-conditions/nash>
 * [2]&nbsp;<https://www.acsh.org/news/2024/03/12/new-drug-offers-hope-common-life-threatening-liver-disease-17662>
 
+
 ### [Neuropathy](#neuropathy)
 Peripheral neuropathy happens when the nerves that are located outside of the brain and spinal cord (peripheral nerves) are damaged.
 
@@ -1992,6 +2137,7 @@ Peripheral neuropathy happens when the nerves that are located outside of the br
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/peripheral-neuropathy/symptoms-causes/syc-20352061>
+
 
 ### [Neutropenia](#neutropenia)
 
@@ -2020,6 +2166,7 @@ You must avoid all of the following:
 * [1] [UPMC](/source/upmccom/) — <https://hillman.upmc.com/patients/community-support/education/miscellaneous/neutropenia>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21058-neutropenia>
 
+
 ### [Nystatin](#nystatin)
 
 «Nystatin is used to treat fungal infections of the inside of the mouth and lining of the stomach and intestines. Nystatin is in a class of antifungal medications called polyenes. It works by stopping the growth of fungi that cause infection» — [1]
@@ -2042,6 +2189,7 @@ You must avoid all of the following:
 * [3] [NIH](/source/nihgov/) «Nystatin prophylaxis and treatment in severely immunodepressed patients» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6457783/>
 * [4] [NIH](/source/nihgov/) «Drug-resistant oral candidiasis in patients with HIV infection: a systematic review and meta-analysis» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC11143751/>
 
+
 ### [Nurse Treats](#nurse-treats)
 
 Possible treats that the medical team might like and appreciate from patients in gratitude for their service:
@@ -2058,6 +2206,7 @@ Possible treats that the medical team might like and appreciate from patients in
 #### Additional Information
 * _Category:_ [Other](/others#nurse-treats), [∀](/topics#nurse-treats)
 
+
 ### [OPTN](#optn)
 «Organ Procurement and Transplantation Network (OPTN) is a unique public-private partnership that links all professionals involved in the U.S. donation and transplantation system. Also crucial to the system are individuals who sign organ donor cards, people who comment on policy proposals and countless volunteers who support donation and transplantation, among many others.» — [1]
 
@@ -2068,12 +2217,14 @@ Possible treats that the medical team might like and appreciate from patients in
 * [1] [HRSA](/source/hrsagov/) — <https://www.hrsa.gov/optn>
 * [2] [HRSA](/source/hrsagov/) — <https://optn.transplant.hrsa.gov/about/>
 
+
 ### [Osmolite](#osmolite)
 
 * _Category:_ [Treatment](/treatments#osmolite), [∀](/topics#osmolite)
 
 #### Refs
 * [1] <https://www.amazon.com/Osmolite-Unflavored-High-Protein-High-Calorie-Nutrition/dp/B002C5YLG0>
+
 
 ### [Oxycodone](#oxycodone)
 
@@ -2091,6 +2242,7 @@ Possible treats that the medical team might like and appreciate from patients in
 
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a682132.html>
 
+
 ### [Paracentesis](#paracentesis)
 
 «Paracentesis is the process of draining water from the abdominal cavity. A long needle is inserted into a pocket of water (commonly found through ultrasound) and the water drained into vacuum bottles. With severe ascites, several liters can be removed. Beyond the comfort from draining excess water, the fluid can be analyzed for infections or other causes.» — [3]
@@ -2101,6 +2253,7 @@ Possible treats that the medical team might like and appreciate from patients in
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/procedures/paracentesis>
 * [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Paracentesis>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/paracentesis>
+
 
 ### [PCNL](#pcnl)
 
@@ -2115,6 +2268,7 @@ Possible treats that the medical team might like and appreciate from patients in
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/percutaneous-nephrolithotomy/about/pac-20385051>
 
+
 ### [Persistent Ascites](#persistent-ascites)
 
 «Persistent ascites (PA) after liver transplantation (LT), commonly defined as ascites lasting more than 4 wk after LT, can be expected in up to 7% of patients. » — [1]
@@ -2123,6 +2277,7 @@ Possible treats that the medical team might like and appreciate from patients in
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Approach to persistent ascites after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9521448/>
+
 
 ### [PET](#pet)
 
@@ -2147,6 +2302,7 @@ PET (positron emission tomography) scans produce pictures of the inside of the b
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/10123-pet-scan>
 
 <span class='topic-arrow' >[&rarr;](/topic/peth/)</span>
+
 
 ### [PEth](#peth)
 
@@ -2173,6 +2329,7 @@ Even though the PEth test is at the nanogram level, they do realize that there i
 * [1]&nbsp;<https://lextox.co.uk/blog-posts/phosphatidylethanol-peth-testing/>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/peth>
 
+
 ### [Pink Cloud](#pink-cloud)
 
 * _Category:_ [Anatomy](/anatomies#pink-cloud), [∀](/topics#pink-cloud)
@@ -2180,12 +2337,14 @@ Even though the PEth test is at the nanogram level, they do realize that there i
 #### Refs
 * [1] [Healthline](/source/healthlinecom/) — <https://www.healthline.com/health/pink-cloud>
 
+
 ### [POG](#pog)
 
 The Panel-of-Gods (POG) or the Tansplant Review Board decides whether to accept a patient as a transplant recipient case.  It is composed of doctors and additional staff that do a detailed evaluation of the patient along many axes.
 
 * _Alternate Names:_ Panel-of-Gods
 * _Category:_ [Transplant](/transplants#pog), [∀](/topics#pog)
+
 
 ### [POLST](#polst)
 
@@ -2199,6 +2358,7 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 #### Refs
 * [1] <https://capolst.org>
 
+
 ### [Pontine Stroke](#pontine-stroke)
 
 « A pontine stroke (infarction) happens when there’s a blood flow blockage to a part of your brainstem called the pons. It’s a type of ischemic stroke. The blockage may be sudden (acute) or develop over time (chronic).» — [1]
@@ -2209,6 +2369,7 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/pontine-stroke>
 
+
 ### [Post-transplant cancer](#post-transplant-cancer)
 
 «Cancers in solid organ recipients may be classified as donor transmitted, donor derived, de novo or recurrent. The risk of donor-transmitted cancer is very low and can be reduced by careful screening of the donor but cannot be abolished and, in the United Kingdom series is less than 0.03%.» — [1]
@@ -2217,6 +2378,7 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Donor transmitted and de novo cancer after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4033455/>
+
 
 ### [Post-Transplant Relapse](#post-transplant-relapse)
 
@@ -2231,6 +2393,7 @@ Relapse/recidivism of alcohol use after a liver transplant is surprisingly commo
 #### Refs
 * [1] [NIH](/source/nihgov/) «Understanding Alcohol Relapse in Liver Transplant Patients With Alcohol-Related Liver Disease: A Comprehensive Review» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10934278/>
 * [2] [LWW](/source/lwwcom/) «Preemptive anticraving therapies reduce alcohol relapse after liver transplantation in high-risk individuals» — <https://journals.lww.com/lt/abstract/10.1097/lvt.0000000000000902~preemptive-anticraving-therapies-reduce-alcohol-relapse>
+
 
 ### [Prednisone](#prednisone)
 
@@ -2252,6 +2415,7 @@ Relapse/recidivism of alcohol use after a liver transplant is surprisingly commo
 * [3]&nbsp;<https://eyeandear.org.au/patients-visitors/fact-sheets/oral-corticosteroids-and-your-blood-sugar-levels/>
 * [4] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/medical-answers/prednisone-how-long-does-it-take-predesone-to-get-372449/>
 
+
 ### [Printed Liver](#printed-liver)
 
 Could 3D-printed livers make transplant lists a thing of the past?
@@ -2260,6 +2424,7 @@ Could 3D-printed livers make transplant lists a thing of the past?
 
 #### Refs
 * [1] <https://www.colorado.edu/today/2026/03/17/could-3d-printed-livers-make-transplant-lists-thing-past>
+
 
 ### [PT](#pt)
 Prothrombin Time (PT) is a measure of blood coagulation.
@@ -2272,6 +2437,7 @@ Prothrombin Time (PT) is a measure of blood coagulation.
 * [1] [Wikipedia](/source/wikipediaorg/) — <https://en.m.wikipedia.org/wiki/Prothrombin_time>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/prothrombin-time/about/pac-20384661>
 
+
 ### [PTPVS](#ptpvs)
 
 « Technical success was achieved in all patients. No procedure-related   complications occurred. Liver function was normalized gradually and the symptoms of PHT also improved following PTPVS. » — [1]
@@ -2282,6 +2448,7 @@ Prothrombin Time (PT) is a measure of blood coagulation.
 #### Refs
 
 * [1] [NIH](/source/nihgov/) «Percutaneous portal venoplasty and stenting 〚PTPVS〛 for anastomotic stenosis after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC2670417/>
+
 
 ### [Punctate Infarct](#punctate-infarct)
 
@@ -2298,6 +2465,7 @@ Prothrombin Time (PT) is a measure of blood coagulation.
 * [2]&nbsp;«Progression From Early Multiterritorial Punctate
   Infarcts to Massive Stroke» — <https://assets.cureus.com/uploads/case_report/pdf/392439/20250817-465288-h29q8a.pdf>
 * [3]&nbsp;«What does punctate chronic infarct mean?» — <https://www.justanswer.com/neurology/cw044-does-punctate-chronic-infarct-mean-recent-loss.html>
+
 
 ### [Recompensated](#recompensated)
 
@@ -2323,12 +2491,14 @@ In order for a patient to be considered recompensated, all of the following crit
 * [5] [ScienceDirect](/source/sciencedirectcom/) «Validation and expansion of Baveno VII recompensation criteria in patients with cirrhosis and curable liver disease» — <https://www.sciencedirect.com/science/article/pii/S0168827825002454>
 * [6] [ScienceDirect](/source/sciencedirectcom/) «Evolving portal hypertension through Baveno VII recommendations» — <https://www.sciencedirect.com/science/article/pii/S1665268123002831>
 
+
 ### [Recteq](#recteq)
 
 * _Category:_ [Other](/others#recteq), [∀](/topics#recteq)
 
 #### Refs
 * [1] <https://www.recteq.com/>
+
 
 ### [Reddit for Transplant Support Study](#reddit-for-transplant-support-study)
 
@@ -2340,6 +2510,7 @@ In order for a patient to be considered recompensated, all of the following crit
 
 #### Refs
 * [1] [LWW](/source/lwwcom/) — <https://journals.lww.com/transplantationdirect/fulltext/2026/03000/consulting_r_transplant__assessment_of_reddit_use.10.aspx>
+
 
 ### [Retacrit](#retacrit)
 
@@ -2356,6 +2527,7 @@ In order for a patient to be considered recompensated, all of the following crit
 
 * [1]&nbsp;<https://retacrit.pfizerpro.com>
 * [2]&nbsp;<https://www.healio.com/clinical-guidance/drugs/retacrit>
+
 
 ### [Rituximab](#rituximab)
 
@@ -2374,6 +2546,7 @@ When rituximab binds to B-cells, it helps your immune system destroy the B-cell.
 #### Refs
 
 * [1] <https://www.chemoexperts.com/rituximab-rituxan-itp.html>
+
 
 ### [Safety Net](#safety-net)
 The website about the safety net program that was on UNOS was seriously messed up recently with an administrative change, but you can read about it here (if the archive works... can be slow) and some quotes are below
@@ -2398,6 +2571,7 @@ A safety net policy is for candidates who may not meet eligibility criteria for 
 #### Refs
 * [1]&nbsp;<https://web.archive.org/web/20251016005146/https://unos.org/news/faq-safety-net-policies-for-multi-organ-transplantation/>
 
+
 ### [Scar Tissue](#scar-tissue)
 
 Scar tissue reaches approximately 50% of original skin strength at 6 weeks and up to 80% at 3 months, but it never regains the full elasticity or strength of uninjured skin. — [1]
@@ -2406,6 +2580,7 @@ Scar tissue reaches approximately 50% of original skin strength at 6 weeks and u
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Biomechanics of Scar Tissue and Uninjured Skin» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3840475/>
+
 
 ### [Sepsis](#sepsis)
 
@@ -2419,6 +2594,7 @@ Scar tissue reaches approximately 50% of original skin strength at 6 weeks and u
 * [1] [NIH](/source/nihgov/) «Sepsis in the absence of fever» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC12554110/>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/sepsis/symptoms-causes/syc-20351214>
 
+
 ### [Skin Cancer Risk](#skin-cancer-risk)
 
 At least need yearly skin checks, although someone heard it needs to be four times per year.
@@ -2427,6 +2603,7 @@ At least need yearly skin checks, although someone heard it needs to be four tim
 
 #### Refs
 * [1] <https://www.ucsfhealth.org/education/organ-transplant-and-skin-cancer-risk>
+
 
 ### [Skin Changes](#skin-changes)
 
@@ -2437,6 +2614,7 @@ Cirrhosis can cause nutrient deficiencies that make skin more susceptible to cut
 #### Refs
 * [1] [NIH](/source/nihgov/) «Skin Changes in Cirrhosis» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9257870/>
 * [2]&nbsp;<https://www.mypbcteam.com/resources/thin-skin-and-easy-bruising-are-they-symptoms-of-pbc>
+
 
 ### [Spironolactone](#spironolactone)
 
@@ -2455,6 +2633,7 @@ Cirrhosis can cause nutrient deficiencies that make skin more susceptible to cut
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/spironolactone-oral-route/description/drg-20071534>
 
+
 ### [SRTR](#srtr)
 «The Scientific Registry of Transplant Recipients (SRTR) supports the transplant community with analyses, in an effort to better patient results and experience. Through the evaluation of national data collected by the Organ Procurement and Transplant Network (OPTN) on transplant programs and organ procurement organizations…» — [1,2]
 
@@ -2472,6 +2651,7 @@ The SRTR website provides access to a very detailed group of reports and tools t
 
 Also owns: <https://srtr.org>
 
+
 ### [Stanford KPD](#stanford-kpd)
 
 «StanfordKPD is a platform for kidney paired donation (KPD). It allows hospitals to store patient and donor information and find matches using an intelligent matching algorithm.» — [1]
@@ -2482,6 +2662,7 @@ Also owns: <https://srtr.org>
 #### Refs
 
 * [1]&nbsp;<https://stanfordkpd.org>
+
 
 ### [Steatotic Liver Disease](#steatotic-liver-disease)
 
@@ -2498,12 +2679,14 @@ Also owns: <https://srtr.org>
 * [3] [NIH](/source/nihgov/) «Nonalcoholic Fatty Liver Disease and Obesity Treatment» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6770992/>
 * [4] [Mayo Clinic](/source/mayoclinicorg/) «Fatty liver disease (MASLD) diet» — <https://www.mayoclinic.org/diseases-conditions/fatty-liver-disease-masld/in-depth/fatty-liver-disease-masld-diet/art-20588469>
 
+
 ### [St. Mary's Reno](#st-marys-reno)
 
 * _Category:_ [Other](/others#st-marys-reno), [∀](/topics#st-marys-reno)
 
 #### Refs
 * [1] <https://saintmarysreno.com>
+
 
 ### [TACE](#tace)
 «Transarterial chemoembolization (TACE) places chemotherapy and synthetic materials called embolic agents into a blood vessel feeding a cancerous tumor to cut off the tumor's blood supply and trap the chemotherapy within the tumor. It is most often used to treat liver cancer but may also be used in patients whose cancer has spread to other areas of the body. Chemoembolization may be used as a standalone treatment or in combination with surgery, ablation, chemotherapy or radiation therapy.» — [1]
@@ -2517,6 +2700,7 @@ Also owns: <https://srtr.org>
 * [1] [RadiologyInfo.org](/source/radiologyinfoorg/) — <https://www.radiologyinfo.org/en/info/chemoembol>
 * [2]&nbsp;<https://www.massgeneral.org/interventional-radiology/treatments-and-services/y-90>
 * [3]&nbsp;<https://www.columbiaradiology.org/patients/services/interventional-radiology/y90-treatment-radioembolization>
+
 
 ### [Tacrolimus](#tacrolimus)
 «Tacrolimus is a very powerful immunosuppressant that prevents rejection of transplanted organs.» — [2]
@@ -2539,6 +2723,7 @@ Also owns: <https://srtr.org>
 * [3] [NIH](/source/nihgov/) «Tacrolimus» — <https://www.ncbi.nlm.nih.gov/books/NBK544318/>
 * [4] <https://www.envarsusxr.com/why-envarsus-xr>
 
+
 ### [Tacrolimus Skin Cancer](#tacrolimus-skin-cancer)
 
 «Tacrolimus is a potent immunosuppressant used in liver transplants that significantly increases the risk of skin cancer—often by 10- to 30-fold—due to suppressed immune surveillance. Risk is linked to cumulative exposure, with higher doses in the first year increasing cancer likelihood. Regular dermatological monitoring is vital» — [1]
@@ -2548,6 +2733,7 @@ Also owns: <https://srtr.org>
 #### Refs
 * [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(22)00129-0/fulltext>
 
+
 ### [Tacrolimus vs. CellCept](#tacrolimus-vs-cellcept)
 «Tacrolimus (a calcineurin inhibitor) is generally more potent at preventing acute rejection, while CellCept is often better tolerated with fewer metabolic side effects» — [AI]
 
@@ -2556,12 +2742,14 @@ Also owns: <https://srtr.org>
 #### Refs
 * [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(22)03862-X/fulltext>
 
+
 ### [Tacrolimus-induced Ascites](#tacrolimus-induced-ascites)
 
 * _Category:_ [Condition](/conditions#tacrolimus-induced-ascites), [∀](/topics#tacrolimus-induced-ascites)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Tacrolimus-induced Ascites after Liver Transplant» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6390981/>
+
 
 ### [Tattoos](#tattoos)
 
@@ -2575,6 +2763,7 @@ Also owns: <https://srtr.org>
 * [1]&nbsp;<https://www.theguardian.com/fashion/2018/jun/18/tattoo-health-warning-for-people-with-weakened-immune-systems>
 * [2]&nbsp;<https://www.transplantunwrapped.org/additional-topics-1/tattoos-and-piercings>
 
+
 ### [Thoracentesis](#thoracentesis)
 
 Thoracentesis is a procedure that a provider uses to drain extra fluid from around the lungs (pleural space) with a needle. It’s used to test the fluid for infection or other illnesses and to relieve chest pressure that makes it tough to breathe. Thoracentesis is a short, low-risk procedure done while you’re awake.
@@ -2583,6 +2772,7 @@ Thoracentesis is a procedure that a provider uses to drain extra fluid from arou
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/24254-thoracentesis>
+
 
 ### [Thrombocytopenia](#thrombocytopenia)
 
@@ -2593,6 +2783,7 @@ Thoracentesis is a procedure that a provider uses to drain extra fluid from arou
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/thrombocytopenia/symptoms-causes/syc-20378293>
+
 
 ### [Tinnitus](#tinnitus)
 
@@ -2605,6 +2796,7 @@ Thoracentesis is a procedure that a provider uses to drain extra fluid from arou
 
 
 <span class='topic-arrow' >[&rarr;](/topic/tips/)</span>
+
 
 ### [TIPS](#tips)
 
@@ -2626,12 +2818,14 @@ Transjugular intrahepatic portosystemic shunt (TIPS) is a procedure to create a 
 * [6] [UF Health](/source/medicineufledu/) — <https://gastroliver.medicine.ufl.edu/hepatology/for-patients/tips-shunt/>
 * [7] [UF Health](/source/medicineufledu/) — <https://gastroliver.medicine.ufl.edu/files/2012/07/TIPS1.jpg>
 
+
 ### [Topical Tacrolimus](#topical-tacrolimus)
 
 * _Category:_ [Treatment](/treatments#topical-tacrolimus), [∀](/topics#topical-tacrolimus)
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/tacrolimus-topical-route/description/drg-20068159>
+
 
 ### [Tramadol](#tramadol)
 
@@ -2648,6 +2842,7 @@ Transjugular intrahepatic portosystemic shunt (TIPS) is a procedure to create a 
 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/tramadol-oral-route/description/drg-20068050>
 
+
 ### [Transjugular Liver Biopsy](#transjugular-liver-biopsy)
 
 «An interventional radiologist uses ultrasound and X-rays to puncture the jugular vein and advance a small sheath into the vein draining the liver (hepatic vein). Through the sheath, a biopsy needle is passed through the vein wall and into the surrounding liver tissue to obtain samples. By using this technique, any bleeding that occurs from the biopsy will bleed into the hepatic vein, meaning no loss of blood by the patient.» — [1]
@@ -2659,6 +2854,7 @@ Apparently the approach can also be used to check the Portal Vein blood pressure
 #### Refs
 * [1] — <https://www.uclahealth.org/medical-services/radiology/interventional-radiology/treatments-procedures/transjugular-liver-biopsy>
 
+
 ### [Transplant Age](#transplant-age)
 «There is no strict, universal maximum age for a liver transplant, as candidacy is based on physiological, not chronological, age. » — AI Summary
 
@@ -2666,6 +2862,7 @@ Apparently the approach can also be used to check the Portal Vein blood pressure
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «The Elderly Liver Transplant Recipient: A Call for Caution» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC1421173/>
+
 
 ### [Transplant Blood Type Compatibility](#transplant-blood-type-compatibility)
 
@@ -2680,11 +2877,13 @@ Blood types 'O' and 'B' are the rarer organs when Rh factor is removed (e.g. see
 * [2] [NIH](/source/nihgov/) «Liver Transplantation Across Rh Blood 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC1852383/>
 * [3] «Frequently Asked Questions For Waitlisted Patients» — <https://www.medstarhealth.org/-/media/project/mho/medstar/services/pdf/mgti-info-for-waitlisted-patients-revised-12-9-14.pdf>
 
+
 ### [Transplant Games](#transplant-games)
 
 * <https://www.transplantgamesofamerica.org>
 
 * _Category:_ [Transplant](/transplants#transplant-games), [∀](/topics#transplant-games)
+
 
 ### [Transplant Gender Correlations](#transplant-gender-correlations)
 
@@ -2694,6 +2893,7 @@ Blood types 'O' and 'B' are the rarer organs when Rh factor is removed (e.g. see
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Organ transplantation and gender differences: a paradigmatic example of intertwining between biological and sociocultural determinants» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4964018/>
+
 
 ### [Transplant House](#transplant-house)
 
@@ -2705,6 +2905,7 @@ Blood types 'O' and 'B' are the rarer organs when Rh factor is removed (e.g. see
 * [1] <https://transplanthouse.org>
 
 <span class='topic-arrow' >[&rarr;](/topic/transplant-survival-benefit/)</span>
+
 
 ### [Transplant Survival Benefit](#transplant-survival-benefit)
 
@@ -2723,6 +2924,7 @@ The benefits of a transplant as a treatment for liver dysfunction depend on the 
 * [2]&nbsp;<https://ars.els-cdn.com/content/image/1-s2.0-S160061352203550X-gr3_lrg.jpg>
 * [3] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/meld-score-liver-disease/about/pac-20590545>
 
+
 ### [TriClip](#triclip)
 
 «A tricuspid valve clip (commonly known as the TriClip TEER device) is a minimally invasive treatment for severe tricuspid regurgitation (leaky valve).» — [1]
@@ -2732,6 +2934,7 @@ The benefits of a transplant as a treatment for liver dysfunction depend on the 
 
 #### Refs
 * [1] [Yale Medicine](/source/yalemedicineorg/) — <https://www.yalemedicine.org/news/new-minimally-invasive-procedure-can-fix-your-hearts-tricuspid-valve>
+
 
 ### [Triphasic CT Scan](#triphasic-ct-scan)
 
@@ -2749,12 +2952,14 @@ It involves a dedicated late arterial phase, portal venous phase and delayed pha
 * [1] «Diagnostic Accuracy of Triphasic CT Scan» — <https://jpmsonline.com/article/diagnostic-accuracy-of-triphasic-ct-scan-in-differentiating-malignant-from-benign-focal-liver-lesion-by-taking-histopathology-as-gold-standard-in-cirrhotic-patients-a-systematic-review-and-meta-analysis-867/>
 * [2] [Radiopaedia](/source/radiopaediaorg/) «CT triple-phase liver (protocol)» — <https://radiopaedia.org/articles/ct-triple-phase-liver-protocol?lang=us>
 
+
 ### [Turmeric](#turmeric)
 
 * _Category:_ [Anatomy](/anatomies#turmeric), [∀](/topics#turmeric)
 
 #### Refs
 * [1] <https://www.ynhhs.org/articles/supplements-liver-damage >
+
 
 ### [uACR](#uacr)
 
@@ -2775,12 +2980,14 @@ So if you have:
 * [1] [NKF](/source/kidneyorg/) — <https://www.kidney.org/kidney-failure-risk-factor-urine-albumin-creatinine-ratio-uacr>
 * [2]&nbsp;<https://www.mdapp.co/albumin-creatinine-ratio-calculator-461/>
 
+
 ### [Umbilical Hernia](#umbilical-hernia)
 
 * _Category:_ [Condition](/conditions#umbilical-hernia), [∀](/topics#umbilical-hernia)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/umbilical-hernia>
+
 
 ### [UNOS](#unos)
 «United Network for Organ Sharing (UNOS) manages the transplant system for the United States.» — [2]
@@ -2792,12 +2999,14 @@ So if you have:
 * [1] [UNOS](/source/unosorg/) — <https://unos.org>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/unos>
 
+
 ### [UNOS Regions](#unos-regions)
 
 * _Category:_ [Transplant](/transplants#unos-regions), [∀](/topics#unos-regions)
 
 #### Refs
 * [1] [HRSA](/source/hrsagov/) — <https://www.hrsa.gov/optn/about/governance/regions>
+
 
 ### [URS](#urs)
 
@@ -2808,6 +3017,7 @@ So if you have:
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/16213-ureteroscopy>
+
 
 ### [Ursodiol](#ursodiol)
 Ursodiol is a bile thinner that helps your body recover from the removal of the gallbladder.
@@ -2822,6 +3032,7 @@ Ursodiol is a bile thinner that helps your body recover from the removal of the 
 #### Refs
 
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a699047.html>
+
 
 ### [Valcyte](#valcyte)
 
@@ -2844,6 +3055,7 @@ Ursodiol is a bile thinner that helps your body recover from the removal of the 
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/valganciclovir-oral-route/description/drg-20066642>
 * [2] <https://clinicalinfo.hiv.gov/en/drugs/valganciclovir-hydrochloride/patient>
 
+
 ### [Vein Mapping](#vein-mapping)
 
 «Vein mapping uses ultrasound imaging to see inside your blood vessels. This test uses the images to create a map of your arteries and veins and any blockages in them. Your provider may order a vein mapping test before medical procedures or to check for health conditions that affect your blood vessels» — [1]
@@ -2856,6 +3068,7 @@ Ursodiol is a bile thinner that helps your body recover from the removal of the 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) «Arterial & Venous Mapping» — <https://my.clevelandclinic.org/health/diagnostics/17607-arterial--venous-mapping>
 * [2] <https://www.accuvein.com>
+
 
 ### [Veltassa](#veltassa)
 
@@ -2872,6 +3085,7 @@ Veltassa is used in adults to treat hyperkalemia (high levels of potassium in yo
 
 #### Refs
 * [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/veltassa.html>
+
 
 ### [Viral Hepatitis](#viral-hepatitis)
 
@@ -2890,6 +3104,7 @@ Hepatitis C is normally curable (95%+ success rate [2]).  It is also likely to b
 * [3] [CDC](/source/cdcgov/) «Treatment of Hepatitis C» — <https://www.cdc.gov/hepatitis-c/treatment/index.html>
 * [4] [Mayo Clinic](/source/mayoclinicorg/) «Entecavir» — <https://www.mayoclinic.org/drugs-supplements/entecavir-oral-route/description/drg-20063656>
 
+
 ### [Vivitrol](#vivitrol)
 
 «Vivitrol is a long-acting injectable form of naltrexone, which is a medication used to treat two substance use disorders - opioid use disorder and alcohol use disorder (alcoholism). Vivitrol is used as part of a treatment program. It helps prevent people with alcohol or opioid dependence from feeling like they need to use these substances.» — [2]
@@ -2906,6 +3121,7 @@ Hepatitis C is normally curable (95%+ success rate [2]).  It is also likely to b
 * [1]&nbsp;<https://www.vivitrol.com/>
 * [2] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/vivitrol.html>
 
+
 ### [XIAFLEX](#xiaflex)
 
 «XIAFLEX is an FDA-approved nonsurgical injectable treatment for adults with Dupuytren’s contracture when a “cord” can be felt.» — [1]
@@ -2920,6 +3136,7 @@ Hepatitis C is normally curable (95%+ success rate [2]).  It is also likely to b
 #### Refs
 
 * [1]&nbsp;<https://dupuytrens-contracture.xiaflex.com/patient/about-xiaflex/>
+
 
 ### [Xifaxan](#xifaxan)
 Rifaximin (tradename Xifaxan) treats traveler's diarrhea and irritable bowel syndrome by stopping the growth of the bacteria that cause diarrhea. Rifaximin treats hepatic encephalopathy by stopping the growth of bacteria that produce toxins and that may worsen liver disease.
@@ -2940,4 +3157,5 @@ Xifaxan is now available as a generic (Rifaxamin) in Canada.  The patent protect
 * [3]&nbsp;<https://www.canadianmedcenter.com/drug/xifaxan>
 * [4]&nbsp;<https://www.canadapharmacy.com/products/xifaxan>
 * [5] [Drugs.com](/source/drugscom/) «Drug Interactions • Rifaximin» — <https://www.drugs.com/drug-interactions/rifaximin,xifaxan-index.html>
+
 

@@ -424,16 +424,30 @@ for key in sorted(found_categories):
                 print(f"|[{subsection3_key} &darr;](#{subsection3_slug})|{"; ".join(relevant_values)}|",  file=outfile_table_file)
 
             subsection3_text = value['text'].rstrip("\r\n")
+            subsection3_text_out = ""
+            for line_num, line in enumerate(subsection3_text.splitlines(), start=1):
+                match3 = re.match(pattern3_keywordbullet, line)
+                if match3:
+                    keyword = make_anchor_name(match3.group(1))
+                    text_after : str = line[match3.end():]
+                    if keyword == 'category':
+                        print("   * Transform Found KeywordBullet Info:", subsection3, keyword, text_after,  file=sys.stderr)
+                        subsection3_text_out += line+"\n"
+                    else:
+                        subsection3_text_out += line+"\n"
+                else:
+                    subsection3_text_out += line+"\n"
+
             print(content_spacer, file=outfile_content_file)
             print(f"### [{subsection3_key}](#{subsection3_slug})",  file=outfile_content_file)
             # print(f"<h3>{subsection3_key}</h3>", file=outfile_drug_content_file)
-            print(subsection3_text,  file=outfile_content_file)
+            print(subsection3_text_out, file=outfile_content_file)
 
             if 'topic-page' in value:
                 print(f"TopicPage: {key}#{key_count} • {subsection}:  {subsection3_slug} ",  file=sys.stderr)
                 outfile_entry = f"{topics_entries_includes_filepath}/{subsection3_slug}__entry.txt"
                 with open(outfile_entry, "w", encoding="utf-8") as outfile_entry_file:
-                    print(subsection3_text,  file=outfile_entry_file)
+                    print(subsection3_text_out,  file=outfile_entry_file)
 
 
 ## Rewrite the source file
