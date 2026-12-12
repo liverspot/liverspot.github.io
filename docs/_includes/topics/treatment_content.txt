@@ -109,6 +109,18 @@ The techniques employed are typically adapted depending on specific portosystemi
 
 
 
+### [ICU](#icu)
+
+«The intensive care unit (ICU) is a unit in hospitals that provides round-the-clock monitoring and treatment for people with serious illnesses or injuries.» — [1]
+
+* _Alternate Names:_ Intensive Care Unit
+* _Category:_ [Treatment](/treatments#icu), [∀](/topics#icu)
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/articles/icu-intensive-care-unit>
+
+
+
 ### [Immunosuppressant](#immunosuppressant)
 «Immunosuppressants are drugs or medicines that lower the body's ability to reject a transplanted organ. Another term for these drugs is anti-rejection drugs.» — [5]
 
@@ -175,6 +187,17 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 * [1]&nbsp;<https://starship.org.nz/guidelines/gastrostomy-transgastric-jejunal-jejunal-tube-care/>
 * [2] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/ency/patientinstructions/000181.htm>
 * [3] [CHOP](/source/chopedu/) — <https://www.chop.edu/treatments/jejunostomy-tubes>
+
+
+
+### [Lactulose vs. Miralax](#lactulose-vs-miralax)
+
+«Hepatic encephalopathy (HE) is a complex neuropsychiatric syndrome associated with liver failure and/or portal systemic shunting. Polyethylene glycol (PEG) electrolyte solution is a commonly used for catharsis of gut, which has been demonstrated to relieve HE in a number of randomized controlled trials. The aim of this paper was to evaluate the comparative efficacy and safety of PEG with lactulose for current HE treatment» — [1]
+
+* _Category:_ [Treatment](/treatments#lactulose-vs-miralax), [∀](/topics#lactulose-vs-miralax)
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Comparative Effectiveness and Safety of Polyethylene Glycol Electrolyte Solution Versus Lactulose for Treatment of Hepatic Encephalopathy» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8647701/>
 
 
 
@@ -251,6 +274,15 @@ Magnetic resonance imaging (MRI) is a type of diagnostic test that can create de
 
 
 
+### [Osmolite](#osmolite)
+
+* _Category:_ [Treatment](/treatments#osmolite), [∀](/topics#osmolite)
+
+#### Refs
+* [1] <https://www.amazon.com/Osmolite-Unflavored-High-Protein-High-Calorie-Nutrition/dp/B002C5YLG0>
+
+
+
 ### [Paracentesis](#paracentesis)
 
 «Paracentesis is the process of draining water from the abdominal cavity. A long needle is inserted into a pocket of water (commonly found through ultrasound) and the water drained into vacuum bottles. With severe ascites, several liters can be removed. Beyond the comfort from draining excess water, the fluid can be analyzed for infections or other causes.» — [3]
@@ -277,6 +309,20 @@ Magnetic resonance imaging (MRI) is a type of diagnostic test that can create de
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/percutaneous-nephrolithotomy/about/pac-20385051>
 
+
+
+
+### [POLST](#polst)
+
+The California POLST (Physician Orders for Life-Sustaining Treatment) is an augmentation to DNR and other medical directives.
+
+«Physician Orders for Life-Sustaining Treatment (POLST) is a form that gives seriously-ill patients more control over their treatment during a medical crisis or at the end of life, including CPR, ventilation/intubation, scope of interventions, and tube feeding.» — [1]
+
+* _Alternate Names:_ Physician Orders for Life-Sustaining Treatment
+* _Category:_ [Treatment](/treatments#polst), [∀](/topics#polst)
+
+#### Refs
+* [1] <https://capolst.org>
 
 
 
@@ -321,6 +367,16 @@ Magnetic resonance imaging (MRI) is a type of diagnostic test that can create de
 
 
 
+### [Tacrolimus vs. CellCept](#tacrolimus-vs-cellcept)
+«Tacrolimus (a calcineurin inhibitor) is generally more potent at preventing acute rejection, while CellCept is often better tolerated with fewer metabolic side effects» — [AI]
+
+* _Category:_ [Treatment](/treatments#tacrolimus-vs-cellcept), [∀](/topics#tacrolimus-vs-cellcept)
+
+#### Refs
+* [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(22)03862-X/fulltext>
+
+
+
 ### [Thoracentesis](#thoracentesis)
 
 Thoracentesis is a procedure that a provider uses to drain extra fluid from around the lungs (pleural space) with a needle. It’s used to test the fluid for infection or other illnesses and to relieve chest pressure that makes it tough to breathe. Thoracentesis is a short, low-risk procedure done while you’re awake.
@@ -351,6 +407,15 @@ Transjugular intrahepatic portosystemic shunt (TIPS) is a procedure to create a 
 * [5] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/ency/images/ency/fullsize/21742.jpg>
 * [6] [UF Health](/source/medicineufledu/) — <https://gastroliver.medicine.ufl.edu/hepatology/for-patients/tips-shunt/>
 * [7] [UF Health](/source/medicineufledu/) — <https://gastroliver.medicine.ufl.edu/files/2012/07/TIPS1.jpg>
+
+
+
+### [Topical Tacrolimus](#topical-tacrolimus)
+
+* _Category:_ [Treatment](/treatments#topical-tacrolimus), [∀](/topics#topical-tacrolimus)
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/tacrolimus-topical-route/description/drg-20068159>
 
 
 

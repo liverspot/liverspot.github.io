@@ -3,5 +3,7 @@
 #creatinine, 
 #gallbladder, 
 #hla, 
+#liver-pain, 
+#pink-cloud, 
 #scar-tissue, 
 #transplant-blood-type-compatibility, 

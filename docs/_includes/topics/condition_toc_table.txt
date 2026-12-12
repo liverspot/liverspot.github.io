@@ -15,6 +15,7 @@
 |[Decompensated Cirrhosis &darr;](#decompensated-cirrhosis) <a id="d"></a>||
 |[Diverticulitis &darr;](#diverticulitis)||
 |[DRESS &darr;](#dress)|Drug Reaction with Eosinophilia and Systemic Symptoms|
+|[Dupuytren's contracture &darr;](#dupuytrens-contracture)||
 |[Dysphagia &darr;](#dysphagia)||
 |[Edema &darr;](#edema) <a id="e"></a>|Oedema|
 |[Encephalitis &darr;](#encephalitis)||
@@ -24,6 +25,7 @@
 |[Esophageal Varices &darr;](#esophageal-varices)||
 |[Foot Drop &darr;](#foot-drop) <a id="f"></a>|Drop Foot|
 |[Gallbladder Cancer &darr;](#gallbladder-cancer) <a id="g"></a>||
+|[Gynecomastia &darr;](#gynecomastia)||
 |[HE &darr;](#he) <a id="h"></a>|Hepatic Encephalopathy; Portosystemic Encephalopathy|
 |[Hemochromatosis &darr;](#hemochromatosis)||
 |[Hepatic hydrothorax &darr;](#hepatic-hydrothorax)|HH|
@@ -53,6 +55,7 @@
 |[Skin Changes &darr;](#skin-changes)||
 |[Steatotic Liver Disease &darr;](#steatotic-liver-disease)|MASLD; MASH; NAFLD; SLD; Fatty Liver Disease|
 |[Tacrolimus Skin Cancer &darr;](#tacrolimus-skin-cancer) <a id="t"></a>||
+|[Tacrolimus-induced Ascites &darr;](#tacrolimus-induced-ascites)||
 |[Thrombocytopenia &darr;](#thrombocytopenia)|Low blood platelet count|
 |[Tinnitus &darr;](#tinnitus)||
 |[Umbilical Hernia &darr;](#umbilical-hernia) <a id="u"></a>||

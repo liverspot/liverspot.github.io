@@ -253,6 +253,15 @@ When these pouches become inflamed, the condition is called diverticulitis. Infl
 
 
 
+### [Dupuytren's contracture](#dupuytrens-contracture)
+
+* _Category:_ [Condition](/conditions#dupuytrens-contracture), [∀](/topics#dupuytrens-contracture)
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Dupuytren's contracture, chronic liver disease and IgA immune complexes» — <https://pubmed.ncbi.nlm.nih.gov/6672504/>
+
+
+
 ### [Dysphagia](#dysphagia)
 Dysphagia is an inability to swallow properly. Food and liquids orally taken can be aspirated (inhaled) and cause pneumonia and other illness.
 
@@ -365,6 +374,18 @@ Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gall
 * [1] [NIH](/source/nihgov/) «Current status of liver transplantation for cholangiocarcinoma» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8790328/>
 
 
+
+
+### [Gynecomastia](#gynecomastia)
+
+«Gynecomastia (guy-nuh-koh-MAS-tee-uh) is an increase in the amount of breast gland tissue in boys or men. An imbalance of the hormones estrogen and testosterone causes it. Gynecomastia can affect one or both breasts, sometimes unevenly.» — [1]
+
+* _Category:_ [Condition](/conditions#gynecomastia), [∀](/topics#gynecomastia)
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/gynecomastia/symptoms-causes/syc-20351793>
+
+<span class='topic-arrow' >[&rarr;](/topic/hcc-ablation/)</span>
 
 
 ### [HE](#he)
@@ -839,6 +860,15 @@ Cirrhosis can cause nutrient deficiencies that make skin more susceptible to cut
 
 #### Refs
 * [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(22)00129-0/fulltext>
+
+
+
+### [Tacrolimus-induced Ascites](#tacrolimus-induced-ascites)
+
+* _Category:_ [Condition](/conditions#tacrolimus-induced-ascites), [∀](/topics#tacrolimus-induced-ascites)
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Tacrolimus-induced Ascites after Liver Transplant» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6390981/>
 
 
 

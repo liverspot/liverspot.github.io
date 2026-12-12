@@ -5,6 +5,9 @@
 
 * _Alternate Names:_ Intensive OutPatient
 
+#### Additional Information
+* _Category:_ [Other](/others#camino-hospital-iop), [∀](/topics#camino-hospital-iop)
+
 #### Refs
 
 * [1]&nbsp;<https://www.elcaminohealth.org/services/mental-health/specialty-programs/addiction-services>
@@ -13,11 +16,14 @@
 
 ### [Corewell Health](#corewell-health)
 
+3535 W. 13 Mile Road Suite 644, Royal Oak, MI 48073
+
+* _Category:_ [Other](/others#corewell-health), [∀](/topics#corewell-health)
+
+#### Refs
 * <https://corewellhealth.org>
 * <https://corewellhealth.org/care-and-specialties/transplant>
 * <https://corewellhealth.org/locations/LOC0000193218/corewell-health-william-beaumont-university-hospital>
-
-3535 W. 13 Mile Road Suite 644, Royal Oak, MI 48073
 
 
 
@@ -27,6 +33,7 @@
 California Pacific Medical Center (CPMC)  
 
 * _Alternate Names:_ California Pacific Medical Center
+* _Category:_ [Other](/others#cpmc), [∀](/topics#cpmc)
 
 #### Refs
 * [1]&nbsp;<https://www.sutterhealth.org/about-us/our-hospitals/california-pacific-medical-center>
@@ -34,32 +41,22 @@ California Pacific Medical Center (CPMC)
 <span class='topic-arrow' >[&rarr;](/topic/creatinine/)</span>
 
 
-### [CYP3A4 inhibitors](#cyp3a4-inhibitors)
-
-«An increase in the serum concentration of tacrolimus can be caused by CYP3A4 inhibitors, such as grapefruit, pomelo, clementine, pomegranate, ginger and turmeric, 〚…〛» — [1]
-
-#### Refs
-* [1] [NIH](/source/nihgov/) «Controversial Interactions of Tacrolimus with Dietary Supplements, Herbs and Food» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9611668/>
-* [2] <https://www.bocsci.com/resources/what-are-cyp3a4-inhibitors-and-examples.html>
-
-
-
 ### [Duncan Mills](#duncan-mills)
 
+* _Category:_ [Other](/others#duncan-mills), [∀](/topics#duncan-mills)
+
+#### Refs
 * <https://duncansmillsvillage.com>
 * <https://duncansmillsvillage.com/directions/>
 
 
 
 
-### [Dupuytren's contracture](#dupuytrens-contracture)
-
-* [1] [NIH](/source/nihgov/) «Dupuytren's contracture, chronic liver disease and IgA immune complexes» — <https://pubmed.ncbi.nlm.nih.gov/6672504/>
-
-
-
 ### [El Camino Car](#el-camino-car)
 
+* _Category:_ [Other](/others#el-camino-car), [∀](/topics#el-camino-car)
+
+#### Refs
 * <https://www.beverlyhillscarclub.com/1969-chevrolet-el-camino-c-4561.htm>
 * <https://bringatrailer.com/wp-content/uploads/2020/10/1969_chevrolet_el_camino_1610759018e4004ffa83572fda1IMG_3657.jpg?w=1790>
 
@@ -67,19 +64,23 @@ California Pacific Medical Center (CPMC)
 
 ### [Erica Storm](#erica-storm)
 
+* _Category:_ [Other](/others#erica-storm), [∀](/topics#erica-storm)
+
+#### Refs
 * <https://www.linkedin.com/in/erica-storm-787597159/>
 
 
 
 ### [Excess Protein](#excess-protein)
 
+* _Category:_ [Other](/others#excess-protein), [∀](/topics#excess-protein)
+
+#### Refs
 * <https://protealpes.com/en/whey-danger-rein-ce-que-dit-la-science/ >
 
 
 
 ### [Gougol](#gougol)
-
-* [1] [Stanford Medicine](/source/medstanfordedu/) — <https://med.stanford.edu/profiles/amir-gougol>
 
 Professional Education
 * Fellowship: UCSF Dept of Gastroenterology (2023) CA
@@ -90,21 +91,23 @@ Professional Education
 * Residency: University of Pittsburgh Medical Center Internal Medicine (2019) PA
 * Medical Education: Tehran University of Medical Sciences (2011) Iran
 
+#### Additional Information
+* _Category:_ [Other](/others#gougol), [∀](/topics#gougol)
+
+#### Refs
+* [1] [Stanford Medicine](/source/medstanfordedu/) — <https://med.stanford.edu/profiles/amir-gougol>
 
 
-### [Gynecomastia](#gynecomastia)
 
-«Gynecomastia (guy-nuh-koh-MAS-tee-uh) is an increase in the amount of breast gland tissue in boys or men. An imbalance of the hormones estrogen and testosterone causes it. Gynecomastia can affect one or both breasts, sometimes unevenly.» — [1]
-
-* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/gynecomastia/symptoms-causes/syc-20351793>
-
-<span class='topic-arrow' >[&rarr;](/topic/hcc-ablation/)</span>
 
 
 ### [Hyper](#hyper)
 
 «Hyper-: Prefix meaning high, beyond, excessive, or above normal,» — [1]
 
+* _Category:_ [Other](/others#hyper), [∀](/topics#hyper)
+
+#### Refs
 * [1] [RxList](/source/rxlistcom/) — <https://www.rxlist.com/hyper-/definition.htm>
 
 
@@ -113,26 +116,10 @@ Professional Education
 
 «Hypo-: Prefix meaning low, under, beneath, down, or below normal, » — [1]
 
-* [1] [RxList](/source/rxlistcom/) — <https://www.rxlist.com/hypo-/definition.htm>
-
-
-
-### [ICU](#icu)
-
-«The intensive care unit (ICU) is a unit in hospitals that provides round-the-clock monitoring and treatment for people with serious illnesses or injuries.» — [1]
-
-* _Alternate Names:_ Intensive Care Unit
+* _Category:_ [Other](/others#hypo), [∀](/topics#hypo)
 
 #### Refs
-* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/articles/icu-intensive-care-unit>
-
-
-
-### [Lactulose vs. Miralax](#lactulose-vs-miralax)
-
-«Hepatic encephalopathy (HE) is a complex neuropsychiatric syndrome associated with liver failure and/or portal systemic shunting. Polyethylene glycol (PEG) electrolyte solution is a commonly used for catharsis of gut, which has been demonstrated to relieve HE in a number of randomized controlled trials. The aim of this paper was to evaluate the comparative efficacy and safety of PEG with lactulose for current HE treatment» — [1]
-
-* [1] [NIH](/source/nihgov/) «Comparative Effectiveness and Safety of Polyethylene Glycol Electrolyte Solution Versus Lactulose for Treatment of Hepatic Encephalopathy» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8647701/>
+* [1] [RxList](/source/rxlistcom/) — <https://www.rxlist.com/hypo-/definition.htm>
 
 
 
@@ -141,6 +128,9 @@ Professional Education
 <span style="float:right; padding-left:6px"><img src="/images/image_5980_w160h160.png" height="64" width="64"></span>
 «Welcome! LiverSpot is a community for people with a diseased liver, kidney, heart, lung, or other organ (“OrganSpot”) who want to provide knowledge and support to each other.»
 
+* _Category:_ [Other](/others#liverspotorg), [∀](/topics#liverspotorg)
+
+#### Refs
 * [1] <https://liverspot.org>
 
 
@@ -150,28 +140,18 @@ Professional Education
 
 This is the world The Liver Circle, Inc. (TLC) is building.  We're more than an organization; we're a vital connection for patients, advocates, and medical professionals. We elevate the conversation around liver health and organ donation from the ordinary to the extraordinary, ensuring no one faces this journey alone.» — [1]
 
+* _Category:_ [Other](/others#liver-circle), [∀](/topics#liver-circle)
+
+#### Refs
 * [1] <https://www.thelivercircle.org>
-
-
-
-### [Liver Pain](#liver-pain)
-* [1] <https://www.carygastro.com/blog/what-are-the-possible-causes-of-liver-pain>
-
-
-
-
-
-
-### [Liver Spots](#liver-spots)
-
-«Liver spots are patches of darker skin. They vary in size from about a tenth of an inch (one-quarter centimeter) to half an inch (one centimeter) across. They often show up on skin areas that have sun exposure, such as your face, hands or arms.» — [1]
-
-* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21723-liver-spots>
 
 
 
 ### [Medical Marijuana](#medical-marijuana)
 
+* _Category:_ [Other](/others#medical-marijuana), [∀](/topics#medical-marijuana)
+
+#### Refs
 * [1] <https://disa.com/marijuana-legality-by-state/>
 
 
@@ -193,66 +173,25 @@ Possible treats that the medical team might like and appreciate from patients in
 * Jelly Belly Sours Mix 5 Flavors Jelly Beans
 * Jelly Belly Fruit Bowl Jelly Beans, Assorted Fruit Flavors, 9.8-oz
 
-
-
-### [Osmolite](#osmolite)
-
-* [1] <https://www.amazon.com/Osmolite-Unflavored-High-Protein-High-Calorie-Nutrition/dp/B002C5YLG0>
-
-
-
-### [Pink Cloud](#pink-cloud)
-
-* [1] [Healthline](/source/healthlinecom/) — <https://www.healthline.com/health/pink-cloud>
-
-
-
-### [POLST](#polst)
-
-The California POLST (Physician Orders for Life-Sustaining Treatment) is an augmentation to DNR and other medical directives.
-
-«Physician Orders for Life-Sustaining Treatment (POLST) is a form that gives seriously-ill patients more control over their treatment during a medical crisis or at the end of life, including CPR, ventilation/intubation, scope of interventions, and tube feeding.» — [1]
-
-* _Alternate Names:_ Physician Orders for Life-Sustaining Treatment
-
-#### Refs
-* [1] <https://capolst.org>
+#### Additional Information
+* _Category:_ [Other](/others#nurse-treats), [∀](/topics#nurse-treats)
 
 
 
 ### [Recteq](#recteq)
 
-* <https://www.recteq.com/>
+* _Category:_ [Other](/others#recteq), [∀](/topics#recteq)
+
+#### Refs
+* [1] <https://www.recteq.com/>
 
 
 
 ### [St. Mary's Reno](#st-marys-reno)
 
-* <https://saintmarysreno.com>
+* _Category:_ [Other](/others#st-marys-reno), [∀](/topics#st-marys-reno)
 
-
-
-### [Tacrolimus vs. CellCept](#tacrolimus-vs-cellcept)
-«Tacrolimus (a calcineurin inhibitor) is generally more potent at preventing acute rejection, while CellCept is often better tolerated with fewer metabolic side effects» — [AI]
-
-* [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(22)03862-X/fulltext>
-
-
-
-### [Tacrolimus-induced Ascites](#tacrolimus-induced-ascites)
-
-* [1] [NIH](/source/nihgov/) «Tacrolimus-induced Ascites after Liver Transplant» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6390981/>
-
-
-
-### [Topical Tacrolimus](#topical-tacrolimus)
-
-* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/tacrolimus-topical-route/description/drg-20068159>
-
-
-
-### [Turmeric](#turmeric)
-
-* [1] <https://www.ynhhs.org/articles/supplements-liver-damage >
+#### Refs
+* [1] <https://saintmarysreno.com>
 
 

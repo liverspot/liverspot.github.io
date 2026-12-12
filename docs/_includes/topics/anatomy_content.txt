@@ -44,6 +44,18 @@
 
 
 
+### [CYP3A4 inhibitors](#cyp3a4-inhibitors)
+
+«An increase in the serum concentration of tacrolimus can be caused by CYP3A4 inhibitors, such as grapefruit, pomelo, clementine, pomegranate, ginger and turmeric, 〚…〛» — [1]
+
+* _Category:_ [Anatomy](/anatomies#cyp3a4-inhibitors), [∀](/topics#cyp3a4-inhibitors)
+
+#### Refs
+* [1] [NIH](/source/nihgov/) «Controversial Interactions of Tacrolimus with Dietary Supplements, Herbs and Food» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9611668/>
+* [2] <https://www.bocsci.com/resources/what-are-cyp3a4-inhibitors-and-examples.html>
+
+
+
 ### [Gallbladder](#gallbladder)
 
 « gallbladder attached to the donor liver will be detached to ensure that it does not cause problems with your new liver, and your gallbladder will also be removed. » — [1]
@@ -95,6 +107,38 @@
 
 
 
+### [Liver Pain](#liver-pain)
+ 
+* _Category:_ [Anatomy](/anatomies#liver-pain), [∀](/topics#liver-pain)
+
+#### Refs
+[1] <https://www.carygastro.com/blog/what-are-the-possible-causes-of-liver-pain>
+
+
+
+
+
+
+### [Liver Spots](#liver-spots)
+
+«Liver spots are patches of darker skin. They vary in size from about a tenth of an inch (one-quarter centimeter) to half an inch (one centimeter) across. They often show up on skin areas that have sun exposure, such as your face, hands or arms.» — [1]
+
+* _Category:_ [Anatomy](/anatomies#liver-spots), [∀](/topics#liver-spots)
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21723-liver-spots>
+
+
+
+### [Pink Cloud](#pink-cloud)
+
+* _Category:_ [Anatomy](/anatomies#pink-cloud), [∀](/topics#pink-cloud)
+
+#### Refs
+* [1] [Healthline](/source/healthlinecom/) — <https://www.healthline.com/health/pink-cloud>
+
+
+
 ### [Scar Tissue](#scar-tissue)
 
 Scar tissue reaches approximately 50% of original skin strength at 6 weeks and up to 80% at 3 months, but it never regains the full elasticity or strength of uninjured skin. — [1]
@@ -118,5 +162,14 @@ Blood types 'O' and 'B' are the rarer organs when Rh factor is removed (e.g. see
 * [1] <https://www.medscape.com/viewarticle/414309?form=fpf>
 * [2] [NIH](/source/nihgov/) «Liver Transplantation Across Rh Blood 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC1852383/>
 * [3] «Frequently Asked Questions For Waitlisted Patients» — <https://www.medstarhealth.org/-/media/project/mho/medstar/services/pdf/mgti-info-for-waitlisted-patients-revised-12-9-14.pdf>
+
+
+
+### [Turmeric](#turmeric)
+
+* _Category:_ [Anatomy](/anatomies#turmeric), [∀](/topics#turmeric)
+
+#### Refs
+* [1] <https://www.ynhhs.org/articles/supplements-liver-damage >
 
 

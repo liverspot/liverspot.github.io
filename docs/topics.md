@@ -504,6 +504,9 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 * _Alternate Names:_ Intensive OutPatient
 
+#### Additional Information
+* _Category:_ [Other](/others#camino-hospital-iop), [∀](/topics#camino-hospital-iop)
+
 #### Refs
 
 * [1]&nbsp;<https://www.elcaminohealth.org/services/mental-health/specialty-programs/addiction-services>
@@ -591,11 +594,14 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 
 ### [Corewell Health](#corewell-health)
 
+3535 W. 13 Mile Road Suite 644, Royal Oak, MI 48073
+
+* _Category:_ [Other](/others#corewell-health), [∀](/topics#corewell-health)
+
+#### Refs
 * <https://corewellhealth.org>
 * <https://corewellhealth.org/care-and-specialties/transplant>
 * <https://corewellhealth.org/locations/LOC0000193218/corewell-health-william-beaumont-university-hospital>
-
-3535 W. 13 Mile Road Suite 644, Royal Oak, MI 48073
 
 
 ### [CostPlus](#costplus)
@@ -612,6 +618,7 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 California Pacific Medical Center (CPMC)  
 
 * _Alternate Names:_ California Pacific Medical Center
+* _Category:_ [Other](/others#cpmc), [∀](/topics#cpmc)
 
 #### Refs
 * [1]&nbsp;<https://www.sutterhealth.org/about-us/our-hospitals/california-pacific-medical-center>
@@ -661,6 +668,8 @@ California Pacific Medical Center (CPMC)
 ### [CYP3A4 inhibitors](#cyp3a4-inhibitors)
 
 «An increase in the serum concentration of tacrolimus can be caused by CYP3A4 inhibitors, such as grapefruit, pomelo, clementine, pomegranate, ginger and turmeric, 〚…〛» — [1]
+
+* _Category:_ [Anatomy](/anatomies#cyp3a4-inhibitors), [∀](/topics#cyp3a4-inhibitors)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Controversial Interactions of Tacrolimus with Dietary Supplements, Herbs and Food» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9611668/>
@@ -767,12 +776,18 @@ A Donor Service Area (DSA) is a smaller portion of a UNOS Region in which organs
 
 ### [Duncan Mills](#duncan-mills)
 
+* _Category:_ [Other](/others#duncan-mills), [∀](/topics#duncan-mills)
+
+#### Refs
 * <https://duncansmillsvillage.com>
 * <https://duncansmillsvillage.com/directions/>
 
 
 ### [Dupuytren's contracture](#dupuytrens-contracture)
 
+* _Category:_ [Condition](/conditions#dupuytrens-contracture), [∀](/topics#dupuytrens-contracture)
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Dupuytren's contracture, chronic liver disease and IgA immune complexes» — <https://pubmed.ncbi.nlm.nih.gov/6672504/>
 
 ### [DXA scan](#dxa-scan)
@@ -843,6 +858,9 @@ Or more simply, expressing in percent of 100:
 
 ### [El Camino Car](#el-camino-car)
 
+* _Category:_ [Other](/others#el-camino-car), [∀](/topics#el-camino-car)
+
+#### Refs
 * <https://www.beverlyhillscarclub.com/1969-chevrolet-el-camino-c-4561.htm>
 * <https://bringatrailer.com/wp-content/uploads/2020/10/1969_chevrolet_el_camino_1610759018e4004ffa83572fda1IMG_3657.jpg?w=1790>
 
@@ -893,6 +911,9 @@ Or more simply, expressing in percent of 100:
 
 ### [Erica Storm](#erica-storm)
 
+* _Category:_ [Other](/others#erica-storm), [∀](/topics#erica-storm)
+
+#### Refs
 * <https://www.linkedin.com/in/erica-storm-787597159/>
 
 ### [ESLD](#esld)
@@ -950,6 +971,9 @@ Everolimus works by interfering with the growth of cancer cells, which are event
 
 ### [Excess Protein](#excess-protein)
 
+* _Category:_ [Other](/others#excess-protein), [∀](/topics#excess-protein)
+
+#### Refs
 * <https://protealpes.com/en/whey-danger-rein-ce-que-dit-la-science/ >
 
 ### [Expanded Criteria Donor](#expanded-criteria-donor)
@@ -1136,8 +1160,6 @@ Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gall
 
 ### [Gougol](#gougol)
 
-* [1] [Stanford Medicine](/source/medstanfordedu/) — <https://med.stanford.edu/profiles/amir-gougol>
-
 Professional Education
 * Fellowship: UCSF Dept of Gastroenterology (2023) CA
 * Fellowship: University of Pittsburgh Medical Center Division of Gastroenterology (2022) PA
@@ -1147,10 +1169,21 @@ Professional Education
 * Residency: University of Pittsburgh Medical Center Internal Medicine (2019) PA
 * Medical Education: Tehran University of Medical Sciences (2011) Iran
 
+#### Additional Information
+* _Category:_ [Other](/others#gougol), [∀](/topics#gougol)
+
+#### Refs
+* [1] [Stanford Medicine](/source/medstanfordedu/) — <https://med.stanford.edu/profiles/amir-gougol>
+
+
+
 ### [Gynecomastia](#gynecomastia)
 
 «Gynecomastia (guy-nuh-koh-MAS-tee-uh) is an increase in the amount of breast gland tissue in boys or men. An imbalance of the hormones estrogen and testosterone causes it. Gynecomastia can affect one or both breasts, sometimes unevenly.» — [1]
 
+* _Category:_ [Condition](/conditions#gynecomastia), [∀](/topics#gynecomastia)
+
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/gynecomastia/symptoms-causes/syc-20351793>
 
 <span class='topic-arrow' >[&rarr;](/topic/hcc-ablation/)</span>
@@ -1320,6 +1353,9 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 «Hyper-: Prefix meaning high, beyond, excessive, or above normal,» — [1]
 
+* _Category:_ [Other](/others#hyper), [∀](/topics#hyper)
+
+#### Refs
 * [1] [RxList](/source/rxlistcom/) — <https://www.rxlist.com/hyper-/definition.htm>
 
 ### [Hyperbilirubinemia](#hyperbilirubinemia)
@@ -1335,6 +1371,9 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 «Hypo-: Prefix meaning low, under, beneath, down, or below normal, » — [1]
 
+* _Category:_ [Other](/others#hypo), [∀](/topics#hypo)
+
+#### Refs
 * [1] [RxList](/source/rxlistcom/) — <https://www.rxlist.com/hypo-/definition.htm>
 
 ### [Hypoalbuminemia](#hypoalbuminemia)
@@ -1392,6 +1431,7 @@ In hyponatremia, one or more factors cause the sodium in the body to be diluted.
 «The intensive care unit (ICU) is a unit in hospitals that provides round-the-clock monitoring and treatment for people with serious illnesses or injuries.» — [1]
 
 * _Alternate Names:_ Intensive Care Unit
+* _Category:_ [Treatment](/treatments#icu), [∀](/topics#icu)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/articles/icu-intensive-care-unit>
@@ -1610,6 +1650,9 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 
 «Hepatic encephalopathy (HE) is a complex neuropsychiatric syndrome associated with liver failure and/or portal systemic shunting. Polyethylene glycol (PEG) electrolyte solution is a commonly used for catharsis of gut, which has been demonstrated to relieve HE in a number of randomized controlled trials. The aim of this paper was to evaluate the comparative efficacy and safety of PEG with lactulose for current HE treatment» — [1]
 
+* _Category:_ [Treatment](/treatments#lactulose-vs-miralax), [∀](/topics#lactulose-vs-miralax)
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Comparative Effectiveness and Safety of Polyethylene Glycol Electrolyte Solution Versus Lactulose for Treatment of Hepatic Encephalopathy» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8647701/>
 
 ### [Late Acute Rejection](#late-acute-rejection)
@@ -1663,6 +1706,9 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 <span style="float:right; padding-left:6px"><img src="/images/image_5980_w160h160.png" height="64" width="64"></span>
 «Welcome! LiverSpot is a community for people with a diseased liver, kidney, heart, lung, or other organ (“OrganSpot”) who want to provide knowledge and support to each other.»
 
+* _Category:_ [Other](/others#liverspotorg), [∀](/topics#liverspotorg)
+
+#### Refs
 * [1] <https://liverspot.org>
 
 ### [Liver Circle](#liver-circle)
@@ -1670,6 +1716,9 @@ The parameter Kt/V is a measurement of the efficacy of a dialysis session (hemo 
 
 This is the world The Liver Circle, Inc. (TLC) is building.  We're more than an organization; we're a vital connection for patients, advocates, and medical professionals. We elevate the conversation around liver health and organ donation from the ordinary to the extraordinary, ensuring no one faces this journey alone.» — [1]
 
+* _Category:_ [Other](/others#liver-circle), [∀](/topics#liver-circle)
+
+#### Refs
 * [1] <https://www.thelivercircle.org>
 
 ### [Liver Donor Age](#liver-donor-age)
@@ -1714,7 +1763,11 @@ The transportation of a donated liver by placing it into a 'box' (machine) that 
 * [2] [OHSU](/source/ohsuedu/) — <https://news.ohsu.edu/2023/08/16/liver-in-a-box-helps-save-more-lives-can-improve-transplant-outcomes>
 
 ### [Liver Pain](#liver-pain)
-* [1] <https://www.carygastro.com/blog/what-are-the-possible-causes-of-liver-pain>
+ 
+* _Category:_ [Anatomy](/anatomies#liver-pain), [∀](/topics#liver-pain)
+
+#### Refs
+[1] <https://www.carygastro.com/blog/what-are-the-possible-causes-of-liver-pain>
 
 
 
@@ -1723,6 +1776,9 @@ The transportation of a donated liver by placing it into a 'box' (machine) that 
 
 «Liver spots are patches of darker skin. They vary in size from about a tenth of an inch (one-quarter centimeter) to half an inch (one centimeter) across. They often show up on skin areas that have sun exposure, such as your face, hands or arms.» — [1]
 
+* _Category:_ [Anatomy](/anatomies#liver-spots), [∀](/topics#liver-spots)
+
+#### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21723-liver-spots>
 
 ### [Liver Transplant Patient Handbook](#liver-transplant-patient-handbook)
@@ -1780,6 +1836,9 @@ LOLA is not FDA approved for HE at all, although it wouldn't really be possible 
 
 ### [Medical Marijuana](#medical-marijuana)
 
+* _Category:_ [Other](/others#medical-marijuana), [∀](/topics#medical-marijuana)
+
+#### Refs
 * [1] <https://disa.com/marijuana-legality-by-state/>
 
 
@@ -2015,6 +2074,9 @@ Possible treats that the medical team might like and appreciate from patients in
 * Jelly Belly Sours Mix 5 Flavors Jelly Beans
 * Jelly Belly Fruit Bowl Jelly Beans, Assorted Fruit Flavors, 9.8-oz
 
+#### Additional Information
+* _Category:_ [Other](/others#nurse-treats), [∀](/topics#nurse-treats)
+
 ### [OPTN](#optn)
 «Organ Procurement and Transplantation Network (OPTN) is a unique public-private partnership that links all professionals involved in the U.S. donation and transplantation system. Also crucial to the system are individuals who sign organ donor cards, people who comment on policy proposals and countless volunteers who support donation and transplantation, among many others.» — [1]
 
@@ -2027,6 +2089,9 @@ Possible treats that the medical team might like and appreciate from patients in
 
 ### [Osmolite](#osmolite)
 
+* _Category:_ [Treatment](/treatments#osmolite), [∀](/topics#osmolite)
+
+#### Refs
 * [1] <https://www.amazon.com/Osmolite-Unflavored-High-Protein-High-Calorie-Nutrition/dp/B002C5YLG0>
 
 ### [Oxycodone](#oxycodone)
@@ -2130,6 +2195,9 @@ Even though the PEth test is at the nanogram level, they do realize that there i
 
 ### [Pink Cloud](#pink-cloud)
 
+* _Category:_ [Anatomy](/anatomies#pink-cloud), [∀](/topics#pink-cloud)
+
+#### Refs
 * [1] [Healthline](/source/healthlinecom/) — <https://www.healthline.com/health/pink-cloud>
 
 ### [POG](#pog)
@@ -2146,6 +2214,7 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 «Physician Orders for Life-Sustaining Treatment (POLST) is a form that gives seriously-ill patients more control over their treatment during a medical crisis or at the end of life, including CPR, ventilation/intubation, scope of interventions, and tube feeding.» — [1]
 
 * _Alternate Names:_ Physician Orders for Life-Sustaining Treatment
+* _Category:_ [Treatment](/treatments#polst), [∀](/topics#polst)
 
 #### Refs
 * [1] <https://capolst.org>
@@ -2278,7 +2347,10 @@ In order for a patient to be considered recompensated, all of the following crit
 
 ### [Recteq](#recteq)
 
-* <https://www.recteq.com/>
+* _Category:_ [Other](/others#recteq), [∀](/topics#recteq)
+
+#### Refs
+* [1] <https://www.recteq.com/>
 
 ### [Reddit for Transplant Support Study](#reddit-for-transplant-support-study)
 
@@ -2453,7 +2525,10 @@ Also owns: <https://srtr.org>
 
 ### [St. Mary's Reno](#st-marys-reno)
 
-* <https://saintmarysreno.com>
+* _Category:_ [Other](/others#st-marys-reno), [∀](/topics#st-marys-reno)
+
+#### Refs
+* [1] <https://saintmarysreno.com>
 
 ### [TACE](#tace)
 «Transarterial chemoembolization (TACE) places chemotherapy and synthetic materials called embolic agents into a blood vessel feeding a cancerous tumor to cut off the tumor's blood supply and trap the chemotherapy within the tumor. It is most often used to treat liver cancer but may also be used in patients whose cancer has spread to other areas of the body. Chemoembolization may be used as a standalone treatment or in combination with surgery, ablation, chemotherapy or radiation therapy.» — [1]
@@ -2501,10 +2576,16 @@ Also owns: <https://srtr.org>
 ### [Tacrolimus vs. CellCept](#tacrolimus-vs-cellcept)
 «Tacrolimus (a calcineurin inhibitor) is generally more potent at preventing acute rejection, while CellCept is often better tolerated with fewer metabolic side effects» — [AI]
 
+* _Category:_ [Treatment](/treatments#tacrolimus-vs-cellcept), [∀](/topics#tacrolimus-vs-cellcept)
+
+#### Refs
 * [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(22)03862-X/fulltext>
 
 ### [Tacrolimus-induced Ascites](#tacrolimus-induced-ascites)
 
+* _Category:_ [Condition](/conditions#tacrolimus-induced-ascites), [∀](/topics#tacrolimus-induced-ascites)
+
+#### Refs
 * [1] [NIH](/source/nihgov/) «Tacrolimus-induced Ascites after Liver Transplant» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6390981/>
 
 ### [Tattoos](#tattoos)
@@ -2571,6 +2652,9 @@ Transjugular intrahepatic portosystemic shunt (TIPS) is a procedure to create a 
 
 ### [Topical Tacrolimus](#topical-tacrolimus)
 
+* _Category:_ [Treatment](/treatments#topical-tacrolimus), [∀](/topics#topical-tacrolimus)
+
+#### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/tacrolimus-topical-route/description/drg-20068159>
 
 ### [Tramadol](#tramadol)
@@ -2692,6 +2776,9 @@ It involves a dedicated late arterial phase, portal venous phase and delayed pha
 
 ### [Turmeric](#turmeric)
 
+* _Category:_ [Anatomy](/anatomies#turmeric), [∀](/topics#turmeric)
+
+#### Refs
 * [1] <https://www.ynhhs.org/articles/supplements-liver-damage >
 
 ### [uACR](#uacr)

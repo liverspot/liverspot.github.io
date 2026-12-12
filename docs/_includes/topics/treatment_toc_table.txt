@@ -8,22 +8,28 @@
 |[Fistula &darr;](#fistula) <a id="f"></a>||
 |[HCC Ablation &darr;](#hcc-ablation) <a id="h"></a>||
 |[Hemodialysis &darr;](#hemodialysis)||
-|[Immunosuppressant &darr;](#immunosuppressant) <a id="i"></a>||
+|[ICU &darr;](#icu) <a id="i"></a>|Intensive Care Unit|
+|[Immunosuppressant &darr;](#immunosuppressant)||
 |[Immunosuppression &darr;](#immunosuppression)||
 |[Intravenous Immunoglobulin &darr;](#intravenous-immunoglobulin)|IVIG|
 |[IOP &darr;](#iop)|Intensive Outpatient Program|
 |[J-Tube &darr;](#j-tube) <a id="j"></a>|Jejunal Tube|
-|[Liver Transplant Surgery &darr;](#liver-transplant-surgery) <a id="l"></a>||
+|[Lactulose vs. Miralax &darr;](#lactulose-vs-miralax) <a id="l"></a>||
+|[Liver Transplant Surgery &darr;](#liver-transplant-surgery)||
 |[Living Donor Liver Transplant &darr;](#living-donor-liver-transplant)||
 |[LOLA &darr;](#lola)|L‐ornithine‐L‐aspartate|
 |[MRE &darr;](#mre) <a id="m"></a>|Magnetic resonance elastography|
 |[MRI &darr;](#mri)|Magnetic resonance imaging|
+|[Osmolite &darr;](#osmolite) <a id="o"></a>||
 |[Paracentesis &darr;](#paracentesis) <a id="p"></a>||
 |[PCNL &darr;](#pcnl)|Percutaneous Nephrolithotomy|
+|[POLST &darr;](#polst)|Physician Orders for Life-Sustaining Treatment|
 |[PTPVS &darr;](#ptpvs)|Percutaneous portal venoplasty and stenting|
 |[Stanford KPD &darr;](#stanford-kpd) <a id="s"></a>|Kidney Paired Donation|
 |[TACE &darr;](#tace) <a id="t"></a>|Transarterial chemoembolization|
+|[Tacrolimus vs. CellCept &darr;](#tacrolimus-vs-cellcept)||
 |[Thoracentesis &darr;](#thoracentesis)||
 |[TIPS &darr;](#tips)|Transjugular intrahepatic portosystemic shunt|
+|[Topical Tacrolimus &darr;](#topical-tacrolimus)||
 |[Transplant Survival Benefit &darr;](#transplant-survival-benefit)||
 |[TriClip &darr;](#triclip)|Tricuspid valve clip|
