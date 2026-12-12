@@ -150,6 +150,9 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
         subsection3_text = ""
 
         for line in file:
+            if line.strip() == '<!-- Content -->':
+                print("Found Content:", line, file=sys.stderr)
+
             # Check for subsection match
             match2 = re.match(pattern2_subsection3, line)
             if match2:
@@ -357,6 +360,7 @@ for key in sorted(found_categories):
     current_prefix = ''
     key_count = 0
 
+    ## Check if we are in the main 'topic' entry and then write out to 'file' as well
     with open(outfile_table_name, "w", encoding="utf-8") as outfile_table_file, \
         open(outfile_table_style_name, "w", encoding="utf-8") as outfile_table_style_file, \
             open(outfile_header_style_name, "w", encoding="utf-8") as outfile_header_style_file, \
