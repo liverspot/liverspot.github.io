@@ -277,6 +277,10 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                     print("   * Found Topic-Page Info:", subsection3, keyword, text_after.strip(),  file=sys.stderr)
                     # //Skipping from line update
 
+                if keyword == "mentioned-by":
+                    # Skip because it is generated
+                    continue
+
                 subsection3_text += line
 
                 #print(line, end="", file=main_file)
@@ -432,6 +436,17 @@ for key in sorted(found_categories):
                     text_after : str = line[match3.end():]
                     if keyword == 'category':
                         print("   * Transform Found KeywordBullet Info:", subsection3, keyword, text_after,  file=sys.stderr)
+                        ### Look for any references
+                        if subsection3_slug in found_relationships:
+                            relationships = found_relationships[subsection3_slug]
+                            print("   * Transform Found Relationship:", found_relationships[subsection3_slug],  file=sys.stderr)
+                            relationship_ref_text = ""
+                            for relationship in relationships:
+                                relationship_ref_key = make_anchor_name(relationship)
+                                if relationship_ref_text:
+                                    relationship_ref_text += ", "
+                                relationship_ref_text += f"[{relationship}](/topics#{relationship_ref_key})"
+                            subsection3_text_out += "* _Mentioned By:_ "+relationship_ref_text+"\n"
                         subsection3_text_out += line+"\n"
                     else:
                         subsection3_text_out += line+"\n"
