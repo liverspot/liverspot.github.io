@@ -67,6 +67,7 @@ found_sources = {}
 found_topics = {}
 found_drugs = {}
 found_categories = {}
+found_relationships = {}
 
 category_key_map = {
     'anatomy' : 'anatomies'
@@ -220,6 +221,30 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                 if keyword == "generic":
                     print("   * Found Generic Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
                     # found_categories.setdefault('drug', []).extend([subsection3])
+                if keyword == "related-to":
+                    print("   * Found Related To:", subsection3, keyword, text_after_split,  file=sys.stderr)
+                    topic = found_topics[subsection3]
+                    slug = topic['slug']
+                    topic_ref_keys = []
+                    topic_ref_text = ""
+                    #print(f"### [{subsection3}]({subsection3_url})", file=main_file)
+
+                    for topic_ref in text_after_split:
+                        match2b = re.match(pattern2b_topiclink, topic_ref)
+                        if match2b:
+                            topic_ref, topic_ref_url = match2b.groups()
+                        topic_ref_key = make_anchor_name(topic_ref)
+                        topic_ref_keys.extend([topic_ref])
+                        found_relationships.setdefault(topic_ref_key, []).extend([subsection3])
+                        if topic_ref_text:
+                            topic_ref_text += ", "
+                        topic_ref_text += f"[{topic_ref.title()}](/topics#{topic_ref_key})"
+
+                    topic['related-to']=topic_ref_text
+                    # Rewrite line
+
+                    line = "* _Related To:_ "+topic_ref_text+"\n"
+
                 if keyword == "category":
                     print("   * Found Category Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
                     topic = found_topics[subsection3]
@@ -417,5 +442,5 @@ with open(topic_content_filepath, "r", encoding="utf-8") as file:
     topic_content = file.read()
 
 with open(topics_file_filepath, "w", encoding="utf-8") as main_file:
-    print(precontent_text, file=main_file)
+    print(precontent_text.rstrip("\r\n"), file=main_file)
     print(topic_content, file=main_file)
