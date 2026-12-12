@@ -376,7 +376,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 * [1] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/bactrim.html>
 * [2] <https://www.iapac.org/fact-sheet/trimethoprim-sulfamethoxazole-tmp-smx-bactrim-septra/>
 
-### [Bausch PAP](#bausch-papa)
+### [Bausch PAP](#bausch-pap)
 
 Bausch Health PAP Summary (2026)
 What it is: A program that provides Xifaxan at no cost for up to one year for eligible patients
@@ -641,7 +641,7 @@ California Pacific Medical Center (CPMC)
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/creatinine-test/about/pac-20384646>
 
-### [CTA](#cta])
+### [CTA](#cta)
 
 «A CT angiogram 〚Computed Tomography Angiogram〛 is a test that checks for blockages and other problems in your arteries. It’s a CT scan with the added benefit of contrast dye. A healthcare provider injects the dye into a vein in your arm. The dye flows through your blood vessels and makes them look bright on the CT images. This means it’s easier to see blood flow and spot issues.» — [1]
 
