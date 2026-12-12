@@ -8,8 +8,6 @@
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22529-hypoalbuminemia>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/albumin>
 
-
-
 ### [Ammonia Level](#ammonia-level)
 
 «A blood ammonia level of 200 micromol /L is associated with coma and convulsions.» — [1]
@@ -19,8 +17,6 @@
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/articles/22686-ammonia-levels>
 
-
-
 ### [Bilirubin](#bilirubin)
 «Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
 
@@ -29,8 +25,6 @@
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/bilirubin-blood-test/>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/bilirubin>
-
-
 
 ### [Creatinine](#creatinine)
 «Creatinine is the waste byproduct of the muscles processing energy from creatine. Properly functioning kidneys remove creatinine from the blood supply.» — [2]
@@ -42,8 +36,6 @@
 * [1] [Mount Sinai](/source/mountsinaiorg/) — <https://www.mountsinai.org/health-library/tests/creatinine-blood-test>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/creatinine>
 
-
-
 ### [CYP3A4 inhibitors](#cyp3a4-inhibitors)
 
 «An increase in the serum concentration of tacrolimus can be caused by CYP3A4 inhibitors, such as grapefruit, pomelo, clementine, pomegranate, ginger and turmeric, 〚…〛» — [1]
@@ -53,8 +45,6 @@
 #### Refs
 * [1] [NIH](/source/nihgov/) «Controversial Interactions of Tacrolimus with Dietary Supplements, Herbs and Food» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9611668/>
 * [2] <https://www.bocsci.com/resources/what-are-cyp3a4-inhibitors-and-examples.html>
-
-
 
 ### [Gallbladder](#gallbladder)
 
@@ -66,8 +56,6 @@
 * [1] [NIH](/source/nihgov/) «A “reappearance” of gallbladder in a liver transplant recipient» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6230845/>
 * [2]&nbsp;<https://www.dukehealth.org/treatments/transplant-program/liver-transplant/liver-transplant-surgery>
 
-
-
 ### [GFR and Aging](#gfr-and-aging)
 
 «This paper discusses the known effects of ageing on GFR 〚Glomerular Filtration Rate〛and the consequences of using a classification system for defining CKD that does not take into account the normal decline of GFR with ageing» — [1]
@@ -78,9 +66,6 @@
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Ageing and the Glomerular Filtration Rate» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC2744545/>
-
-
-
 
 ### [HLA](#hla)
 
@@ -95,8 +80,6 @@
 * [2] [NIH](/source/nihgov/) «Donor specific anti-HLA antibodies in hematopoietic stem cell transplantation 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10920073/>
 * [3]&nbsp;<https://mlabs.umich.edu/tests/hla-donor-specific-antibody>
 
-
-
 ### [HPMV](#hpmv)
 
 * _Alternate Names:_ Human Metapneumovirus
@@ -105,19 +88,12 @@
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22443-human-metapneumovirus-hmpv>
 
-
-
 ### [Liver Pain](#liver-pain)
  
 * _Category:_ [Anatomy](/anatomies#liver-pain), [∀](/topics#liver-pain)
 
 #### Refs
 [1] <https://www.carygastro.com/blog/what-are-the-possible-causes-of-liver-pain>
-
-
-
-
-
 
 ### [Liver Spots](#liver-spots)
 
@@ -128,16 +104,12 @@
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21723-liver-spots>
 
-
-
 ### [Pink Cloud](#pink-cloud)
 
 * _Category:_ [Anatomy](/anatomies#pink-cloud), [∀](/topics#pink-cloud)
 
 #### Refs
 * [1] [Healthline](/source/healthlinecom/) — <https://www.healthline.com/health/pink-cloud>
-
-
 
 ### [Scar Tissue](#scar-tissue)
 
@@ -147,8 +119,6 @@ Scar tissue reaches approximately 50% of original skin strength at 6 weeks and u
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Biomechanics of Scar Tissue and Uninjured Skin» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3840475/>
-
-
 
 ### [Transplant Blood Type Compatibility](#transplant-blood-type-compatibility)
 
@@ -163,13 +133,9 @@ Blood types 'O' and 'B' are the rarer organs when Rh factor is removed (e.g. see
 * [2] [NIH](/source/nihgov/) «Liver Transplantation Across Rh Blood 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC1852383/>
 * [3] «Frequently Asked Questions For Waitlisted Patients» — <https://www.medstarhealth.org/-/media/project/mho/medstar/services/pdf/mgti-info-for-waitlisted-patients-revised-12-9-14.pdf>
 
-
-
 ### [Turmeric](#turmeric)
 
 * _Category:_ [Anatomy](/anatomies#turmeric), [∀](/topics#turmeric)
 
 #### Refs
 * [1] <https://www.ynhhs.org/articles/supplements-liver-damage >
-
-

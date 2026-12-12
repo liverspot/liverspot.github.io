@@ -21,5 +21,3 @@ Even though the PEth test is at the nanogram level, they do realize that there i
 
 * [1]&nbsp;<https://lextox.co.uk/blog-posts/phosphatidylethanol-peth-testing/>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/peth>
-
-

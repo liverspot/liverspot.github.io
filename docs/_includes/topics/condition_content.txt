@@ -14,8 +14,6 @@ Acute cellular rejection
 
 * [1] [NIH](/source/nihgov/) «Acute and Chronic Rejection After Liver Transplantation: What A Clinician Needs to Know» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC5715482/>
 
-
-
 ### [AIH](#aih)
 
 «Autoimmune hepatitis 〚AIH〛 is a liver disease that happens when the body's immune system attacks the liver. This can cause swelling, irritation and damage to the liver. The exact cause of autoimmune hepatitis is unclear, but genetic and environmental factors appear to interact over time to trigger the disease.» — [1]
@@ -28,8 +26,6 @@ Acute cellular rejection
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/autoimmune-hepatitis/symptoms-causes/syc-20352153>
 
 Interestingly, the treatment for AIH is similar to the treatment for a post-transplant hepatic replacement procedure: in both cases the body needs to be prevented from attacking the liver but still function effectively against pathogens.
-
-
 
 ### [Alcohol-Induced Hepatitis](#alcohol-induced-hepatitis)
 
@@ -47,9 +43,6 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 * [3] [NHS](/source/nhsuk/) — <https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/>
 * [4] «Use of MELD scores in alcoholic hepatitis» — <https://www.thelancet.com/journals/langas/article/PIIS2468-1253(20)30194-1/abstract>
 
-
-
-
 ### [Alpha-1-antitrypsin deficiency](#alpha-1-antitrypsin-deficiency)
 
 «Alpha-1-antitrypsin deficiency (AATD) is a condition that's passed through families, called inherited. It can cause damage to the lungs, liver, skin and blood vessels. Not everyone who has AATD develops symptoms or health concerns. People in the same family may have different symptoms.» — [1]
@@ -62,8 +55,6 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21175-alpha-1-antitrypsin-deficiency>
 * [3] <https://alpha1.org/what-is-alpha1/>
 
-
-
 ### [Ascites](#ascites)
 «Ascites is the accumulation of water in the abdomen, commonly due to leakage from the liver’s portal vein. Ascites adds significant body weight as the water accumulates, making movement more difficult. It also pushes on internal organs, and this compression can affect ability to breath, eat, and other body activities.» — [3]
 
@@ -73,8 +64,6 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 * [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Ascites>
 * [2] [British Liver Trust](/source/britishlivertrustorguk/) — <https://britishlivertrust.org.uk/what-is-ascites/>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/ascites>
-
-
 
 ### [Asterixis](#asterixis)
 «Asterixis is an inability to maintain sustained posture, commonly causing hands to flap when the wrist is extended. It is a symptom of hepatic encephalopathy and is why a doctor may ask a patient to hold out their hands.» — [3]
@@ -87,8 +76,6 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 * [1] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Asterixis>
 * [2]&nbsp;<https://www.osmosis.org/answers/asterixis>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/asterixis>
-
-
 
 ### [Atrophy](#atrophy)
 
@@ -105,8 +92,6 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
   Muscle preservation during hospitalization〚…〛» — <https://journals.lww.com/co-clinicalnutrition/fulltext/2025/11000/muscle_preservation_during_hospitalization__energy.3.aspx>
 * [2] [NIH](/source/nihgov/) «Hospitalization and Change in Body Composition and Strength 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3059115/>
 
-
-
 ### [BK Virus](#bk-virus)
 «The BK virus is a virus that most people get in childhood. Symptoms can feel like a common cold. Once you get a BK virus infection, the virus stays in your system for good but in an inactive state.
 
@@ -120,8 +105,6 @@ The 'BK' are initials for a patient and do not stand for any drug or condition.
 * [1] [NKF](/source/kidneyorg/) — <https://www.kidney.org/atoz/content/bk-virus-what-transplant-patients-need-know>
 * [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/BK_virus>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/bk-virus>
-
-
 
 ### [Cholangiocarcinoma](#cholangiocarcinoma)
 
@@ -139,7 +122,6 @@ Cholangiocarcinoma, also known as bile duct cancer, occurs mostly in people olde
 
 <span class='topic-arrow' >[&rarr;](/topic/cirrhosis/)</span>
 
-
 ### [Cirrhosis](#cirrhosis)
 «Cirrhosis is a condition in which your liver is scarred and permanently damaged. Scar tissue replaces healthy liver tissue and prevents your liver from working normally. As cirrhosis gets worse, your liver begins to fail.» — [5]
 
@@ -156,8 +138,6 @@ Cholangiocarcinoma, also known as bile duct cancer, occurs mostly in people olde
 * [5] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/cirrhosis>
 * [6] [NIH](/source/nihgov/) «Staging of liver fibrosis or cirrhosis 〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4381184/>
 * [7] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/15572-cirrhosis-of-the-liver>
-
-
 
 ### [CMV](#cmv)
 
@@ -195,8 +175,6 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 * [5] [NIH](/source/nihgov/) «Cytomegalovirus (CMV) Infection and Latency» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8001800/>
 * [6] [CDC](/source/cdcgov/) — <https://www.cdc.gov/cytomegalovirus/about/index.html>
 
-
-
 ### [Compensated Cirrhosis](#compensated-cirrhosis)
 
 « Compensated liver cirrhosis (CLC) is defined as cirrhosis with one or more decompensating events, such as ascites, variceal haemorrhage, or hepatic encephalopathy. Patients with CLC are largely asymptomatic with preserved hepatic function.» — [1]
@@ -209,8 +187,6 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Compensated liver cirrhosis: Natural course and disease-modifying strategies» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10523240/>
 * [2] [ALF](/source/liverfoundationorg/) — <https://liverfoundation.org/about-your-liver/how-liver-diseases-progress/cirrhosis-severe-scarring/#:~:text=decompensated.%20Someone%20with-,compensated%20cirrhosis,-doesn’t%20necessarily%20look>
-
-
 
 ### [Decompensated Cirrhosis](#decompensated-cirrhosis)
 «Decompensated cirrhosis is defined as an acute deterioration in liver function in a patient with cirrhosis and is characterized by jaundice, ascites, hepatic encephalopathy, hepatorenal syndrome or variceal haemorrhage.
@@ -227,7 +203,6 @@ Liver damage and severe scarring can progress to the point where the liver can n
 
 <span class='topic-arrow' >[&rarr;](/topic/dialysis/)</span>
 
-
 ### [Diverticulitis](#diverticulitis)
 
 «Diverticula are common, especially after age 50. They are usually found in the lower part of the colon. Most often, they don't cause problems. The presence of diverticula is called diverticulosis. Diverticulosis isn't a disease condition.
@@ -237,9 +212,6 @@ When these pouches become inflamed, the condition is called diverticulitis. Infl
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/diverticulitis/symptoms-causes/syc-20371758>
-
-
-
 
 ### [DRESS](#dress)
 
@@ -251,16 +223,12 @@ When these pouches become inflamed, the condition is called diverticulitis. Infl
 #### Refs
 * [1] <https://dermskinhealth.com/mohs-surgery-on-lower-leg/>
 
-
-
 ### [Dupuytren's contracture](#dupuytrens-contracture)
 
 * _Category:_ [Condition](/conditions#dupuytrens-contracture), [∀](/topics#dupuytrens-contracture)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Dupuytren's contracture, chronic liver disease and IgA immune complexes» — <https://pubmed.ncbi.nlm.nih.gov/6672504/>
-
-
 
 ### [Dysphagia](#dysphagia)
 Dysphagia is an inability to swallow properly. Food and liquids orally taken can be aspirated (inhaled) and cause pneumonia and other illness.
@@ -269,8 +237,6 @@ Dysphagia is an inability to swallow properly. Food and liquids orally taken can
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/dysphagia/symptoms-causes/syc-20372028>
-
-
 
 ### [Edema](#edema)
 Edema (or Oedema) is swelling caused by too much fluid trapped in the body's tissues. Edema can affect any part of the body. But it's more likely to show up in the legs and feet.
@@ -283,8 +249,6 @@ Edema (or Oedema) is swelling caused by too much fluid trapped in the body's tis
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/edema/symptoms-causes/syc-20366493>
 * [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Edema>
 
-
-
 ### [Encephalitis](#encephalitis)
 «Encephalitis is swelling of the brain. Frequently also used as an easier to pronounce version of encephalopathy by laymen, myself included.» — [4]
 
@@ -296,8 +260,6 @@ Edema (or Oedema) is swelling caused by too much fluid trapped in the body's tis
 * [3] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Encephalitis>
 * [4] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/encephalitis>
 
-
-
 ### [Encephalopathy](#encephalopathy)
 «Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (about the brain) and ‘pathos’ (disease). Depending on severity encephalopathy can show up as symptoms from headaches to coma. Hepatic encephalopathy (HE) is caused by liver problems and accumulated toxins in the blood.» — [3]
 
@@ -307,8 +269,6 @@ Edema (or Oedema) is swelling caused by too much fluid trapped in the body's tis
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/encephalopathy>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21220-hepatic-encephalopathy>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/encephalopathy>
-
-
 
 ### [Epstein-Barr Virus](#epstein-barr-virus)
 
@@ -323,7 +283,6 @@ Edema (or Oedema) is swelling caused by too much fluid trapped in the body's tis
 * [2] [ScienceDirect](/source/sciencedirectcom/) «Epstein-Barr virus infection in liver transplantation patients 〚…〛» — <https://www.sciencedirect.com/science/article/abs/pii/004681779390264H>
 	
 
-
 ### [ESLD](#esld)
 End-Stage Liver Disease (ESLD) is when the liver is damaged beyond repair due to chronic liver disease or acute liver failure.
 
@@ -334,9 +293,6 @@ End-Stage Liver Disease (ESLD) is when the liver is damaged beyond repair due to
 #### Refs
 * [1] [NHS](/source/nhsuk/) — <https://www.nhsbt.nhs.uk/organ-transplantation/liver/is-a-liver-transplant-right-for-you/end-stage-liver-disease/>
 
-
-
-
 ### [Esophageal Varices](#esophageal-varices)
 Esophageal varices are enlarged veins in the esophagus, the tube that connects the throat and stomach. Esophageal varices most often happen in people with serious liver diseases.
 
@@ -344,8 +300,6 @@ Esophageal varices are enlarged veins in the esophagus, the tube that connects t
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/esophageal-varices/symptoms-causes/syc-20351538>
-
-
 
 ### [Foot Drop](#foot-drop)
 
@@ -362,8 +316,6 @@ Esophageal varices are enlarged veins in the esophagus, the tube that connects t
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/symptoms/17814-foot-drop>
 * [3] [NIH](/source/nihgov/) «Foot Drop Syndrome» — <https://www.ninds.nih.gov/health-information/disorders/foot-drop-syndrome>
 
-
-
 ### [Gallbladder Cancer](#gallbladder-cancer)
 
 Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gallbladder cancer] is recognized as a specific MELD exception condition, often receiving a score equal to the median MELD at transplant (MMaT) minus 3 points, subject to National Liver Review Board (NLRB) approval. 
@@ -372,9 +324,6 @@ Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gall
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Current status of liver transplantation for cholangiocarcinoma» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8790328/>
-
-
-
 
 ### [Gynecomastia](#gynecomastia)
 
@@ -386,7 +335,6 @@ Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gall
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/gynecomastia/symptoms-causes/syc-20351793>
 
 <span class='topic-arrow' >[&rarr;](/topic/hcc-ablation/)</span>
-
 
 ### [HE](#he)
 
@@ -408,8 +356,6 @@ Encephalopathy is disease affecting the brain, from the Greek ‘enkephalos’ (
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/encephalopathy>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21220-hepatic-encephalopathy>
 
-
-
 ### [Hemochromatosis](#hemochromatosis)
 
 Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much iron from the food you eat. Excess iron is stored in your organs, especially your liver, heart and pancreas. Too much iron can lead to life-threatening conditions, such as liver disease, heart problems and diabetes.
@@ -418,8 +364,6 @@ Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much ir
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hemochromatosis/symptoms-causes/syc-20351443>
-
-
 
 ### [Hepatic hydrothorax](#hepatic-hydrothorax)
 
@@ -433,8 +377,6 @@ Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much ir
 * [1] [NIH](/source/nihgov/) «Pleural effusion in liver disease» — <https://pubmed.ncbi.nlm.nih.gov/21213201/>
 * [2] «Pleural effusion» — <https://cirrhosiscare.ca/pleural-effusion/>
 
-
-
 ### [Hepatitis](#hepatitis)
 «Hepatitis means inflammation of the liver. Usually the term is short for one of the five [Viral Hepatitis](#viral-hepatitis) strains: Hepatitis A, B, C, D and E.» — [1]
 
@@ -442,8 +384,6 @@ Hemochromatosis (he-moe-kroe-muh-TOE-sis) causes your body to absorb too much ir
 
 #### Refs
 * [1] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/hepatitis>
-
-
 
 ### [Hepatopulmonary Syndrome](#hepatopulmonary-syndrome)
 
@@ -473,8 +413,6 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 * [4] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/24190-hepatopulmonary-syndrome>
 * [5] [ScienceDirect](/source/sciencedirectcom/) «Hepatopulmonary syndrome» — <https://www.sciencedirect.com/science/article/pii/S2589555922000994>
 
-
-
 ### [Hyperbilirubinemia](#hyperbilirubinemia)
 
 «Hyperbilirubinemia is a condition in which there is a build up of bilirubin in the blood, causing yellow discoloration of the eyes and skin, called jaundice. 〚…〛» — [1]
@@ -484,8 +422,6 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 #### Refs
 * [1] [CHOP](/source/chopedu/) — <https://www.chop.edu/conditions-diseases/hyperbilirubinemia-and-jaundice>
 
-
-
 ### [Hypoalbuminemia](#hypoalbuminemia)
 
 «Hypoalbuminemia, or low albumin levels in your blood, affects your body’s ability to manage body fluids. Albumin is a protein that keeps fluid inside your blood vessels. It also transports vitamins, enzymes and hormones throughout your body. Hypoalbuminemia happens when your body doesn’t produce enough albumin, or you lose unusually large amounts of it when you pee or poop. This condition is often a symptom of health issues like heart failure and kidney disease» — [1]
@@ -494,9 +430,6 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22529-hypoalbuminemia>
-
-
-
 
 ### [Hypomagnesium](#hypomagnesium)
 
@@ -521,9 +454,6 @@ Your provider will also prescribe a treatment plan to manage the underlying caus
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/23264-hypomagnesemia>
 * [3]&nbsp;<https://www.chp.edu/our-services/transplant/liver/education/medications/tacrolimus-prograf#:~:text=Tacrolimus%20Drug%20Interactions>
 
-
-
-
 ### [Hyponatremia](#hyponatremia)
 
 «Hyponatremia (hi-poh-nay-tree-me-uh) is when the level of sodium in your blood is lower than normal.
@@ -540,8 +470,6 @@ In hyponatremia, one or more factors cause the sodium in the body to be diluted.
 * [1] [NKF](/source/kidneyorg/) — <https://www.kidney.org/kidney-topics/hyponatremia-low-sodium-level-blood>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hyponatremia/symptoms-causes/syc-20373711>
 
-
-
 ### [ICU Delirium](#icu-delirium)
 
 Delirium that occurs either concurrently to being in the ICU or actually caused by aspects of being in the ICU of a hospital.
@@ -550,8 +478,6 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/podcasts/respiratory-inspirations/understanding-delirium-in-patients-in-the-intensive-care-unit>
-
-
 
 ### [Itching](#itching)
 «Itching is a common symptom from liver damage. Possible helpful treatments include: Cholestyramime Powder,  Hydroxyzine, and Sarna lotion .» — [2]
@@ -596,8 +522,6 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/itching>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/stories/jacobus-20171029a>
 
-
-
 ### [Jaundice](#jaundice)
 
 «Jaundice is a yellow color of the skin, mucus membranes, or eyes. The yellow coloring comes from bilirubin, a byproduct of old red blood cells. Jaundice can be a symptom of several health problems.»
@@ -607,9 +531,6 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/ency/article/000210.htm>
 
-
-
-
 ### [Kidney Failure](#kidney-failure)
 
 «Your kidneys' primary function is to filter and excrete waste products. To find out how well your kidneys are doing, we measure the quantity of waste that circulates in your blood» — [1]
@@ -618,8 +539,6 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 
 #### Refs
 * [1] «The Kidney Failure Risk Equation» — <https://kidneyfailurerisk.com>
-
-
 
 ### [Late Acute Rejection](#late-acute-rejection)
 
@@ -634,8 +553,6 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 * [1] [NIH](/source/nihgov/) «Late Acute Rejection In Liver Transplant: A Systematic Review» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4737366/>
 * [2] [LWW](/source/lwwcom/) «Late Acute Rejection After Liver Transplant Is Associated With Increased Risk Of Death» — <https://journals.lww.com/transplantjournal/fulltext/10.1097/01.tp.0000701028.35205.be~late-acute-rejection-after-liver-transplant-is-associated>
 
-
-
 ### [Multifocal Cancer](#multifocal-cancer)
 
 «Multifocal lung cancer is a complex condition where more than one spot of lung cancer is present. Each of these spots could represent an individual cancer that is independent of the other spots in the lungs. Or, alternatively, the spots could mean a singular lung cancer has spread. The detection of multifocal lung cancer has increased with the use of low-dose CT scans for lung cancer screening and CT scans ordered for other conditions.» — [1]
@@ -645,8 +562,6 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) «Multifocal Lung Cancer Specialty Group» — <https://www.mayoclinic.org/departments-centers/multifocal-lung-cancer-specialty-group/overview/ovc-20474869>
 * [2] [NIH](/source/nihgov/) «Multifocal hepatocellular carcinoma: intrahepatic metastasis or multicentric carcinogenesis?» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4293477/>
-
-
 
 ### [NASH](#nash)
 «Nonalcoholic steatohepatitis (NASH) is the most severe form of nonalcoholic fatty liver disease (NAFLD), a condition in which the liver builds up excessive fat deposits.» — [2]
@@ -658,8 +573,6 @@ Delirium that occurs either concurrently to being in the ICU or actually caused 
 * [1]&nbsp;<https://www.pfizer.com/disease-and-conditions/nash>
 * [2]&nbsp;<https://www.acsh.org/news/2024/03/12/new-drug-offers-hope-common-life-threatening-liver-disease-17662>
 
-
-
 ### [Neuropathy](#neuropathy)
 Peripheral neuropathy happens when the nerves that are located outside of the brain and spinal cord (peripheral nerves) are damaged.
 
@@ -667,8 +580,6 @@ Peripheral neuropathy happens when the nerves that are located outside of the br
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/peripheral-neuropathy/symptoms-causes/syc-20352061>
-
-
 
 ### [Neutropenia](#neutropenia)
 
@@ -697,11 +608,6 @@ You must avoid all of the following:
 * [1] [UPMC](/source/upmccom/) — <https://hillman.upmc.com/patients/community-support/education/miscellaneous/neutropenia>
 * [2] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/21058-neutropenia>
 
-
-
-
-
-
 ### [Persistent Ascites](#persistent-ascites)
 
 «Persistent ascites (PA) after liver transplantation (LT), commonly defined as ascites lasting more than 4 wk after LT, can be expected in up to 7% of patients. » — [1]
@@ -710,9 +616,6 @@ You must avoid all of the following:
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Approach to persistent ascites after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9521448/>
-
-
-
 
 ### [Pontine Stroke](#pontine-stroke)
 
@@ -724,9 +627,6 @@ You must avoid all of the following:
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/pontine-stroke>
 
-
-
-
 ### [Post-transplant cancer](#post-transplant-cancer)
 
 «Cancers in solid organ recipients may be classified as donor transmitted, donor derived, de novo or recurrent. The risk of donor-transmitted cancer is very low and can be reduced by careful screening of the donor but cannot be abolished and, in the United Kingdom series is less than 0.03%.» — [1]
@@ -735,8 +635,6 @@ You must avoid all of the following:
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Donor transmitted and de novo cancer after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4033455/>
-
-
 
 ### [Post-Transplant Relapse](#post-transplant-relapse)
 
@@ -751,8 +649,6 @@ Relapse/recidivism of alcohol use after a liver transplant is surprisingly commo
 #### Refs
 * [1] [NIH](/source/nihgov/) «Understanding Alcohol Relapse in Liver Transplant Patients With Alcohol-Related Liver Disease: A Comprehensive Review» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10934278/>
 * [2] [LWW](/source/lwwcom/) «Preemptive anticraving therapies reduce alcohol relapse after liver transplantation in high-risk individuals» — <https://journals.lww.com/lt/abstract/10.1097/lvt.0000000000000902~preemptive-anticraving-therapies-reduce-alcohol-relapse>
-
-
 
 ### [Punctate Infarct](#punctate-infarct)
 
@@ -769,9 +665,6 @@ Relapse/recidivism of alcohol use after a liver transplant is surprisingly commo
 * [2]&nbsp;«Progression From Early Multiterritorial Punctate
   Infarcts to Massive Stroke» — <https://assets.cureus.com/uploads/case_report/pdf/392439/20250817-465288-h29q8a.pdf>
 * [3]&nbsp;«What does punctate chronic infarct mean?» — <https://www.justanswer.com/neurology/cw044-does-punctate-chronic-infarct-mean-recent-loss.html>
-
-
-
 
 ### [Recompensated](#recompensated)
 
@@ -797,8 +690,6 @@ In order for a patient to be considered recompensated, all of the following crit
 * [5] [ScienceDirect](/source/sciencedirectcom/) «Validation and expansion of Baveno VII recompensation criteria in patients with cirrhosis and curable liver disease» — <https://www.sciencedirect.com/science/article/pii/S0168827825002454>
 * [6] [ScienceDirect](/source/sciencedirectcom/) «Evolving portal hypertension through Baveno VII recommendations» — <https://www.sciencedirect.com/science/article/pii/S1665268123002831>
 
-
-
 ### [Sepsis](#sepsis)
 
 «Sepsis is a serious condition in which the body responds improperly to an infection. The infection-fighting processes turn on the body, causing the organs to work poorly.» — [2]
@@ -811,8 +702,6 @@ In order for a patient to be considered recompensated, all of the following crit
 * [1] [NIH](/source/nihgov/) «Sepsis in the absence of fever» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC12554110/>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/sepsis/symptoms-causes/syc-20351214>
 
-
-
 ### [Skin Cancer Risk](#skin-cancer-risk)
 
 At least need yearly skin checks, although someone heard it needs to be four times per year.
@@ -821,8 +710,6 @@ At least need yearly skin checks, although someone heard it needs to be four tim
 
 #### Refs
 * [1] <https://www.ucsfhealth.org/education/organ-transplant-and-skin-cancer-risk>
-
-
 
 ### [Skin Changes](#skin-changes)
 
@@ -833,8 +720,6 @@ Cirrhosis can cause nutrient deficiencies that make skin more susceptible to cut
 #### Refs
 * [1] [NIH](/source/nihgov/) «Skin Changes in Cirrhosis» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9257870/>
 * [2]&nbsp;<https://www.mypbcteam.com/resources/thin-skin-and-easy-bruising-are-they-symptoms-of-pbc>
-
-
 
 ### [Steatotic Liver Disease](#steatotic-liver-disease)
 
@@ -851,8 +736,6 @@ Cirrhosis can cause nutrient deficiencies that make skin more susceptible to cut
 * [3] [NIH](/source/nihgov/) «Nonalcoholic Fatty Liver Disease and Obesity Treatment» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6770992/>
 * [4] [Mayo Clinic](/source/mayoclinicorg/) «Fatty liver disease (MASLD) diet» — <https://www.mayoclinic.org/diseases-conditions/fatty-liver-disease-masld/in-depth/fatty-liver-disease-masld-diet/art-20588469>
 
-
-
 ### [Tacrolimus Skin Cancer](#tacrolimus-skin-cancer)
 
 «Tacrolimus is a potent immunosuppressant used in liver transplants that significantly increases the risk of skin cancer—often by 10- to 30-fold—due to suppressed immune surveillance. Risk is linked to cumulative exposure, with higher doses in the first year increasing cancer likelihood. Regular dermatological monitoring is vital» — [1]
@@ -862,16 +745,12 @@ Cirrhosis can cause nutrient deficiencies that make skin more susceptible to cut
 #### Refs
 * [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(22)00129-0/fulltext>
 
-
-
 ### [Tacrolimus-induced Ascites](#tacrolimus-induced-ascites)
 
 * _Category:_ [Condition](/conditions#tacrolimus-induced-ascites), [∀](/topics#tacrolimus-induced-ascites)
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Tacrolimus-induced Ascites after Liver Transplant» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6390981/>
-
-
 
 ### [Thrombocytopenia](#thrombocytopenia)
 
@@ -882,8 +761,6 @@ Cirrhosis can cause nutrient deficiencies that make skin more susceptible to cut
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/thrombocytopenia/symptoms-causes/syc-20378293>
-
-
 
 ### [Tinnitus](#tinnitus)
 
@@ -897,16 +774,12 @@ Cirrhosis can cause nutrient deficiencies that make skin more susceptible to cut
 
 <span class='topic-arrow' >[&rarr;](/topic/tips/)</span>
 
-
 ### [Umbilical Hernia](#umbilical-hernia)
 
 * _Category:_ [Condition](/conditions#umbilical-hernia), [∀](/topics#umbilical-hernia)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/umbilical-hernia>
-
-
-
 
 ### [Viral Hepatitis](#viral-hepatitis)
 
@@ -924,6 +797,3 @@ Hepatitis C is normally curable (95%+ success rate [2]).  It is also likely to b
 * [2] «Treatment Options for Hepatitis B» — <https://www.hepb.org/treatment-and-management/treatment/>
 * [3] [CDC](/source/cdcgov/) «Treatment of Hepatitis C» — <https://www.cdc.gov/hepatitis-c/treatment/index.html>
 * [4] [Mayo Clinic](/source/mayoclinicorg/) «Entecavir» — <https://www.mayoclinic.org/drugs-supplements/entecavir-oral-route/description/drg-20063656>
-
-
-

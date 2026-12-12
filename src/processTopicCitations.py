@@ -43,6 +43,7 @@ topics_entries_includes_filepath = "./docs/_includes/topics_entries"
 # Identify citation lines by the pattern:
 # * [#] … <url>
 pattern1_citation = r"\*\s+\[(\d+)\]([^\<]+)<([^\>]+)>"
+# pattern1a_citation = r"\*\s+\[(\d+)\]([^\<]+)<([^\>]+)>"
 
 # Break apart the '…' if it matches
 # … «citation-description» …
@@ -104,7 +105,7 @@ for filename in os.listdir(sources_filepath):
             metadata = post.metadata
             metadata['filename'] = filename
             metadata['identifier'] = identifier
-           # Optional: capture the markdown body text as well
+            # Optional: capture the markdown body text as well
             # metadata['content_body'] = post.content
 
             extracted_data.append(metadata)
@@ -143,15 +144,21 @@ for entry in extracted_data:
 with open(citation_filepath, "w", encoding="utf-8") as citations_file:
 
     # This moves the original 'topics_filepath' to a '.bak' version, and writes a new version of 'topics_filepath'
-    with fileinput.input(files=topics_file_filepath, inplace=True, backup=".bak") as file:
+    # with fileinput.input(files=topics_file_filepath, inplace=True, backup=".bak") as main_file:
+    with open(topics_file_filepath, "r", encoding="utf-8") as main_file:
         # Loop over all the lines in the file
         subsection3 = ""
         subsection3_count = 0
         subsection3_text = ""
+        precontent_text = ""
 
-        for line in file:
+
+        for line in main_file:
             if line.strip() == '<!-- Content -->':
                 print("Found Content:", line, file=sys.stderr)
+                ### Save the pre-content text
+                ### Change to normal mode
+
 
             # Check for subsection match
             match2 = re.match(pattern2_subsection3, line)
@@ -179,7 +186,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                 if not subsection3_url:
                     subsection3_url = "#"+subsection3_slug
 
-                print(f"### [{subsection3}]({subsection3_url})")
+                # print(f"### [{subsection3}]({subsection3_url})", file=main_file)
 
                 subsection3_prefix = subsection3[0].lower()
 
@@ -192,69 +199,63 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                 print("Found Subsection:", found_topics[subsection3], file=sys.stderr)
                 continue
 
+            if subsection3 == "":
+                precontent_text += line;
+                continue
+
             # Check for additional information
             match3 = re.match(pattern3_keywordbullet, line)
             if match3:
                 keyword = make_anchor_name(match3.group(1))
                 text_after : str = line[match3.end():]
                 print("   * Found KeywordBullet Info:", subsection3, keyword, text_after,  file=sys.stderr)
-                if subsection3:
-                    topic_entry = found_topics[subsection3]
-                    topic_entry[keyword]=text_after.strip()
+
+                topic_entry = found_topics[subsection3]
+                topic_entry[keyword]=text_after.strip()
 
 
-                    text_after_split = [item.strip() for item in text_after.split(",")]
-                    if keyword == "brand":
-                        print("   * Found Brand Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
-                    if keyword == "generic":
-                        print("   * Found Generic Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
-                        # found_categories.setdefault('drug', []).extend([subsection3])
-                    if keyword == "category":
-                        print("   * Found Category Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
-                        topic = found_topics[subsection3]
-                        slug = topic['slug']
-                        categories_keys = []
-                        categories_text = ""
-                        #print(f"### [{subsection3}]({subsection3_url})")
+                text_after_split = [item.strip() for item in text_after.split(",")]
+                if keyword == "brand":
+                    print("   * Found Brand Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
+                if keyword == "generic":
+                    print("   * Found Generic Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
+                    # found_categories.setdefault('drug', []).extend([subsection3])
+                if keyword == "category":
+                    print("   * Found Category Info:", subsection3, keyword, text_after_split,  file=sys.stderr)
+                    topic = found_topics[subsection3]
+                    slug = topic['slug']
+                    categories_keys = []
+                    categories_text = ""
+                    #print(f"### [{subsection3}]({subsection3_url})", file=main_file)
 
-                        for category in text_after_split:
-                            match2b = re.match(pattern2b_topiclink, category)
-                            if match2b:
-                                category, category_url = match2b.groups()
-                            category_key = category.lower()
-                            if category_key == '∀':
-                                continue
-                            categories_keys.extend([category])
-                            found_categories.setdefault(category_key, []).extend([subsection3])
-                            if categories_text:
-                                categories_text += ", "
-                            category_page = category_key_map.get(category_key, category_key+"s")
-                            categories_text += f"[{category_key.title()}](/{category_page}#{slug})"
+                    for category in text_after_split:
+                        match2b = re.match(pattern2b_topiclink, category)
+                        if match2b:
+                            category, category_url = match2b.groups()
+                        category_key = category.lower()
+                        if category_key == '∀':
+                            continue
+                        categories_keys.extend([category])
+                        found_categories.setdefault(category_key, []).extend([subsection3])
+                        if categories_text:
+                            categories_text += ", "
+                        category_page = category_key_map.get(category_key, category_key+"s")
+                        categories_text += f"[{category_key.title()}](/{category_page}#{slug})"
 
-                        topic['category']=categories_keys
-                        # Rewrite line
-
-
-                        line = "* _Category:_ "+categories_text+f", [∀](/topics#{slug})\n"   #\*\s+\_([^\_]+)\_\s*
-
-                    if keyword == "topic-page":
-                        print("   * Found Topic-Page Info:", subsection3, keyword, text_after.strip(),  file=sys.stderr)
-                        # //Skipping from line update
-                        subsection3_text += line
-                    else:
-                        subsection3_text += line
+                    topic['category']=categories_keys
+                    # Rewrite line
 
 
-                # print("   * Found Subsection Entry:", subsection3, topic_entry,  file=sys.stderr)
-                # else:
-                #     print("   * Found Subsection Info:", subsection3, keyword, text_after,  file=sys.stderr)
+                    line = "* _Category:_ "+categories_text+f", [∀](/topics#{slug})\n"   #\*\s+\_([^\_]+)\_\s*
 
+                if keyword == "topic-page":
+                    print("   * Found Topic-Page Info:", subsection3, keyword, text_after.strip(),  file=sys.stderr)
+                    # //Skipping from line update
 
-                print(line, end="")
-                continue
-
-            if subsection3:
                 subsection3_text += line
+
+                #print(line, end="", file=main_file)
+                continue
 
             # Check for citation match
             match1 = re.match(pattern1_citation, line)
@@ -315,9 +316,12 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                     # Otherwise, the source_text is just the original text [untouched]
                     source_text = text
 
-                print(f"* [{number}]{source_text}<{url}>")
-            else:
-                print(line, end="")
+                subsection3_text += f"* [{number}]{source_text}<{url}>\n"
+                # print(f"* [{number}]{source_text}<{url}>", file=main_file)
+                continue
+
+            subsection3_text += line
+            # print(line, file=main_file, end="")
 
 # Finish up last entry
 
@@ -362,47 +366,56 @@ for key in sorted(found_categories):
 
     ## Check if we are in the main 'topic' entry and then write out to 'file' as well
     with open(outfile_table_name, "w", encoding="utf-8") as outfile_table_file, \
-        open(outfile_table_style_name, "w", encoding="utf-8") as outfile_table_style_file, \
+            open(outfile_table_style_name, "w", encoding="utf-8") as outfile_table_style_file, \
             open(outfile_header_style_name, "w", encoding="utf-8") as outfile_header_style_file, \
-                open(outfile_content_name, "w", encoding="utf-8") as outfile_content_file:
-                    print(table_header,  file=outfile_table_file)
+            open(outfile_content_name, "w", encoding="utf-8") as outfile_content_file:
+        print(table_header,  file=outfile_table_file)
 
-                    for subsection in found_categories[key]:
-                        value = found_topics[subsection]
+        for subsection in found_categories[key]:
+            value = found_topics[subsection]
 
-                        print(f"Entry: {key}#{key_count} • {subsection}: {value} ",  file=sys.stderr)
-                        key_count += 1
+            print(f"Entry: {key}#{key_count} • {subsection}: {value} ",  file=sys.stderr)
+            key_count += 1
 
 
-                        #     result = " ".join(value.values())original.keys() & target_keys
-                        relevant_values = [value[k] for k in relevant_keys if k in value]
-                        # print(f"{key}: {"; ".join(relevant_values)}",  file=sys.stderr)
-                        subsection3_prefix = value['prefix']
-                        subsection3_count = value['count']
-                        subsection3_slug = value['slug']
-                        subsection3_key = value['key']
-                        subsection3_entry = value['entry']
+            #     result = " ".join(value.values())original.keys() & target_keys
+            relevant_values = [value[k] for k in relevant_keys if k in value]
+            # print(f"{key}: {"; ".join(relevant_values)}",  file=sys.stderr)
+            subsection3_prefix = value['prefix']
+            subsection3_count = value['count']
+            subsection3_slug = value['slug']
+            subsection3_key = value['key']
+            subsection3_entry = value['entry']
 
-                        # print(f"{key}: {value} • {subsection3_prefix} • {"; ".join(relevant_values)}",  file=sys.stderr)
-                        if current_prefix != subsection3_prefix:
-                            current_prefix = subsection3_prefix
-                            current_count = key_count
-                            current_slug = subsection3_slug
-                            print(f"table tr:nth-child({current_count}), /*{current_prefix}*/",  file=outfile_table_style_file)
-                            print(f"#{current_slug}, ",  file=outfile_header_style_file)
-                            print(f"|[{subsection3_key} &darr;](#{subsection3_slug}) <a id=\"{subsection3_prefix}\"></a>|{"; ".join(relevant_values)}|",  file=outfile_table_file)
-                        else:
-                            print(f"|[{subsection3_key} &darr;](#{subsection3_slug})|{"; ".join(relevant_values)}|",  file=outfile_table_file)
+            # print(f"{key}: {value} • {subsection3_prefix} • {"; ".join(relevant_values)}",  file=sys.stderr)
+            if current_prefix != subsection3_prefix:
+                current_prefix = subsection3_prefix
+                current_count = key_count
+                current_slug = subsection3_slug
+                print(f"table tr:nth-child({current_count}), /*{current_prefix}*/",  file=outfile_table_style_file)
+                print(f"#{current_slug}, ",  file=outfile_header_style_file)
+                print(f"|[{subsection3_key} &darr;](#{subsection3_slug}) <a id=\"{subsection3_prefix}\"></a>|{"; ".join(relevant_values)}|",  file=outfile_table_file)
+            else:
+                print(f"|[{subsection3_key} &darr;](#{subsection3_slug})|{"; ".join(relevant_values)}|",  file=outfile_table_file)
 
-                        subsection3_text = value['text']
-                        print(content_spacer, file=outfile_content_file)
-                        print(f"### [{subsection3_key}](#{subsection3_slug})",  file=outfile_content_file)
-                        # print(f"<h3>{subsection3_key}</h3>", file=outfile_drug_content_file)
-                        print(subsection3_text,  file=outfile_content_file)
+            subsection3_text = value['text'].rstrip("\r\n")
+            print(content_spacer, file=outfile_content_file)
+            print(f"### [{subsection3_key}](#{subsection3_slug})",  file=outfile_content_file)
+            # print(f"<h3>{subsection3_key}</h3>", file=outfile_drug_content_file)
+            print(subsection3_text,  file=outfile_content_file)
 
-                        if 'topic-page' in value:
-                            print(f"TopicPage: {key}#{key_count} • {subsection}:  {subsection3_slug} ",  file=sys.stderr)
-                            outfile_entry = f"{topics_entries_includes_filepath}/{subsection3_slug}__entry.txt"
-                            with open(outfile_entry, "w", encoding="utf-8") as outfile_entry_file:
-                                print(subsection3_text,  file=outfile_entry_file)
+            if 'topic-page' in value:
+                print(f"TopicPage: {key}#{key_count} • {subsection}:  {subsection3_slug} ",  file=sys.stderr)
+                outfile_entry = f"{topics_entries_includes_filepath}/{subsection3_slug}__entry.txt"
+                with open(outfile_entry, "w", encoding="utf-8") as outfile_entry_file:
+                    print(subsection3_text,  file=outfile_entry_file)
 
+
+## Rewrite the source file
+topic_content_filepath=f"{topics_lists_includes_filepath}/topic_content.txt"
+with open(topic_content_filepath, "r", encoding="utf-8") as file:
+    topic_content = file.read()
+
+with open(topics_file_filepath, "w", encoding="utf-8") as main_file:
+    print(precontent_text, file=main_file)
+    print(topic_content, file=main_file)

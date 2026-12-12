@@ -7,5 +7,3 @@
 * [1] [NHS](/source/nhsuk/) — <https://www.nhs.uk/conditions/dialysis/>
 * [2] [NKF](/source/kidneyorg/) — <https://www.kidney.org/atoz/content/dialysisinfo>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/dialysis>
-
-

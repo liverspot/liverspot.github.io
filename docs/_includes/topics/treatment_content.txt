@@ -6,8 +6,6 @@
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/22060-angioplasty>
 
-
-
 ### [BRTO](#brto)
 
 Balloon-occluded retrograde transvenous obliteration (BRTO) generally of the a gastrorenal or gastrocaval shunt.
@@ -32,8 +30,6 @@ The techniques employed are typically adapted depending on specific portosystemi
 * [5] [NIH](/source/nihgov/) «Balloon-occluded Retrograde Transvenous Obliteration (BRTO): Preprocedural Evaluation and Imaging» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3312157/>
 * [6] «Retrograde Balloon Occlusion Variceal Ablation» — <https://radiologykey.com/retrograde-balloon-occlusion-variceal-ablation/
 
-
-
 ### [Dialysis](#dialysis)
 «Dialysis functions as a very effective but partial replacement for the processes of the kidneys. The main capability is the removal of waste products (e.g. see Creatinine above) from the blood supply. A secondary capability is the removal of water from the blood supply, and through that, from areas water is over-accumulating.» — [3]
 
@@ -45,8 +41,6 @@ The techniques employed are typically adapted depending on specific portosystemi
 * [2] [NKF](/source/kidneyorg/) — <https://www.kidney.org/atoz/content/dialysisinfo>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/dialysis>
 
-
-
 ### [Drug Regimen](#drug-regimen)
 «A drug regimen describes the specific instructions and schedule for administering one or more drugs to a patient. It includes factors such as drug dosage, frequency, route of administration, and duration of treatment.» — [2]
 
@@ -56,8 +50,6 @@ The techniques employed are typically adapted depending on specific portosystemi
 * [1]&nbsp;<https://www.jove.com/science-education/14419/drug-dosage-regimen-overview>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/drug-regimen>
 * [3] [DAIR](/source/dairbookcom/) «Post Transplant Drug Regimen» — <https://www.dairbook.com/stories/mark-20240229a>
-
-
 
 ### [ESWL](#eswl)
 
@@ -69,8 +61,6 @@ The techniques employed are typically adapted depending on specific portosystemi
 #### Refs
 * [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/conditions-and-diseases/kidney-stones/extracorporeal-shock-wave-lithotripsy-eswl>
 
-
-
 ### [Fistula](#fistula)
 «An Arteriovenous (AV) fistula is a direct connection between an artery and a vein. Normal blood flow goes from arteries through capillaries and then into veins. The fistula’s direct connection causes much more blood flow into a vein. Surgically creating a fistula in a chronic hemodialysis patient enables more effective and safer treatment compared to using a central venous catheter.» — [3]
 
@@ -80,8 +70,6 @@ The techniques employed are typically adapted depending on specific portosystemi
 * [1] [Yale Medicine](/source/yalemedicineorg/) — <https://www.yalemedicine.org/conditions/preparing-dialysis-av-fistula>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/arteriovenous-fistula/symptoms-causes/syc-20369567>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/fistula>
-
-
 
 ### [HCC Ablation](#hcc-ablation)
 
@@ -95,8 +83,6 @@ The techniques employed are typically adapted depending on specific portosystemi
 * [1] [JLC](/source/e-jlcorg/) «Local ablation for hepatocellular carcinoma: 2024 expert consensus-based practical recommendation of the Korean Liver Cancer Association» — <https://www.e-jlc.org/journal/view.php?number=576>
 * [2] [JLC](/source/e-jlcorg/) — <https://www.e-jlc.org/upload//thumbnails/jlc-2024-08-04f1.jpg>
 
-
-
 ### [Hemodialysis](#hemodialysis)
 
 «Hemodialysis is dialysis done by pulling blood from the body and running it through a dialyzer (filter) along with a dialysate (solution) to filter the blood of toxins.» — [2]
@@ -107,8 +93,6 @@ The techniques employed are typically adapted depending on specific portosystemi
 * [1] [NIH](/source/nihgov/) — <https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis>
 * [2] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/hemodialysis>
 
-
-
 ### [ICU](#icu)
 
 «The intensive care unit (ICU) is a unit in hospitals that provides round-the-clock monitoring and treatment for people with serious illnesses or injuries.» — [1]
@@ -118,8 +102,6 @@ The techniques employed are typically adapted depending on specific portosystemi
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/articles/icu-intensive-care-unit>
-
-
 
 ### [Immunosuppressant](#immunosuppressant)
 «Immunosuppressants are drugs or medicines that lower the body's ability to reject a transplanted organ. Another term for these drugs is anti-rejection drugs.» — [5]
@@ -135,7 +117,6 @@ The techniques employed are typically adapted depending on specific portosystemi
 
 <span class='topic-arrow' >[&rarr;](/topic/immunosuppression/)</span>
 
-
 ### [Immunosuppression](#immunosuppression)
 
 * _Topic Page:_ <a href="/topic/immunosuppression/">/topic/immunosuppression/</a>
@@ -143,8 +124,6 @@ The techniques employed are typically adapted depending on specific portosystemi
 
 #### Refs
 * [1] [AASLD](/source/aasldorg/) — <https://www.aasld.org/liver-fellow-network/core-series/clinical-pearls/beginners-guide-liver-transplant-immunosuppression>
-
-
 
 ### [Intravenous Immunoglobulin](#intravenous-immunoglobulin)
 
@@ -156,8 +135,6 @@ The techniques employed are typically adapted depending on specific portosystemi
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/ivig-intravenous-immunoglobulin>
-
-
 
 ### [IOP](#iop)
 
@@ -175,8 +152,6 @@ An Intensive Outpatient Program (IOP) is a hospital program that meets several t
 
 * [3] <https://www.hazeldenbettyford.org/research-studies/addiction-research/virtual-intensive-outpatient-outcomes>
 
-
-
 ### [J-Tube](#j-tube)
 A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to your duodenum (small intestine). It is used to deliver food and medicines to people who are incapable of orally consuming them.
 
@@ -188,8 +163,6 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 * [2] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/ency/patientinstructions/000181.htm>
 * [3] [CHOP](/source/chopedu/) — <https://www.chop.edu/treatments/jejunostomy-tubes>
 
-
-
 ### [Lactulose vs. Miralax](#lactulose-vs-miralax)
 
 «Hepatic encephalopathy (HE) is a complex neuropsychiatric syndrome associated with liver failure and/or portal systemic shunting. Polyethylene glycol (PEG) electrolyte solution is a commonly used for catharsis of gut, which has been demonstrated to relieve HE in a number of randomized controlled trials. The aim of this paper was to evaluate the comparative efficacy and safety of PEG with lactulose for current HE treatment» — [1]
@@ -198,8 +171,6 @@ A Jejunal Tube (J-Tube) is a one-meter tube extending from outside your nose to 
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Comparative Effectiveness and Safety of Polyethylene Glycol Electrolyte Solution Versus Lactulose for Treatment of Hepatic Encephalopathy» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC8647701/>
-
-
 
 ### [Liver Transplant Surgery](#liver-transplant-surgery)
 
@@ -210,8 +181,6 @@ see this amazing (but very graphic) video [1] from UT Southwestern:
 
 #### Refs
 * [1] «Liver Transplant Surgery - UT Southwestern Medical Center» — <https://www.youtube.com/watch?v=u9TSMfvq4LY>
-
-
 
 ### [Living Donor Liver Transplant](#living-donor-liver-transplant)
 
@@ -225,8 +194,6 @@ The donor's remaining liver regrows and returns to its normal size, volume and c
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/living-donor-liver-transplant/pyc-20384846>
 * [2] [NIH](/source/nihgov/) «Liver transplant recipient survival benefit with living donation in the MELD allocation era» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3184197/>
 * [3] [NIH](/source/nihgov/) «Donor Morbidity After Living Donation for Liver Transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3731061/>
-
-
 
 ### [LOLA](#lola)
 
@@ -248,8 +215,6 @@ LOLA is not FDA approved for HE at all, although it wouldn't really be possible 
 * [5] [NIH](/source/nihgov/) «Novel Drugs for the Management of Hepatic Encephalopathy〚…〛» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9257922/>
 * [6] [Reddit](/source/redditcom/) «To the mod who locked the thread on LOLA» — <https://www.reddit.com/r/Cirrhosis/comments/1oox3h7/>
 
-
-
 ### [MRE](#mre)
 Magnetic resonance elastography (MRE) is a technology that combines MRI imaging with low-frequency vibrations to create a visual map (elastogram) that shows stiffness of body tissues.
 
@@ -258,8 +223,6 @@ Magnetic resonance elastography (MRE) is a technology that combines MRI imaging 
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/magnetic-resonance-elastography/about/pac-20385177>
-
-
 
 ### [MRI](#mri)
 Magnetic resonance imaging (MRI) is a type of diagnostic test that can create detailed images of nearly every structure and organ inside the body. MRI uses magnets and radio waves to produce images on a computer.
@@ -271,17 +234,12 @@ Magnetic resonance imaging (MRI) is a type of diagnostic test that can create de
 * [1] [JHM](/source/hopkinsmedicineorg/) — <https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/magnetic-resonance-imaging-mri>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/mri/about/pac-20384768>
 
-
-
-
 ### [Osmolite](#osmolite)
 
 * _Category:_ [Treatment](/treatments#osmolite), [∀](/topics#osmolite)
 
 #### Refs
 * [1] <https://www.amazon.com/Osmolite-Unflavored-High-Protein-High-Calorie-Nutrition/dp/B002C5YLG0>
-
-
 
 ### [Paracentesis](#paracentesis)
 
@@ -293,8 +251,6 @@ Magnetic resonance imaging (MRI) is a type of diagnostic test that can create de
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/procedures/paracentesis>
 * [2] [Wikipedia](/source/wikipediaorg/) — <https://en.wikipedia.org/wiki/Paracentesis>
 * [3] [DAIR](/source/dairbookcom/) — <https://www.dairbook.com/glossary/paracentesis>
-
-
 
 ### [PCNL](#pcnl)
 
@@ -309,9 +265,6 @@ Magnetic resonance imaging (MRI) is a type of diagnostic test that can create de
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/percutaneous-nephrolithotomy/about/pac-20385051>
 
-
-
-
 ### [POLST](#polst)
 
 The California POLST (Physician Orders for Life-Sustaining Treatment) is an augmentation to DNR and other medical directives.
@@ -324,8 +277,6 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 #### Refs
 * [1] <https://capolst.org>
 
-
-
 ### [PTPVS](#ptpvs)
 
 « Technical success was achieved in all patients. No procedure-related   complications occurred. Liver function was normalized gradually and the symptoms of PHT also improved following PTPVS. » — [1]
@@ -337,8 +288,6 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 
 * [1] [NIH](/source/nihgov/) «Percutaneous portal venoplasty and stenting 〚PTPVS〛 for anastomotic stenosis after liver transplantation» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC2670417/>
 
-
-
 ### [Stanford KPD](#stanford-kpd)
 
 «StanfordKPD is a platform for kidney paired donation (KPD). It allows hospitals to store patient and donor information and find matches using an intelligent matching algorithm.» — [1]
@@ -349,8 +298,6 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 #### Refs
 
 * [1]&nbsp;<https://stanfordkpd.org>
-
-
 
 ### [TACE](#tace)
 «Transarterial chemoembolization (TACE) places chemotherapy and synthetic materials called embolic agents into a blood vessel feeding a cancerous tumor to cut off the tumor's blood supply and trap the chemotherapy within the tumor. It is most often used to treat liver cancer but may also be used in patients whose cancer has spread to other areas of the body. Chemoembolization may be used as a standalone treatment or in combination with surgery, ablation, chemotherapy or radiation therapy.» — [1]
@@ -365,8 +312,6 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 * [2]&nbsp;<https://www.massgeneral.org/interventional-radiology/treatments-and-services/y-90>
 * [3]&nbsp;<https://www.columbiaradiology.org/patients/services/interventional-radiology/y90-treatment-radioembolization>
 
-
-
 ### [Tacrolimus vs. CellCept](#tacrolimus-vs-cellcept)
 «Tacrolimus (a calcineurin inhibitor) is generally more potent at preventing acute rejection, while CellCept is often better tolerated with fewer metabolic side effects» — [AI]
 
@@ -374,8 +319,6 @@ The California POLST (Physician Orders for Life-Sustaining Treatment) is an augm
 
 #### Refs
 * [1] [AJT](/source/amjtransplantorg/) — <https://www.amjtransplant.org/article/S1600-6135(22)03862-X/fulltext>
-
-
 
 ### [Thoracentesis](#thoracentesis)
 
@@ -385,8 +328,6 @@ Thoracentesis is a procedure that a provider uses to drain extra fluid from arou
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/24254-thoracentesis>
-
-
 
 ### [TIPS](#tips)
 
@@ -408,16 +349,12 @@ Transjugular intrahepatic portosystemic shunt (TIPS) is a procedure to create a 
 * [6] [UF Health](/source/medicineufledu/) — <https://gastroliver.medicine.ufl.edu/hepatology/for-patients/tips-shunt/>
 * [7] [UF Health](/source/medicineufledu/) — <https://gastroliver.medicine.ufl.edu/files/2012/07/TIPS1.jpg>
 
-
-
 ### [Topical Tacrolimus](#topical-tacrolimus)
 
 * _Category:_ [Treatment](/treatments#topical-tacrolimus), [∀](/topics#topical-tacrolimus)
 
 #### Refs
 * [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/tacrolimus-topical-route/description/drg-20068159>
-
-
 
 ### [Transplant Survival Benefit](#transplant-survival-benefit)
 
@@ -436,9 +373,6 @@ The benefits of a transplant as a treatment for liver dysfunction depend on the 
 * [2]&nbsp;<https://ars.els-cdn.com/content/image/1-s2.0-S160061352203550X-gr3_lrg.jpg>
 * [3] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/tests-procedures/meld-score-liver-disease/about/pac-20590545>
 
-
-
-
 ### [TriClip](#triclip)
 
 «A tricuspid valve clip (commonly known as the TriClip TEER device) is a minimally invasive treatment for severe tricuspid regurgitation (leaky valve).» — [1]
@@ -448,5 +382,3 @@ The benefits of a transplant as a treatment for liver dysfunction depend on the 
 
 #### Refs
 * [1] [Yale Medicine](/source/yalemedicineorg/) — <https://www.yalemedicine.org/news/new-minimally-invasive-procedure-can-fix-your-hearts-tricuspid-valve>
-
-
