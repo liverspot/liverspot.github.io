@@ -169,7 +169,7 @@ Interestingly, the treatment for AIH is similar to the treatment for a post-tran
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/treatments/22060-angioplasty>
 
 
-### [Animals after transplant](#animals-after-transplant)
+### [Animals after Transplant](#animals-after-transplant)
 
 «These animals are more likely to carry germs that can make people sick:
 * Reptiles and amphibians (lizards, snakes, turtles, frogs)
@@ -182,6 +182,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 
 «Currently 1 month since my kidney transplant and thankfully doing well. I'd like to know if anyone here are able to keep their pets after transplant? Also how long did you need to distance from your pets after transplant? My doctors don't really want me to keep my cats so I can't get a decent advice from them... it's just a non-negotiable from me to get rid of my cats.» — [5]
 
+* _Related To:_ [Behavior After Transplant](/topics#behavior-after-transplant)
 * _Category:_ [Transplant](/transplants#animals-after-transplant), [∀](/topics#animals-after-transplant)
 
 #### Refs
@@ -345,6 +346,7 @@ Generally, for the first six months your immune system is seriously compromised 
 
 After that first year you need to determine a balance that works for you, without knowing what the actual risks are… just that the risks are there, and you will get _much sicker_ than someone with a fully functional immune system. 
 
+* _Mentioned By:_ [Animals after Transplant](/topics#animals-after-transplant), [Food Safety after Transplant](/topics#food-safety-after-transplant)
 * _Category:_ [Transplant](/transplants#behavior-after-transplant), [∀](/topics#behavior-after-transplant)
 
 #### Refs
@@ -1059,6 +1061,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 «People who have an organ transplant take medications to prevent rejection. These medications also make the  body’s defenses weaker. This makes it easier to get infections, and the infections may be more severe for  transplant recipients» — [1]
 
+* _Related To:_ [Behavior after Transplant](/topics#behavior-after-transplant)
 * _Category:_ [Transplant](/transplants#food-safety-after-transplant), [∀](/topics#food-safety-after-transplant)
 
 #### Refs

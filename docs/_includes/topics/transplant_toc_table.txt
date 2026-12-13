@@ -1,7 +1,7 @@
 | Topic                                                                              | Alternate Name                                |
 |------------------------------------------------------------------------------------|-----------------------------------------------|
 |[Acuity Circles &darr;](#acuity-circles) <a id="a"></a>||
-|[Animals after transplant &darr;](#animals-after-transplant)||
+|[Animals after Transplant &darr;](#animals-after-transplant)||
 |[Behavior after Transplant &darr;](#behavior-after-transplant) <a id="b"></a>||
 |[Deceased Organ Donation &darr;](#deceased-organ-donation) <a id="d"></a>||
 |[Deceased-Donor Liver Size &darr;](#deceased-donor-liver-size)||

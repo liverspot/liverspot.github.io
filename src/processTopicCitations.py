@@ -238,7 +238,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                         found_relationships.setdefault(topic_ref_key, []).extend([subsection3])
                         if topic_ref_text:
                             topic_ref_text += ", "
-                        topic_ref_text += f"[{topic_ref.title()}](/topics#{topic_ref_key})"
+                        topic_ref_text += f"[{topic_ref}](/topics#{topic_ref_key})"
 
                     topic['related-to']=topic_ref_text
                     # Rewrite line
