@@ -418,7 +418,7 @@ Generally, for the first six months your immune system is seriously compromised 
 
 After that first year you need to determine a balance that works for you, without knowing what the actual risks are… just that the risks are there, and you will get _much sicker_ than someone with a fully functional immune system. 
 
-* _Mentioned By:_ [Animals after Transplant](/topics#animals-after-transplant), [Food Safety after Transplant](/topics#food-safety-after-transplant)
+* _Mentioned By:_ [Animals after Transplant](/topics#animals-after-transplant), [Food Safety after Transplant](/topics#food-safety-after-transplant), [Liver Transplant Patient Handbook](/topics#liver-transplant-patient-handbook)
 * _Category:_ [Transplant](/transplants#behavior-after-transplant), [∀](/topics#behavior-after-transplant)
 
 #### Refs
@@ -1903,6 +1903,9 @@ The transportation of a donated liver by placing it into a 'box' (machine) that 
 
 ### [Liver Transplant Patient Handbook](#liver-transplant-patient-handbook)
 
+«Your Liver Transplant Guide is a reference tool for you to use before, during, and after your transplant surgery. Please talk with your nurse coordinator if you have any questions or concerns.» — [2]
+
+* _Related To:_ [Behavior after Transplant](/topics#behavior-after-transplant)
 * _Category:_ [Transplant](/transplants#liver-transplant-patient-handbook), [∀](/topics#liver-transplant-patient-handbook)
 
 #### Refs
