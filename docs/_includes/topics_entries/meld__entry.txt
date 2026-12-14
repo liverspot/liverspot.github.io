@@ -15,10 +15,19 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 * 10 or less — Once a year.
   » — [7]
 
+The core metrics for the MELD aggregate score are:
+* Albumin — A liver-created protein
+* Bilirubin — A waste product that should be removed by the liver. High levels produce jaundice (yellowing)
+* Creatinine — A waste product that should be removed by the kidneys
+* INR — A normalized value for how fast your blood clots
+* Sodium — Salt level in blood stream
+
 #### Additional Information
 * _Alternate Names:_ Model for end-stage liver disease
 * _Topic Page:_ <a href="/topic/meld/">/topic/meld/</a>
+* _Related To:_ [Albumin](/topics#albumin), [Bilirubin](/topics#bilirubin), [Creatinine](/topics#creatinine), [INR](/topics#inr), [Sodium](/topics#sodium)
 * _Category:_ [Diagnostic](/diagnostics#meld), [∀](/topics#meld)
+
 
 #### Refs
 

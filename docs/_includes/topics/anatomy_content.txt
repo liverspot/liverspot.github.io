@@ -2,6 +2,7 @@
 ### [Albumin](#albumin)
 «Albumin is responsible for transporting vitamins, enzymes and hormones throughout your body. Albumin makes up 50% of the proteins found in your plasma. When your albumin levels are low, hormones and other important compounds aren’t able to get to where they need to go in your body to fulfill their duties.» — [2]
 
+* _Mentioned By:_ [MELD](/topics#meld)
 * _Category:_ [Anatomy](/anatomies#albumin), [∀](/topics#albumin)
 
 #### Refs
@@ -22,6 +23,7 @@
 ### [Bilirubin](#bilirubin)
 «Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
 
+* _Mentioned By:_ [MELD](/topics#meld)
 * _Category:_ [Anatomy](/anatomies#bilirubin), [∀](/topics#bilirubin)
 
 #### Refs
@@ -33,6 +35,7 @@
 «Creatinine is the waste byproduct of the muscles processing energy from creatine. Properly functioning kidneys remove creatinine from the blood supply.» — [2]
 
 * _Topic Page:_ <a href="/topic/creatinine/">/topic/creatinine/</a>
+* _Mentioned By:_ [MELD](/topics#meld)
 * _Category:_ [Anatomy](/anatomies#creatinine), [∀](/topics#creatinine)
 
 #### Refs
@@ -131,6 +134,17 @@ Scar tissue reaches approximately 50% of original skin strength at 6 weeks and u
 
 #### Refs
 * [1] [NIH](/source/nihgov/) «Biomechanics of Scar Tissue and Uninjured Skin» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC3840475/>
+
+
+### [Sodium](#sodium)
+
+«Table salt is a combination of two minerals - sodium and chloride Your body needs some sodium to work properly. It helps with the function of nerves and muscles. It also helps to keep the right balance of fluids in your body. Your kidneys control how much sodium is in your body. If you have too much and your kidneys can't get rid it, sodium builds up in your blood. This can lead to high blood pressure. High blood pressure can lead to other health problems.» — [1]
+
+* _Mentioned By:_ [MELD](/topics#meld)
+* _Category:_ [Anatomy](/anatomies#sodium), [∀](/topics#sodium)
+
+#### Refs
+* [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/sodium.html>
 
 
 ### [Transplant Blood Type Compatibility](#transplant-blood-type-compatibility)

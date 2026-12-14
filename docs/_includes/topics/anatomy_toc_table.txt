@@ -13,5 +13,6 @@
 |[Liver Spots &darr;](#liver-spots)||
 |[Pink Cloud &darr;](#pink-cloud) <a id="p"></a>||
 |[Scar Tissue &darr;](#scar-tissue) <a id="s"></a>||
+|[Sodium &darr;](#sodium)||
 |[Transplant Blood Type Compatibility &darr;](#transplant-blood-type-compatibility) <a id="t"></a>||
 |[Turmeric &darr;](#turmeric)||

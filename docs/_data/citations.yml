@@ -1600,6 +1600,12 @@
   topic-slug: skin-changes
   path: /topics/#skin-changes
   description: "«Skin Changes in Cirrhosis» "
+- url: https://medlineplus.gov/sodium.html
+  source: medlineplusgov
+  topic-name: Sodium
+  topic-slug: sodium
+  path: /topics/#sodium
+  description: ""
 - url: https://www.mayoclinic.org/drugs-supplements/spironolactone-oral-route/description/drg-20071534
   source: mayoclinicorg
   topic-name: Spironolactone

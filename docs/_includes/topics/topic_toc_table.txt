@@ -178,6 +178,7 @@
 |[Sepsis &darr;](#sepsis)||
 |[Skin Cancer Risk &darr;](#skin-cancer-risk)||
 |[Skin Changes &darr;](#skin-changes)||
+|[Sodium &darr;](#sodium)||
 |[Spironolactone &darr;](#spironolactone)|Spironolactone; Aldactone, Carospir|
 |[SRTR &darr;](#srtr)|Scientific Registry of Transplant Recipients|
 |[Stanford KPD &darr;](#stanford-kpd)|Kidney Paired Donation|

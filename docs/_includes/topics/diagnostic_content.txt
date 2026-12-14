@@ -304,6 +304,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 «An International Normalized Ratio (INR) test calculates how long it takes for blood to clot compared to a normal healthy person (with a value of ‘1’). Blood thinners and illness can cause blood to take several times longer than normal to clot.» — [3]
 
 * _Alternate Names:_ International Normalized Ratio
+* _Mentioned By:_ [MELD](/topics#meld)
 * _Category:_ [Diagnostic](/diagnostics#inr), [∀](/topics#inr)
 
 #### Refs
@@ -384,10 +385,19 @@ There are statistical correlations between level of liver illness (e.g. the MELD
 * 10 or less — Once a year.
   » — [7]
 
+The core metrics for the MELD aggregate score are:
+* Albumin — A liver-created protein
+* Bilirubin — A waste product that should be removed by the liver. High levels produce jaundice (yellowing)
+* Creatinine — A waste product that should be removed by the kidneys
+* INR — A normalized value for how fast your blood clots
+* Sodium — Salt level in blood stream
+
 #### Additional Information
 * _Alternate Names:_ Model for end-stage liver disease
 * _Topic Page:_ <a href="/topic/meld/">/topic/meld/</a>
+* _Related To:_ [Albumin](/topics#albumin), [Bilirubin](/topics#bilirubin), [Creatinine](/topics#creatinine), [INR](/topics#inr), [Sodium](/topics#sodium)
 * _Category:_ [Diagnostic](/diagnostics#meld), [∀](/topics#meld)
+
 
 #### Refs
 
