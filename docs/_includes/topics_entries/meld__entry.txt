@@ -26,6 +26,7 @@ The core metrics for the MELD aggregate score are:
 * _Alternate Names:_ Model for end-stage liver disease
 * _Topic Page:_ <a href="/topic/meld/">/topic/meld/</a>
 * _Related To:_ [Albumin](/topics#albumin)<sub>ⓐ</sub>  , [Bilirubin](/topics#bilirubin)<sub>ⓑ</sub>  , [Creatinine](/topics#creatinine)<sub>ⓒ</sub>  , [INR](/topics#inr)<sub>ⓓ</sub>  , [Sodium](/topics#sodium)<sub>ⓔ</sub>  
+* _Mentioned By:_ [MELD Exception Score](/topics#meld-exception-score)
 * _Category:_ [Diagnostic](/diagnostics#meld), [∀](/topics#meld)
 
 

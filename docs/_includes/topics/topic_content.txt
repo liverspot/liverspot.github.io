@@ -371,7 +371,7 @@ After that first year you need to determine a balance that works for you, withou
 
 
 ### [Bilirubin](#bilirubin)
-«Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
+«Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile<sub>ⓐ</sub>, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
 
 * _Related To:_ [Bile](/topics#bile)<sub>ⓐ</sub>  
 * _Mentioned By:_ [MELD](/topics#meld)
@@ -1959,6 +1959,7 @@ The core metrics for the MELD aggregate score are:
 * _Alternate Names:_ Model for end-stage liver disease
 * _Topic Page:_ <a href="/topic/meld/">/topic/meld/</a>
 * _Related To:_ [Albumin](/topics#albumin)<sub>ⓐ</sub>  , [Bilirubin](/topics#bilirubin)<sub>ⓑ</sub>  , [Creatinine](/topics#creatinine)<sub>ⓒ</sub>  , [INR](/topics#inr)<sub>ⓓ</sub>  , [Sodium](/topics#sodium)<sub>ⓔ</sub>  
+* _Mentioned By:_ [MELD Exception Score](/topics#meld-exception-score)
 * _Category:_ [Diagnostic](/diagnostics#meld), [∀](/topics#meld)
 
 
@@ -2005,7 +2006,7 @@ Conditions that can cause an exception score:
   » — [3]
 
 #### Additional Information
-* _Related To:_ [HCC](/topics#hcc)<sub>ⓐ</sub>  , [Hepatopulmonary syndrome](/topics#hepatopulmonary-syndrome)<sub>ⓑ</sub>  
+* _Related To:_ [MELD](/topics#meld)<sub>ⓐ</sub>  , [HCC](/topics#hcc)<sub>ⓑ</sub>  , [Hepatopulmonary syndrome](/topics#hepatopulmonary-syndrome)<sub>ⓒ</sub>  
 * _Category:_ [Diagnostic](/diagnostics#meld-exception-score), [Transplant](/transplants#meld-exception-score), [∀](/topics#meld-exception-score)
 
 #### Refs

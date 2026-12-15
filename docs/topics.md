@@ -2031,6 +2031,7 @@ The core metrics for the MELD aggregate score are:
 * _Alternate Names:_ Model for end-stage liver disease
 * _Topic Page:_ <a href="/topic/meld/">/topic/meld/</a>
 * _Related To:_ [Albumin](/topics#albumin)<sub>ⓐ</sub>  , [Bilirubin](/topics#bilirubin)<sub>ⓑ</sub>  , [Creatinine](/topics#creatinine)<sub>ⓒ</sub>  , [INR](/topics#inr)<sub>ⓓ</sub>  , [Sodium](/topics#sodium)<sub>ⓔ</sub>  
+* _Mentioned By:_ [MELD Exception Score](/topics#meld-exception-score)
 * _Category:_ [Diagnostic](/diagnostics#meld), [∀](/topics#meld)
 
 
@@ -2057,7 +2058,7 @@ The core metrics for the MELD aggregate score are:
 
 
 ### [MELD Exception Score](#meld-exception-score)
-A MELD Exception Score is a modifier to the calculated MELD score. Some transplant candidates have a medical condition, such as cancer or rare forms of chronic liver disease, where MELD or PELD will not accurately predict their short-term transplant need. If so, they may qualify for an exception score — a separately assigned score to be used instead of their calculated MELD or PELD in matching the person for available organ offers. The goal of exception scores is to make access to transplant more equitable among patients with similar levels of medical urgency.
+A MELD Exception Score is a modifier to the calculated MELD<sub>ⓐ</sub> score. Some transplant candidates have a medical condition, such as cancer or rare forms of chronic liver disease, where MELD or PELD will not accurately predict their short-term transplant need. If so, they may qualify for an exception score — a separately assigned score to be used instead of their calculated MELD or PELD in matching the person for available organ offers. The goal of exception scores is to make access to transplant more equitable among patients with similar levels of medical urgency.
 
 Normally an exception score is awarded at first determination of the exceptional (non-MELD based) need for the transplant, but UNOS has enacted a schedule of scores based on times/extensions for Adults with HCC (hepatocellular carcinoma) as described in [2].
 
@@ -2077,7 +2078,7 @@ Conditions that can cause an exception score:
   » — [3]
 
 #### Additional Information
-* _Related To:_ [HCC](/topics#hcc)<sub>ⓐ</sub>  , [Hepatopulmonary syndrome](/topics#hepatopulmonary-syndrome)<sub>ⓑ</sub>  
+* _Related To:_ [MELD](/topics#meld)<sub>ⓐ</sub>  , [HCC](/topics#hcc)<sub>ⓑ</sub>  , [Hepatopulmonary syndrome](/topics#hepatopulmonary-syndrome)<sub>ⓒ</sub>  
 * _Category:_ [Diagnostic](/diagnostics#meld-exception-score), [Transplant](/transplants#meld-exception-score), [∀](/topics#meld-exception-score)
 
 #### Refs

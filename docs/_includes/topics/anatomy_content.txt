@@ -32,7 +32,7 @@
 
 
 ### [Bilirubin](#bilirubin)
-«Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
+«Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile<sub>ⓐ</sub>, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
 
 * _Related To:_ [Bile](/topics#bile)<sub>ⓐ</sub>  
 * _Mentioned By:_ [MELD](/topics#meld)
