@@ -363,6 +363,17 @@ Hilar/perihilar cholangiocarcinoma (pCCA) [Sometimes incorrectly concidered gall
 <span class='topic-arrow' >[&rarr;](/topic/hcc-ablation/)</span>
 
 
+### [HCC](#hcc)
+
+«Hepatocellular carcinoma (HCC) is a type of cancer that starts as a growth of cells in the liver. The liver is an organ that sits just under the rib cage on the right side of the belly. It helps the body digest food and get rid of waste products, among other tasks.» — [1]
+
+* _Mentioned By:_ [MELD Exception Score](/topics#meld-exception-score)
+* _Category:_ [Condition](/conditions#hcc), [∀](/topics#hcc)
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hepatocellular-carcinoma/symptoms-causes/syc-20589101>
+
+
 ### [HE](#he)
 
 «Hepatic encephalopathy 〚(HE)〛, also called portosystemic encephalopathy, happens when your liver isn’t filtering toxins as it should. These toxins build up in your blood and affect your brain, causing confusion, disorientation and other changes. Hepatic encephalopathy can get better with treatment, but it can be life-threatening without.» — [2]
@@ -435,6 +446,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 #### Additional Information
 
+* _Mentioned By:_ [MELD Exception Score](/topics#meld-exception-score)
 * _Category:_ [Condition](/conditions#hepatopulmonary-syndrome), [∀](/topics#hepatopulmonary-syndrome)
 
 #### Refs

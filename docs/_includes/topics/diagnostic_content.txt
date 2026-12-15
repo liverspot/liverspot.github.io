@@ -442,6 +442,7 @@ Conditions that can cause an exception score:
   » — [3]
 
 #### Additional Information
+* _Related To:_ [HCC](/topics#hcc), [Hepatopulmonary syndrome](/topics#hepatopulmonary-syndrome)
 * _Category:_ [Diagnostic](/diagnostics#meld-exception-score), [Transplant](/transplants#meld-exception-score), [∀](/topics#meld-exception-score)
 
 #### Refs

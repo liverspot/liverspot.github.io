@@ -1271,6 +1271,17 @@ Professional Education
 <span class='topic-arrow' >[&rarr;](/topic/hcc-ablation/)</span>
 
 
+### [HCC](#hcc)
+
+«Hepatocellular carcinoma (HCC) is a type of cancer that starts as a growth of cells in the liver. The liver is an organ that sits just under the rib cage on the right side of the belly. It helps the body digest food and get rid of waste products, among other tasks.» — [1]
+
+* _Mentioned By:_ [MELD Exception Score](/topics#meld-exception-score)
+* _Category:_ [Condition](/conditions#hcc), [∀](/topics#hcc)
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hepatocellular-carcinoma/symptoms-causes/syc-20589101>
+
+
 ### [HCC Ablation](#hcc-ablation)
 
 «Local ablation for hepatocellular carcinoma (HCC), a non-surgical option that directly targets and destroys tumor cells, has advanced significantly since the 1990s. Therapies with different energy sources, such as radiofrequency ablation, microwave ablation, and cryoablation, employ different mechanisms to induce tumor necrosis. The precision, safety, and effectiveness of these therapies have increased with advances in guiding technologies and device improvements. Consequently, local ablation has become the firstline treatment for early-stage HCC. » — [1]
@@ -1398,6 +1409,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 #### Additional Information
 
+* _Mentioned By:_ [MELD Exception Score](/topics#meld-exception-score)
 * _Category:_ [Condition](/conditions#hepatopulmonary-syndrome), [∀](/topics#hepatopulmonary-syndrome)
 
 #### Refs
@@ -2053,6 +2065,7 @@ Conditions that can cause an exception score:
   » — [3]
 
 #### Additional Information
+* _Related To:_ [HCC](/topics#hcc), [Hepatopulmonary syndrome](/topics#hepatopulmonary-syndrome)
 * _Category:_ [Diagnostic](/diagnostics#meld-exception-score), [Transplant](/transplants#meld-exception-score), [∀](/topics#meld-exception-score)
 
 #### Refs

@@ -814,6 +814,12 @@
   topic-slug: gynecomastia
   path: /topics/#gynecomastia
   description: ""
+- url: https://www.mayoclinic.org/diseases-conditions/hepatocellular-carcinoma/symptoms-causes/syc-20589101
+  source: mayoclinicorg
+  topic-name: HCC
+  topic-slug: hcc
+  path: /topics/#hcc
+  description: ""
 - url: https://www.e-jlc.org/journal/view.php?number=576
   source: e-jlcorg
   topic-name: HCC Ablation
