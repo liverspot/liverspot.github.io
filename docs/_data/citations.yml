@@ -232,6 +232,12 @@
   topic-slug: behavior-after-transplant
   path: /topics/#behavior-after-transplant
   description: "«Transplant 'Safety' Resources» "
+- url: https://my.clevelandclinic.org/health/body/what-is-bile
+  source: clevelandclinicorg
+  topic-name: Bile
+  topic-slug: bile
+  path: /topics/#bile
+  description: ""
 - url: https://medlineplus.gov/lab-tests/bilirubin-blood-test/
   source: medlineplusgov
   topic-name: Bilirubin
@@ -813,6 +819,12 @@
   topic-name: Gynecomastia
   topic-slug: gynecomastia
   path: /topics/#gynecomastia
+  description: ""
+- url: https://www.mayoclinic.org/diseases-conditions/hepatocellular-carcinoma/symptoms-causes/syc-20589101
+  source: mayoclinicorg
+  topic-name: HCC
+  topic-slug: hcc
+  path: /topics/#hcc
   description: ""
 - url: https://www.e-jlc.org/journal/view.php?number=576
   source: e-jlcorg

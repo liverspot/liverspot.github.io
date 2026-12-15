@@ -229,6 +229,7 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                     topic_ref_text = ""
                     #print(f"### [{subsection3}]({subsection3_url})", file=main_file)
 
+                    topic_count = 1
                     for topic_ref in text_after_split:
                         match2b = re.match(pattern2b_topiclink, topic_ref)
                         if match2b:
@@ -238,7 +239,10 @@ with open(citation_filepath, "w", encoding="utf-8") as citations_file:
                         found_relationships.setdefault(topic_ref_key, []).extend([subsection3])
                         if topic_ref_text:
                             topic_ref_text += ", "
-                        topic_ref_text += f"[{topic_ref}](/topics#{topic_ref_key})"
+                        a_code_point = 0x24D0
+                        topic_count_letter = chr(a_code_point + topic_count - 1)
+                        topic_ref_text += f"[{topic_ref}](/topics#{topic_ref_key})<sub>{topic_count_letter}</sub>  " #{topic_count_letter}
+                        topic_count += 1
 
                     topic['related-to']=topic_ref_text
                     # Rewrite line

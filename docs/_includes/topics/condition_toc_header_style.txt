@@ -5,7 +5,7 @@
 #edema, 
 #foot-drop, 
 #gallbladder-cancer, 
-#he, 
+#hcc, 
 #icu-delirium, 
 #jaundice, 
 #kidney-failure, 

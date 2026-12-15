@@ -255,7 +255,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 
 «Currently 1 month since my kidney transplant and thankfully doing well. I'd like to know if anyone here are able to keep their pets after transplant? Also how long did you need to distance from your pets after transplant? My doctors don't really want me to keep my cats so I can't get a decent advice from them... it's just a non-negotiable from me to get rid of my cats.» — [5]
 
-* _Related To:_ [Behavior After Transplant](/topics#behavior-after-transplant)
+* _Related To:_ [Behavior After Transplant](/topics#behavior-after-transplant)<sub>ⓐ</sub>  
 * _Category:_ [Transplant](/transplants#animals-after-transplant), [∀](/topics#animals-after-transplant)
 
 #### Refs
@@ -312,7 +312,7 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 «Asterixis is an inability to maintain sustained posture, commonly causing hands to flap when the wrist is extended. It is a symptom of hepatic encephalopathy and is why a doctor may ask a patient to hold out their hands.» — [3]
 
 * _Topic Page:_ <a href="/topic/asterixis/">/topic/asterixis/</a>
-* _Related To:_ [He](/topics#he)
+* _Related To:_ [He](/topics#he)<sub>ⓐ</sub>  
 * _Category:_ [Condition](/conditions#asterixis), [∀](/topics#asterixis)
 
 #### Refs
@@ -431,9 +431,21 @@ After that first year you need to determine a balance that works for you, withou
 * [6] [AST](/source/myastorg/) «Transplant 'Safety' Resources» — <https://www.myast.org/resources?keywords=safety>
 
 
-### [Bilirubin](#bilirubin)
-«Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
+### [Bile](#bile)
 
+«Bile is a yellowish-green digestive fluid produced by your liver and stored by your gallbladder. It helps your body break down fats in the foods you eat and makes it easier for digestive enzymes to do their job. While you may not think about bile much, it’s an important part of your digestive system, and there are ways to keep it healthy.» — [1]
+
+* _Mentioned By:_ [Bilirubin](/topics#bilirubin)
+* _Category:_ [Anatomy](/anatomies#bile), [∀](/topics#bile)
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/body/what-is-bile>
+
+
+### [Bilirubin](#bilirubin)
+«Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile<sub>ⓐ</sub>, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
+
+* _Related To:_ [Bile](/topics#bile)<sub>ⓐ</sub>  
 * _Mentioned By:_ [MELD](/topics#meld)
 * _Category:_ [Anatomy](/anatomies#bilirubin), [∀](/topics#bilirubin)
 
@@ -622,7 +634,7 @@ Once CMV is in a person’s body, it stays there for life and can reactivate. A 
 
 «Someone with compensated cirrhosis doesn’t necessarily look or feel sick. Their symptoms of the disease may be mild or nonexistent even though the liver is severely scarred.» — [2]
 
-* _Related To:_ [Cirrhosis](/topics#cirrhosis)
+* _Related To:_ [Cirrhosis](/topics#cirrhosis)<sub>ⓐ</sub>  
 * _Category:_ [Condition](/conditions#compensated-cirrhosis), [∀](/topics#compensated-cirrhosis)
 
 #### Refs
@@ -747,7 +759,7 @@ California Pacific Medical Center (CPMC)
 
 Liver damage and severe scarring can progress to the point where the liver can no longer function properly and the patient will begin to experience more severe symptoms. Liver function will continue to decrease with the patient being more at risk for more severe complications like internal bleeding, liver cancer and liver failure and the need for liver transplant.» — [3]
 
-* _Related To:_ [Cirrhosis](/topics#cirrhosis)
+* _Related To:_ [Cirrhosis](/topics#cirrhosis)<sub>ⓐ</sub>  
 * _Category:_ [Condition](/conditions#decompensated-cirrhosis), [∀](/topics#decompensated-cirrhosis)
 
 #### Refs
@@ -1136,7 +1148,7 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 
 «People who have an organ transplant take medications to prevent rejection. These medications also make the  body’s defenses weaker. This makes it easier to get infections, and the infections may be more severe for  transplant recipients» — [1]
 
-* _Related To:_ [Behavior after Transplant](/topics#behavior-after-transplant)
+* _Related To:_ [Behavior after Transplant](/topics#behavior-after-transplant)<sub>ⓐ</sub>  
 * _Category:_ [Transplant](/transplants#food-safety-after-transplant), [∀](/topics#food-safety-after-transplant)
 
 #### Refs
@@ -1271,6 +1283,17 @@ Professional Education
 <span class='topic-arrow' >[&rarr;](/topic/hcc-ablation/)</span>
 
 
+### [HCC](#hcc)
+
+«Hepatocellular carcinoma (HCC) is a type of cancer that starts as a growth of cells in the liver. The liver is an organ that sits just under the rib cage on the right side of the belly. It helps the body digest food and get rid of waste products, among other tasks.» — [1]
+
+* _Mentioned By:_ [MELD Exception Score](/topics#meld-exception-score)
+* _Category:_ [Condition](/conditions#hcc), [∀](/topics#hcc)
+
+#### Refs
+* [1] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/diseases-conditions/hepatocellular-carcinoma/symptoms-causes/syc-20589101>
+
+
 ### [HCC Ablation](#hcc-ablation)
 
 «Local ablation for hepatocellular carcinoma (HCC), a non-surgical option that directly targets and destroys tumor cells, has advanced significantly since the 1990s. Therapies with different energy sources, such as radiofrequency ablation, microwave ablation, and cryoablation, employ different mechanisms to induce tumor necrosis. The precision, safety, and effectiveness of these therapies have increased with advances in guiding technologies and device improvements. Consequently, local ablation has become the firstline treatment for early-stage HCC. » — [1]
@@ -1398,6 +1421,7 @@ Hepatopulmonary syndrome is among the conditions that utilizes MELD Exception Sc
 
 #### Additional Information
 
+* _Mentioned By:_ [MELD Exception Score](/topics#meld-exception-score)
 * _Category:_ [Condition](/conditions#hepatopulmonary-syndrome), [∀](/topics#hepatopulmonary-syndrome)
 
 #### Refs
@@ -1909,7 +1933,7 @@ The transportation of a donated liver by placing it into a 'box' (machine) that 
 
 «Your Liver Transplant Guide is a reference tool for you to use before, during, and after your transplant surgery. Please talk with your nurse coordinator if you have any questions or concerns.» — [2]
 
-* _Related To:_ [Behavior after Transplant](/topics#behavior-after-transplant)
+* _Related To:_ [Behavior after Transplant](/topics#behavior-after-transplant)<sub>ⓐ</sub>  
 * _Category:_ [Transplant](/transplants#liver-transplant-patient-handbook), [∀](/topics#liver-transplant-patient-handbook)
 
 #### Refs
@@ -1997,16 +2021,16 @@ There are statistical correlations between level of liver illness (e.g. the MELD
   » — [7]
 
 The core metrics for the MELD aggregate score are:
-* Albumin — A liver-created protein
-* Bilirubin — A waste product that should be removed by the liver. High levels produce jaundice (yellowing)
-* Creatinine — A waste product that should be removed by the kidneys
-* INR — A normalized value for how fast your blood clots
-* Sodium — Salt level in blood stream
+* Albumin<sub>ⓐ</sub> — A liver-created protein
+* Bilirubin<sub>ⓑ</sub> — A waste product that should be removed by the liver. High levels produce jaundice (yellowing)
+* Creatinine<sub>ⓒ</sub> — A waste product that should be removed by the kidneys
+* INR<sub>ⓓ</sub> — A normalized value for how fast your blood clots
+* Sodium<sub>ⓔ</sub> — Salt level in blood stream
 
 #### Additional Information
 * _Alternate Names:_ Model for end-stage liver disease
 * _Topic Page:_ <a href="/topic/meld/">/topic/meld/</a>
-* _Related To:_ [Albumin](/topics#albumin), [Bilirubin](/topics#bilirubin), [Creatinine](/topics#creatinine), [INR](/topics#inr), [Sodium](/topics#sodium)
+* _Related To:_ [Albumin](/topics#albumin)<sub>ⓐ</sub>  , [Bilirubin](/topics#bilirubin)<sub>ⓑ</sub>  , [Creatinine](/topics#creatinine)<sub>ⓒ</sub>  , [INR](/topics#inr)<sub>ⓓ</sub>  , [Sodium](/topics#sodium)<sub>ⓔ</sub>  
 * _Category:_ [Diagnostic](/diagnostics#meld), [∀](/topics#meld)
 
 
@@ -2053,6 +2077,7 @@ Conditions that can cause an exception score:
   » — [3]
 
 #### Additional Information
+* _Related To:_ [HCC](/topics#hcc)<sub>ⓐ</sub>  , [Hepatopulmonary syndrome](/topics#hepatopulmonary-syndrome)<sub>ⓑ</sub>  
 * _Category:_ [Diagnostic](/diagnostics#meld-exception-score), [Transplant](/transplants#meld-exception-score), [∀](/topics#meld-exception-score)
 
 #### Refs
@@ -2500,7 +2525,7 @@ In order for a patient to be considered recompensated, all of the following crit
 
 «Adapting a concept of recompensation can have its own ethical issues, especially in countries where disease-specific scores are used to decide the timing of transplantation. Labelling a patient recompensated may lead to delisting from transplant list.» — [1]
 
-* _Related To:_ [Cirrhosis](/topics#cirrhosis)
+* _Related To:_ [Cirrhosis](/topics#cirrhosis)<sub>ⓐ</sub>  
 * _Category:_ [Condition](/conditions#recompensated), [∀](/topics#recompensated)
 
 #### Refs

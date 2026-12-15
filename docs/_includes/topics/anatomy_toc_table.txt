@@ -2,7 +2,8 @@
 |------------------------------------------------------------------------------------|-----------------------------------------------|
 |[Albumin &darr;](#albumin) <a id="a"></a>||
 |[Ammonia Level &darr;](#ammonia-level)||
-|[Bilirubin &darr;](#bilirubin) <a id="b"></a>||
+|[Bile &darr;](#bile) <a id="b"></a>||
+|[Bilirubin &darr;](#bilirubin)||
 |[Creatinine &darr;](#creatinine) <a id="c"></a>||
 |[CYP3A4 inhibitors &darr;](#cyp3a4-inhibitors)||
 |[Gallbladder &darr;](#gallbladder) <a id="g"></a>||

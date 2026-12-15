@@ -20,9 +20,21 @@
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/articles/22686-ammonia-levels>
 
 
+### [Bile](#bile)
+
+«Bile is a yellowish-green digestive fluid produced by your liver and stored by your gallbladder. It helps your body break down fats in the foods you eat and makes it easier for digestive enzymes to do their job. While you may not think about bile much, it’s an important part of your digestive system, and there are ways to keep it healthy.» — [1]
+
+* _Mentioned By:_ [Bilirubin](/topics#bilirubin)
+* _Category:_ [Anatomy](/anatomies#bile), [∀](/topics#bile)
+
+#### Refs
+* [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/body/what-is-bile>
+
+
 ### [Bilirubin](#bilirubin)
 «Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
 
+* _Related To:_ [Bile](/topics#bile)<sub>ⓐ</sub>  
 * _Mentioned By:_ [MELD](/topics#meld)
 * _Category:_ [Anatomy](/anatomies#bilirubin), [∀](/topics#bilirubin)
 

@@ -24,6 +24,7 @@
 |[Bactrim &darr;](#bactrim) <a id="b"></a>|Sulfamethoxazole and Trimethoprim; Bactrim|
 |[Bausch PAP &darr;](#bausch-pap)|Patient Assistance Program|
 |[Behavior after Transplant &darr;](#behavior-after-transplant)||
+|[Bile &darr;](#bile)||
 |[Bilirubin &darr;](#bilirubin)||
 |[BK Virus &darr;](#bk-virus)||
 |[BMP &darr;](#bmp)|Basic Metabolic Panel|
@@ -85,7 +86,8 @@
 |[GGT &darr;](#ggt)|Gamma-glutamyl Transferase|
 |[Gougol &darr;](#gougol)||
 |[Gynecomastia &darr;](#gynecomastia)||
-|[HCC Ablation &darr;](#hcc-ablation) <a id="h"></a>||
+|[HCC &darr;](#hcc) <a id="h"></a>||
+|[HCC Ablation &darr;](#hcc-ablation)||
 |[HCC GALAD model &darr;](#hcc-galad-model)|Hepatocellular Carcinoma: Gender, Age, L3, AFP, DCP|
 |[HE &darr;](#he)|Hepatic Encephalopathy; Portosystemic Encephalopathy|
 |[Hemaglobin A1C Test &darr;](#hemaglobin-a1c-test)|HbA1C; A1C|
