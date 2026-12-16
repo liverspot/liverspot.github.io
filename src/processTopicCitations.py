@@ -441,6 +441,7 @@ for key in sorted(found_categories):
                     if keyword == 'category':
                         print("   * Transform Found KeywordBullet Info:", subsection3, keyword, text_after,  file=sys.stderr)
                         ### Look for any references
+                        subsection3_text_out += line+"\n"
                         if subsection3_slug in found_relationships:
                             relationships = found_relationships[subsection3_slug]
                             print("   * Transform Found Relationship:", found_relationships[subsection3_slug],  file=sys.stderr)
@@ -451,7 +452,6 @@ for key in sorted(found_categories):
                                     relationship_ref_text += ", "
                                 relationship_ref_text += f"[{relationship}](/topics#{relationship_ref_key})"
                             subsection3_text_out += "* _Mentioned By:_ "+relationship_ref_text+"\n"
-                        subsection3_text_out += line+"\n"
                     else:
                         subsection3_text_out += line+"\n"
                 else:

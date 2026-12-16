@@ -28,8 +28,8 @@ Even animals that look clean and healthy can carry harmful germs, and areas wher
 
 «Currently 1 month since my kidney transplant and thankfully doing well. I'd like to know if anyone here are able to keep their pets after transplant? Also how long did you need to distance from your pets after transplant? My doctors don't really want me to keep my cats so I can't get a decent advice from them... it's just a non-negotiable from me to get rid of my cats.» — [5]
 
-* _Related To:_ [Behavior After Transplant](/topics#behavior-after-transplant)<sub>ⓐ</sub>  
 * _Category:_ [Transplant](/transplants#animals-after-transplant), [∀](/topics#animals-after-transplant)
+* _Related To:_ [Behavior After Transplant](/topics#behavior-after-transplant)<sub>ⓐ</sub>  
 
 #### Refs
 
@@ -48,8 +48,8 @@ Generally, for the first six months your immune system is seriously compromised 
 
 After that first year you need to determine a balance that works for you, without knowing what the actual risks are… just that the risks are there, and you will get _much sicker_ than someone with a fully functional immune system. 
 
-* _Mentioned By:_ [Animals after Transplant](/topics#animals-after-transplant), [Food Safety after Transplant](/topics#food-safety-after-transplant), [Liver Transplant Patient Handbook](/topics#liver-transplant-patient-handbook)
 * _Category:_ [Transplant](/transplants#behavior-after-transplant), [∀](/topics#behavior-after-transplant)
+* _Mentioned By:_ [Animals after Transplant](/topics#animals-after-transplant), [Food Safety after Transplant](/topics#food-safety-after-transplant), [Liver Transplant Patient Handbook](/topics#liver-transplant-patient-handbook)
 
 #### Refs
 * [1] [Reddit](/source/redditcom/) «For those who are into plants and gardening. What did you do post-transplant?» — <https://www.reddit.com/r/transplant/comments/1b46xn0/>
@@ -126,8 +126,8 @@ A deceased donor over the age of 60 with mild liver abnormalities. The term "exp
 
 «People who have an organ transplant take medications to prevent rejection. These medications also make the  body’s defenses weaker. This makes it easier to get infections, and the infections may be more severe for  transplant recipients» — [1]
 
-* _Related To:_ [Behavior after Transplant](/topics#behavior-after-transplant)<sub>ⓐ</sub>  
 * _Category:_ [Transplant](/transplants#food-safety-after-transplant), [∀](/topics#food-safety-after-transplant)
+* _Related To:_ [Behavior after Transplant](/topics#behavior-after-transplant)<sub>ⓐ</sub>  
 
 #### Refs
 * [1] [AST](/source/myastorg/) «Food Safety After Transplant» — <https://www.myast.org/resources/food-safety-after-transplant>
@@ -174,8 +174,8 @@ The transportation of a donated liver by placing it into a 'box' (machine) that 
 
 «Your Liver Transplant Guide is a reference tool for you to use before, during, and after your transplant surgery. Please talk with your nurse coordinator if you have any questions or concerns.» — [2]
 
-* _Related To:_ [Behavior after Transplant](/topics#behavior-after-transplant)<sub>ⓐ</sub>  
 * _Category:_ [Transplant](/transplants#liver-transplant-patient-handbook), [∀](/topics#liver-transplant-patient-handbook)
+* _Related To:_ [Behavior after Transplant](/topics#behavior-after-transplant)<sub>ⓐ</sub>  
 
 #### Refs
 * [1] <https://www.ucsfbenioffchildrens.org/-/media/project/ucsf/ucsf-bch/pdf/liver-transplant-manual.pdf>
@@ -210,7 +210,7 @@ The donor's remaining liver regrows and returns to its normal size, volume and c
 
 
 ### [MELD Exception Score](#meld-exception-score)
-A MELD Exception Score is a modifier to the calculated MELD score. Some transplant candidates have a medical condition, such as cancer or rare forms of chronic liver disease, where MELD or PELD will not accurately predict their short-term transplant need. If so, they may qualify for an exception score — a separately assigned score to be used instead of their calculated MELD or PELD in matching the person for available organ offers. The goal of exception scores is to make access to transplant more equitable among patients with similar levels of medical urgency.
+A MELD Exception Score is a modifier to the calculated MELD<sub>ⓐ</sub> score. Some transplant candidates have a medical condition, such as cancer or rare forms of chronic liver disease, where MELD or PELD will not accurately predict their short-term transplant need. If so, they may qualify for an exception score — a separately assigned score to be used instead of their calculated MELD or PELD in matching the person for available organ offers. The goal of exception scores is to make access to transplant more equitable among patients with similar levels of medical urgency.
 
 Normally an exception score is awarded at first determination of the exceptional (non-MELD based) need for the transplant, but UNOS has enacted a schedule of scores based on times/extensions for Adults with HCC (hepatocellular carcinoma) as described in [2].
 
@@ -230,8 +230,8 @@ Conditions that can cause an exception score:
   » — [3]
 
 #### Additional Information
-* _Related To:_ [MELD](/topics#meld)<sub>ⓐ</sub>  , [HCC](/topics#hcc)<sub>ⓑ</sub>  , [Hepatopulmonary syndrome](/topics#hepatopulmonary-syndrome)<sub>ⓒ</sub>  
 * _Category:_ [Diagnostic](/diagnostics#meld-exception-score), [Transplant](/transplants#meld-exception-score), [∀](/topics#meld-exception-score)
+* _Related To:_ [MELD](/topics#meld)<sub>ⓐ</sub>  , [HCC](/topics#hcc)<sub>ⓑ</sub>  , [Hepatopulmonary syndrome](/topics#hepatopulmonary-syndrome)<sub>ⓒ</sub>  
 
 #### Refs
 * [1] [UNOS](/source/unosorg/) — <https://unos.org/policy/liver/exception-scores/>

@@ -2,8 +2,8 @@
 ### [Albumin](#albumin)
 «Albumin is responsible for transporting vitamins, enzymes and hormones throughout your body. Albumin makes up 50% of the proteins found in your plasma. When your albumin levels are low, hormones and other important compounds aren’t able to get to where they need to go in your body to fulfill their duties.» — [2]
 
-* _Mentioned By:_ [MELD](/topics#meld)
 * _Category:_ [Anatomy](/anatomies#albumin), [∀](/topics#albumin)
+* _Mentioned By:_ [MELD](/topics#meld)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diseases/22529-hypoalbuminemia>
@@ -24,8 +24,8 @@
 
 «Bile is a yellowish-green digestive fluid produced by your liver and stored by your gallbladder. It helps your body break down fats in the foods you eat and makes it easier for digestive enzymes to do their job. While you may not think about bile much, it’s an important part of your digestive system, and there are ways to keep it healthy.» — [1]
 
-* _Mentioned By:_ [Bilirubin](/topics#bilirubin)
 * _Category:_ [Anatomy](/anatomies#bile), [∀](/topics#bile)
+* _Mentioned By:_ [Bilirubin](/topics#bilirubin)
 
 #### Refs
 * [1] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/body/what-is-bile>
@@ -34,9 +34,9 @@
 ### [Bilirubin](#bilirubin)
 «Bilirubin is a yellowish substance made during your body's normal process of breaking down old red blood cells. Bilirubin is found in bile<sub>ⓐ</sub>, a fluid your liver makes that helps you digest food. If your liver is healthy, it will remove most of the bilirubin from your body.» — [2]
 
-* _Related To:_ [Bile](/topics#bile)<sub>ⓐ</sub>  
-* _Mentioned By:_ [MELD](/topics#meld)
 * _Category:_ [Anatomy](/anatomies#bilirubin), [∀](/topics#bilirubin)
+* _Mentioned By:_ [MELD](/topics#meld)
+* _Related To:_ [Bile](/topics#bile)<sub>ⓐ</sub>  
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/lab-tests/bilirubin-blood-test/>
@@ -47,8 +47,8 @@
 «Creatinine is the waste byproduct of the muscles processing energy from creatine. Properly functioning kidneys remove creatinine from the blood supply.» — [2]
 
 * _Topic Page:_ <a href="/topic/creatinine/">/topic/creatinine/</a>
-* _Mentioned By:_ [MELD](/topics#meld)
 * _Category:_ [Anatomy](/anatomies#creatinine), [∀](/topics#creatinine)
+* _Mentioned By:_ [MELD](/topics#meld)
 
 #### Refs
 * [1] [Mount Sinai](/source/mountsinaiorg/) — <https://www.mountsinai.org/health-library/tests/creatinine-blood-test>
@@ -152,8 +152,8 @@ Scar tissue reaches approximately 50% of original skin strength at 6 weeks and u
 
 «Table salt is a combination of two minerals - sodium and chloride Your body needs some sodium to work properly. It helps with the function of nerves and muscles. It also helps to keep the right balance of fluids in your body. Your kidneys control how much sodium is in your body. If you have too much and your kidneys can't get rid it, sodium builds up in your blood. This can lead to high blood pressure. High blood pressure can lead to other health problems.» — [1]
 
-* _Mentioned By:_ [MELD](/topics#meld)
 * _Category:_ [Anatomy](/anatomies#sodium), [∀](/topics#sodium)
+* _Mentioned By:_ [MELD](/topics#meld)
 
 #### Refs
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/sodium.html>
