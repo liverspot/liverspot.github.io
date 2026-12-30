@@ -15,8 +15,8 @@ table tr:nth-child(146), /*n*/
 table tr:nth-child(152), /*o*/
 table tr:nth-child(155), /*p*/
 table tr:nth-child(171), /*r*/
-table tr:nth-child(176), /*s*/
-table tr:nth-child(187), /*t*/
-table tr:nth-child(209), /*u*/
-table tr:nth-child(215), /*v*/
-table tr:nth-child(220), /*x*/
+table tr:nth-child(177), /*s*/
+table tr:nth-child(188), /*t*/
+table tr:nth-child(210), /*u*/
+table tr:nth-child(216), /*v*/
+table tr:nth-child(221), /*x*/
