@@ -25,10 +25,13 @@ What it is: A program that provides Xifaxan at no cost for up to one year for el
 
 ### [Reasonable Accommodation](#reasonable-accommodation)
 
+«A reasonable accommodation is a change or adjustment to a job, work environment, or workplace policy that allows a qualified employee with a disability to perform the essential functions of their position.» — [2]
+
 «The California Fair Employment and Housing Act requires employers of five or more employees to provide reasonable accommodation for individuals with a physical or mental disability to apply for jobs and to perform the essential functions of their jobs unless it would cause an undue hardship.» — [1]
 
 * _Category:_ [Finance](/finances#reasonable-accommodation), [∀](/topics#reasonable-accommodation)
 
 #### Refs
 * [1] <https://calcivilrights.ca.gov/accommodation/>
+* [2] <https://www.in.gov/icrc/enforcement/employment/disability-accommodations>
 
