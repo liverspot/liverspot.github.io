@@ -706,6 +706,12 @@
   topic-slug: fibroscan
   path: /topics/#fibroscan
   description: ""
+- url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7696616/
+  source: nihgov
+  topic-name: Fibroscan
+  topic-slug: fibroscan
+  path: /topics/#fibroscan
+  description: "«Diagnostic Accuracy of FibroScan and Factors Affecting Measurements» "
 - url: https://www.mayoclinic.org/drugs-supplements/filgrastim-injection-route/description/drg-20071547
   source: mayoclinicorg
   topic-name: Filgrastim

@@ -1118,6 +1118,9 @@ Fibrosis-4 (FIB-4) Index for Liver Fibrosis. Noninvasive estimate of liver scarr
 * [3] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/fibrosscan-stiffness-results/>
 * [4] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/wp-content/uploads/2024/07/Liver-Stiffness-ranges-1.png>
 * [5] [Tawazun Health](/source/tawazunhealthcom/) — <https://tawazunhealth.com/wp-content/uploads/2024/07/Liver-Steatosis-Ranges.png>
+* [6] <https://www.webmd.com/fatty-liver-disease/fibroscan-assessment>
+* [7] «Hepatic fibrosis in morbidly obese patients: fibroscan accuracy» — <https://www.explorationpub.com/Journals/edd/Article/100575>
+* [8] [NIH](/source/nihgov/) «Diagnostic Accuracy of FibroScan and Factors Affecting Measurements» — <https://pmc.ncbi.nlm.nih.gov/articles/PMC7696616/>
 
 
 ### [Filgrastim](#filgrastim)
