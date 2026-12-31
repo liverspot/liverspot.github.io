@@ -304,6 +304,18 @@
   topic-slug: bubble-contrast-echocardiogram
   path: /topics/#bubble-contrast-echocardiogram
   description: ""
+- url: https://medlineplus.gov/druginfo/meds/a684051.html
+  source: medlineplusgov
+  topic-name: Bumetanide
+  topic-slug: bumetanide
+  path: /topics/#bumetanide
+  description: ""
+- url: https://www.mayoclinic.org/drugs-supplements/bumetanide-oral-route/description/drg-20071274
+  source: mayoclinicorg
+  topic-name: Bumetanide
+  topic-slug: bumetanide
+  path: /topics/#bumetanide
+  description: ""
 - url: https://www.mayoclinic.org/tests-procedures/blood-urea-nitrogen/about/pac-20384821
   source: mayoclinicorg
   topic-name: BUN Test

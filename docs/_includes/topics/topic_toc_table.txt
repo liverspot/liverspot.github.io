@@ -30,6 +30,7 @@
 |[BMP &darr;](#bmp)|Basic Metabolic Panel|
 |[BRTO &darr;](#brto)|BATO; BRTO; CARTO; PATO; Balloon-occluded transvenous obliteration|
 |[Bubble contrast echocardiogram &darr;](#bubble-contrast-echocardiogram)|Bubble Study|
+|[Bumetanide &darr;](#bumetanide)|Bumetanide; Bumex|
 |[BUN Test &darr;](#bun-test)|Blood-urea-nitrogen|
 |[Camino Hospital IOP &darr;](#camino-hospital-iop) <a id="c"></a>|Intensive OutPatient|
 |[Cholangiocarcinoma &darr;](#cholangiocarcinoma)|Bile Duct Cancer|

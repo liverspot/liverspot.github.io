@@ -5,6 +5,7 @@
 |[Atovaquone &darr;](#atovaquone)|Atovaquone; Mepron|
 |[Avatrombopag &darr;](#avatrombopag)|Avatrombopag; Doptelet|
 |[Bactrim &darr;](#bactrim) <a id="b"></a>|Sulfamethoxazole and Trimethoprim; Bactrim|
+|[Bumetanide &darr;](#bumetanide)|Bumetanide; Bumex|
 |[Everolimus &darr;](#everolimus) <a id="e"></a>|Everolimus; Afinitor, Zortress|
 |[Filgrastim &darr;](#filgrastim) <a id="f"></a>|Filgrastim; Neupogen, Nivestym, Zarxio|
 |[Furosemide &darr;](#furosemide)|Furosemide; Furocot, Lasix|

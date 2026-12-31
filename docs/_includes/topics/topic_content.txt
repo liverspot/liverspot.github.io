@@ -459,6 +459,23 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 * [3] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/diagnostics/bubble-study>
 
 
+### [Bumetanide](#bumetanide)
+
+«Bumetanide belongs to a group of medicines called loop diuretics or "water pills." Bumetanide is given to help treat fluid retention (edema) and swelling that is caused by congestive heart failure, liver disease, kidney disease, or other medical conditions. It works by acting on the kidneys to increase the flow of urine .» — [2]
+
+* _Category:_ [Drug](/drugs#bumetanide), [∀](/topics#bumetanide)
+
+#### Drug Names
+
+* _Generic:_ Bumetanide
+* _Brand:_ Bumex
+
+#### Refs
+
+* [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a684051.html>
+* [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/bumetanide-oral-route/description/drg-20071274>
+
+
 ### [BUN Test](#bun-test)
 
 * _Alternate Names:_ Blood-urea-nitrogen
