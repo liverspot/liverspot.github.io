@@ -546,6 +546,7 @@ During the test, a technician injects a solution into a vein in your arm. The fl
 
 * [1] [MedlinePlus](/source/medlineplusgov/) — <https://medlineplus.gov/druginfo/meds/a684051.html>
 * [2] [Mayo Clinic](/source/mayoclinicorg/) — <https://www.mayoclinic.org/drugs-supplements/bumetanide-oral-route/description/drg-20071274>
+* [3] [Cleveland Clinic](/source/clevelandclinicorg/) — <https://my.clevelandclinic.org/health/drugs/20111-bumetanide-oral-tablets>
 
 
 ### [BUN Test](#bun-test)
