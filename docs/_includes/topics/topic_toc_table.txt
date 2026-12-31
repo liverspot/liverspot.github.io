@@ -221,5 +221,5 @@
 |[Veltassa &darr;](#veltassa)|Patiromer; Veltassa|
 |[Viral Hepatitis &darr;](#viral-hepatitis)||
 |[Vivitrol &darr;](#vivitrol)|Naltrexone; Vivitrol|
-|[XIAFLEX &darr;](#xiaflex) <a id="x"></a>|Collagenase Clostridium Histolyticum; XIAFLEX|
+|[Xiaflex &darr;](#xiaflex) <a id="x"></a>|Collagenase Clostridium Histolyticum; Xiaflex|
 |[Xifaxan &darr;](#xifaxan)|Rifaximin; Xifaxan, Xifaxanta, Zaxine|

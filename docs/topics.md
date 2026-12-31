@@ -3210,16 +3210,16 @@ Hepatitis C is normally curable (95%+ success rate [2]).  It is also likely to b
 * [2] [Drugs.com](/source/drugscom/) — <https://www.drugs.com/vivitrol.html>
 
 
-### [XIAFLEX](#xiaflex)
+### [Xiaflex](#xiaflex)
 
-«XIAFLEX is an FDA-approved nonsurgical injectable treatment for adults with Dupuytren’s contracture when a “cord” can be felt.» — [1]
+«Xiaflex is an FDA-approved nonsurgical injectable treatment for adults with Dupuytren’s contracture when a “cord” can be felt.» — [1]
 
 * _Category:_ [Drug](/drugs#xiaflex), [∀](/topics#xiaflex)
 
 #### Drug Names
 
 * _Generic:_ Collagenase Clostridium Histolyticum
-* _Brand:_ XIAFLEX
+* _Brand:_ Xiaflex
 
 #### Refs
 
